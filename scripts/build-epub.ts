@@ -132,9 +132,7 @@ function compareString(left: string, right: string): number {
 /** 卷内章节排序：卷首页（readme.md）置顶，其余按文件名（编号前缀）升序 */
 function sortChapterFiles(files: string[]): string[] {
   const home = files.find((it) => it.toLowerCase() === 'readme.md')
-  const chapters = files
-    .filter((it) => it !== home)
-    .sort(compareString)
+  const chapters = files.filter((it) => it !== home).sort(compareString)
   return home ? [home, ...chapters] : chapters
 }
 
