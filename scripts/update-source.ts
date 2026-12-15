@@ -244,7 +244,8 @@ async function writeOriginal(parsed: ParsedSource): Promise<WriteStats> {
     if (entry.isFile() && entry.name.endsWith('.md')) {
       const file = await readFile(path.join(root, entry.name), 'utf8')
       existing.set(entry.name, normalizeEol(file))
-    } else if (entry.isDirectory()) {
+    } else if (entry.isDirectory() && entry.name !== 'wiki') {
+      // original/wiki 由 update-wiki.ts 独立管理，不参与原文树的孤儿清理
       const names = await readdir(path.join(root, entry.name))
       for (const name of names) {
         if (name.endsWith('.md')) {
