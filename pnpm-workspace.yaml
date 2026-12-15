@@ -1,2 +1,6 @@
 minimumReleaseAge: 0
+
+lockfile:
+  includeResolutionSettings: true
+
 autoDedupe: true

@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build-and-release:
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -37,8 +37,16 @@ jobs:
 
       - name: Build
         run: |
-          pnpm build
+          pnpm build-all
           ls -l dist/epub
+
+      # 5 个 epub 打包为单个 artifacts，GitHub 会自动压缩为一个 zip
+      - name: Upload epub artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: epubs
+          path: dist/epub/*.epub
+          if-no-files-found: error
 
       - name: Setup Pages
         uses: actions/configure-pages@v3
@@ -47,6 +55,28 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist/docs
+
+  # 发布 Release 暂时关闭，恢复时把 if 改为 ${{ true }}
+  release:
+    if: ${{ false }}
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v3
+        with:
+          fetch-depth: 0
+
+      - name: Download epubs artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: epubs
+          path: dist/epub
+
+      - name: Package books.zip
+        run: |
+          cd dist/epub
+          zip -r ../books.zip .
 
       - name: Configure Git
         run: |
@@ -94,11 +124,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+  # 部署暂时关闭，恢复时把 if 改为 ${{ true }}
   deploy:
+    if: ${{ false }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    needs: build-and-release
+    needs: build
     runs-on: ubuntu-latest
     name: Deploy
     steps:
