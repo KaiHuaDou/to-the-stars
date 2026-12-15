@@ -221,6 +221,18 @@ async function rssItemHtml(siteConfig: SiteConfig, it: ContentData): Promise<str
 // 补 /original/ 前缀后与 locale 页面 URL 匹配
 const enSidebar = prefixSidebar(buildSidebar('original'), '/original/')
 
+// 插件默认调用 `npx pagefind`，Windows 下命中 pnpm 的 npx shim 时会把 bin 解析到仓库外的错误路径；
+// 直接以当前 node 执行本地 pagefind CLI，绕开对 npx 的依赖
+const pagefindBin = fileURLToPath(new URL('../node_modules/pagefind/lib/runner/bin.cjs', import.meta.url))
+const pagefindCommand = [
+  `"${process.execPath}"`,
+  `"${pagefindBin}"`,
+  '--site',
+  `"${fileURLToPath(new URL('../dist/docs', import.meta.url))}"`,
+  '--exclude-selectors',
+  '"div.aside, a.header-anchor"',
+].join(' ')
+
 const config: UserConfig = {
   title: '魔法少女小圆 - 飞向星空',
   description:
@@ -310,6 +322,7 @@ const config: UserConfig = {
     publicDir: './static',
     plugins: [
       pagefindPlugin({
+        indexingCommand: pagefindCommand,
         customSearchQuery: (input: string) => {
           const segmenter = new Intl.Segmenter('zh-CN', { granularity: 'word' })
           const result: string[] = []
