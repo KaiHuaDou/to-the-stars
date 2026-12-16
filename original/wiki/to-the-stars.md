@@ -960,21 +960,43 @@ Volume III Summary
 
 ([AO3](https://archiveofourown.org/works/777002/chapters/206550906), [FFN](https://fanfiction.net/s/7406866/75)) Chapter 75: "Making Contact"
 
-> Ryouko is en route to the next Tentacle on her itinerary, /Eukleia-chasing, a Tentacle focused on personal honor and martial achievement. As one of the peripheral allies of Thinker-preserving, Eukleia-chasing would be a key ally at Consensus if they could be convinced.
+> [Ryouko](https://tts.determinismsucks.net/wiki/Ryouko) is forced to move on to visiting a new Tentacle, /Eukleia-chasing, which focused on personal honor and martial achievement, and which is a peripheral ally of /Thinker-preserving. En route, while trying to make sense of the attack on /Somatic-Diversity's lab, she shares information about the TCF conspiracy with Peace-cultivating.
 >
-> She takes the opportunity to preview her next destination, and reflects on recent events and communication with /Ahimsa-extending. She discusses with Peace-cultivating some of the nuances of their previous attempts to contact Humanity.
+> After introductions, /Eukleia-chasing requests that Ryouko hold a Kathan, an event where she will formally describe and display her memories to attendees, in order to better present her case.
 >
-> Ryouko arrives at one of /Eukleia-chasing's bases, meeting one of their Consuls, Sharp-Resonance. After introductions, Sharp-Resonance requests that Ryouko hold a Kathan soon, an event where she will formally describe and display her memories to attendees for perusal, with representatives present from other interested Tentacles invited as well, at Ryouko's request.
+> Meanwhile, [Asami](https://tts.determinismsucks.net/wiki/Asami), [Azrael](https://tts.determinismsucks.net/wiki/Azrael), [Simona](https://tts.determinismsucks.net/wiki/Simona), [Meiqing](https://tts.determinismsucks.net/wiki/Meiqing), and Pan (a relative of Meiqing's) visit Meiqing's relative "Auntie Shu", who is caretaker of their Matriarchy compound on the planet Sarnath. The goal is to audit the local copies of the Zhou Matriarchy's records, as part of cleanup and data reconciliation after the end of the TCF breach. While there, they quickly discover anomalies, but before they can fully analyze them, they are ambushed by magic-wielding drones. The ambush fails, and Azrael successfully captures one drone, who turns out to be heavily Reformatted. The girl unexpectedly dies of soul gem exhaustion despite Azrael's intervention—somehow, an enemy magical girl also had direct access the drone's soul, despite Azrael holding the drone's soul gem.
 >
-> Meanwhile, Asami, Azrael, Simona, Meiqing, and Pan (a newly-introduced member of Meiqing's family) visit Meiqing's family member Zhou Shu ("Auntie Shu"), who is caretaker of their Matriarchy compound on the planet Sarnath. The goal is to audit the local copies of the Zhou Matriarchy's records, as part of cleanup and data reconciliation after the disposing of the TCF breach. While there, they quickly discover anomalies between the local backed up records and the records uploaded to Earth.
+> Finally, Gracia, [Clarisse van Rossum](https://tts.determinismsucks.net/wiki/Clarisse_van_Rossum), and [Kyouko](https://tts.determinismsucks.net/wiki/Kyouko) arrive on [Yenisei](https://tts.determinismsucks.net/wiki/Yenisei), awaiting a promised rendezvous with [Misa Virani](https://tts.determinismsucks.net/wiki/Misa_Virani), there in lieu of [Homura](https://tts.determinismsucks.net/wiki/Homura). Misa arrives in the body of a human male, and begins explaining what Homura has been up to these past twenty years.
 >
-> Before they can fully analyze this, they are ambushed by magic wielding drones, who try and fail to detonate a magically-stealthed explosive device-Shu removes the explosive charge and throws it. Afterward, the six magical girls overpower their attackers, though Shu suffers bodyloss. While most escape, they capture one, who turns out to be heavily Reformatted and probably controlled. This girl nonetheless dies of soul gem exhaustion despite Azrael's intervention-some kind of remote controller with a different magical signature seems to be responsible.
+> ***
 >
-> Finally, Gracia, Clarisse van Rossum, and Kyouko are on Yenisei, awaiting a promised rendezvous with Misa Virani, there in lieu of Homura. Misa arrives in the body of a human male, and begins explaining the situation, explaining that souls can be distributed across multiple bodies, a technique Homura stole from the "their mutual enemies", providing Kyouko with a tranche of memories to view.
+> In short, while [Ryouko](https://tts.determinismsucks.net/wiki/Ryouko) continues to try win over Thinkers to her cause, [Asami](https://tts.determinismsucks.net/wiki/Asami) is attacked by TCF conspiracy drones.
+
+([AO3](https://archiveofourown.org/works/777002/chapters/243739246), [FFN](https://fanfiction.net/s/7406866/76)) Chapter 76: "Straying from the Light, Part One"
+
+> Misa relays to Kyouko, Gracia, and Clarisse the narrative of her recent life, beginning with her search for her friend Hermina, whose alleged soul gem failure struck her as suspicious. Misa is able to track her to New California, and with the help of a friend, to a remote facility on the planet where the unnamed conspiracy is experimenting on keeping soul gems deliberately on the brink of expiration. There, she finds and confronts and unknown magical, who turns out to be working with Homura, who also appears.
 >
-> \---
+> After a brief confrontation, Homura provides Misa with a tranche of memories, covering her life from her disappearance at New Athens onward.
 >
-> In short, Ryouko reaches /Eukleia-chasing and agrees to hold a Kathan, a memory-exploration for Thinker representatives. Asami, Azrael, Simona, and Meiqing are attacked at Meiqing's family compound while trying to investigate family records, and when they defeat their drone attackers, they learn something disturbing. On Yenisei, Gracia, Clarisse, and Kyouko meet Misa Virani in the cloned body of a civilian, and receive a tranche of memories promising to explain much.
+> After a period of wandering in the early war, Homura eventually makes her first encounter with members of the unknown conspiracy, a set of magic-using drones who intercept alien communications pods sent towards a human outpost by an erratically-behaving alien ship. Homura confronts these mysterious drones, who identify themselves as working for a fringe group that believes Governance's rule of Humanity is too restrictive, and that they can enable Humanity to achieve better utopias. Before the discussion can entirely finish, the alien ship that delivered the communications is destroyed by \*another\* alien ship, which then lands on-planet. A representative of the alien ship then confronts the drone magical girls, naming them as representatives of a group called "Utopia Unbound", who seem to be working together with the aliens. However, the two groups are not in harmony, and the alien makes clear the drones were not suppose to receive the alien communication pods, seizing then.
+>
+> After this alien leaves, the drone magical girls offer to take Homura to their leadership, claiming the leadership can explain their motives better. Homura agrees, secretly resolving only to gather information. They leave planet in two separate ships, but another alien ship then attempts to ambush Homura, clearly with the help of the drones. Homura is able to escape by commandeering the ship of the drone magical girls.
+>
+> Homura spenda period of timing trying to combat this unknown conspiracy on her own, before being directed by the Goddess back to New Athens, where she is on sight to observe Kyouko's founding of the Cult. Before she can leave, she is contacted by Yasuhiro Rin and Jeannette Smith, who have successfully found her, and she is able to persuade them to work with her, marking the beginnings of her own conspiracy, later called the Coordinating Group.
+>
+> The Group grows in size and ambition, but is unable initially to effectively counter Utopia Unbound, who has a breach in the TCF to work with and extensive capabilities. At the Goddess's direction, Homura passes an engraved plate full of information and text to another set of alien representatives, from context clearly from /Ahmisa-extending, marking successful contact with a "friendly" faction of aliens for the first time, though Homura has only a vague sense of what, exactly, the Goddess had her pass on.
+>
+> In response to the request, the alien faction eventually returns with a considerable amount of technology and knowledge, focused primarily on biotechnology, with the goal of enabling Humans to produce an individual capable of communicating directly with their race.
+>
+> To accomplish this goal, as well as establishing alternate TCF branches within Governance and injecting this technology into the war effort, Homura adopts the alias of Joanne Valentin, infiltrating Governance again for the first time.
+>
+> As Valentin, Homura sets into motion Ryouko's birth and modifications, and the organization settles in for the longer haul, at the Goddess's direction, working to counter Utopia Unbound in an escalating shadow conflict. This brings Homura's memory tranche up to the point Misa first met her.
+>
+> In a short postscript, Misa discusses the memories so far with Kyouko, Clarisse, and Gracia, who implore her to bring them back in contact with Homura. After a discussion, Misa shares yet more memories.
+>
+> ***
+>
+> In short, Misa discusses her joining Homura's conspiracy group (the Coordinating Group), providing Kyouko, Clarisse, and Gracia with some of the memories she received from Homura, which covers Homura's activities from New Athens onward. Homura encounters the "TCF conspiracy", later called Utopia Unbound, discovers they are working with the aliens making war on Humanity, and establishes her own conspiracy. At the Goddess's direction, she contacts /Ahimsa-extending, receives technology, and adopts the guise of Joanne Valentin, setting into motion the chain of events that will result on Shizuki Ryouko's birth.
 
 ***
 

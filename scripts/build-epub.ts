@@ -11,7 +11,7 @@ import { toHtml } from 'hast-util-to-html'
 import { unified } from 'unified'
 
 interface BookMeta {
-  /** 卷在 books 目录下的目录名 */
+  /** books 下的卷目录名 */
   dir: string
   id: string
   title: string
@@ -33,14 +33,14 @@ interface HastNode {
 }
 
 interface Chapter {
-  /** 同时是 Text/<id>.xhtml 文件名与 XML NCName id */
+  /** Text/<id>.xhtml 文件名与 XML NCName id */
   id: string
   title: string
   html: string
 }
 
 interface MediaFile {
-  /** Media/<name>，含扩展名 */
+  /** Media 文件名，含扩展名 */
   name: string
   buffer: Buffer
 }
@@ -71,10 +71,10 @@ const imageMimeTypes: Record<string, string> = {
   '.svg': 'image/svg+xml',
 }
 
-/** 章节 <dir>/<file> → 章节 id，供卷内互链改写 */
+/** <dir>/<file> → 章节 id，用于卷内互链 */
 let chaptersByPath = new Map<string, string>()
 
-/** 当前卷的图片收集表：绝对路径 → Media 文件，按首次出现去重排序 */
+/** 当前卷图片：绝对路径 → Media 文件，按首次出现排序 */
 let mediaByPath = new Map<string, MediaFile>()
 
 function escapeXml(value: string): string {
@@ -86,7 +86,7 @@ function escapeXml(value: string): string {
     .replaceAll("'", '&apos;')
 }
 
-/** 媒体文件在 manifest 里的 id；EPUB2 的 cover meta 引用的是 id 而非文件名，两处必须一致 */
+/** 媒体在 manifest 中的 id；EPUB2 cover meta 引用 id，须与 manifest 一致 */
 function mediaId(name: string): string {
   return name.replaceAll('.', '-')
 }
@@ -108,7 +108,7 @@ function nodeText(node: MdNode): string {
   return text
 }
 
-/** 章节内全部 image/link 内联节点，线性遍历改写 */
+/** 章节内 image/link 节点列表 */
 function inlineNodes(mdast: MdNode): MdNode[] {
   const result: MdNode[] = []
   visit(mdast, (it) => {
@@ -129,14 +129,14 @@ function compareString(left: string, right: string): number {
   return 0
 }
 
-/** 卷内章节排序：卷首页（readme.md）置顶，其余按文件名（编号前缀）升序 */
+/** 卷内排序：readme.md 置顶，其余按文件名升序 */
 function sortChapterFiles(files: string[]): string[] {
   const home = files.find((it) => it.toLowerCase() === 'readme.md')
   const chapters = files.filter((it) => it !== home).sort(compareString)
   return home ? [home, ...chapters] : chapters
 }
 
-/** 章节 id：readme 卷首页为 chap-000，其余取文件名数字前缀，无前缀回退文件名清洗结果 */
+/** 章节 id：readme.md 为 chap-000；其余取数字前缀，无前缀时清洗文件名 */
 function chapterId(file: string): string {
   if (file.toLowerCase() === 'readme.md') {
     return 'chap-000'
@@ -178,7 +178,7 @@ function rewriteContentLink(node: MdNode, abs: string): void {
   }
 }
 
-/** 收集图片为 Media/img-NNN（按首次出现去重排序）并改写引用；章节互链改写为 ./chap-NNN.xhtml */
+/** 收集图片为 Media/img-NNN 并改写引用；章节链接改为 ./chap-NNN.xhtml */
 function rewriteLinks(mdast: MdNode, absFile: string): void {
   for (const node of inlineNodes(mdast)) {
     const url = node.url ?? ''
@@ -193,7 +193,7 @@ function rewriteLinks(mdast: MdNode, absFile: string): void {
   }
 }
 
-/** 序列化时把 hast 布尔属性从 true 改为空串，结果才是 attr="" 的合法 XHTML */
+/** 布尔属性 true 转为空串，输出合法 XHTML */
 function fixBooleanAttributes(node: HastNode): void {
   const props = node.properties
   if (props) {
@@ -257,7 +257,7 @@ function navXhtml(meta: BookMeta, chapters: Chapter[]): string {
   const items = chapters
     .map((it) => `        <li><a href="./${escapeXml(it.id)}.xhtml">${escapeXml(it.title)}</a></li>`)
     .join('\n')
-  // 正文起点取第二个章节（第一个是卷首页），卷内无章节时不写 bodymatter（当前各卷都有章节，此处只作防御）
+  // bodymatter 指向首个正文章节（跳过卷首页）；无章节时省略
   const beginning = chapters[1]?.id ?? chapters[0]?.id
   const landmarks = [
     '        <li><a epub:type="cover" href="./cover.xhtml">cover</a></li>',
@@ -392,7 +392,7 @@ function zipMediaFiles(zip: JSZip, media: MediaFile[]): void {
 
 function buildZip(meta: BookMeta, book: RenderedBook): JSZip {
   const zip = new JSZip()
-  // 按 EPUB 规范，mimetype 条目必须是 ZIP 首条目且不压缩
+  // mimetype 须为 ZIP 首条目且不压缩
   zip.file('mimetype', 'application/epub+zip', { compression: 'STORE' })
   zip.file(
     'META-INF/container.xml',
