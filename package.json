@@ -14,8 +14,10 @@
     "lint:fix": "oxlint --fix",
     "lint": "oxlint",
     "preview": "vitepress preview .",
-    "update:source": "node scripts/update-source.ts",
-    "update:wiki": "node scripts/update-wiki.ts"
+    "update:source": "node scripts/update-source.ts --cache-dir cache/book-cache",
+    "update:source:cache": "node scripts/update-source.ts --from-file cache/book-cache/source.md",
+    "update:wiki": "node scripts/update-wiki.ts --html-cache cache/wiki-cache",
+    "update:wiki:cache": "node scripts/update-wiki.ts --from-html cache/wiki-cache"
   },
   "devDependencies": {
     "@ffflorian/jszip-cli": "^3.18.5",
@@ -52,5 +54,8 @@
     "vitepress-plugin-comment-with-giscus": "^1.1.15",
     "vitepress-plugin-pagefind": "^0.4.27",
     "vitepress-sidebar": "^1.41.0"
+  },
+  "engines": {
+    "node": ">=26"
   }
 }

@@ -51,16 +51,16 @@
 
 ### 常用命令
 
-| 命令 | 说明 |
-| --- | --- |
-| `pnpm i` | 安装依赖 |
-| `pnpm dev` | 启动本地开发服务器 |
-| `pnpm preview` | 预览构建后的站点 |
-| `pnpm build` | 构建文档站，输出到 `dist/docs` |
-| `pnpm build-book` | 生成 5 个 epub 到 `dist/epub`，并打包 `dist/books.zip` |
-| `pnpm build-all` | 构建文档站与 epub，并打包 `dist/books.zip` |
-| `pnpm deploy` | 用 `gh-pages` 手动发布文档站 |
-| `pnpm fmt`、`pnpm lint` | 格式化、lint |
+| 命令                    | 说明                                                   |
+| ----------------------- | ------------------------------------------------------ |
+| `pnpm i`                | 安装依赖                                               |
+| `pnpm dev`              | 启动本地开发服务器                                     |
+| `pnpm preview`          | 预览构建后的站点                                       |
+| `pnpm build`            | 构建文档站，输出到 `dist/docs`                         |
+| `pnpm build-book`       | 生成 5 个 epub 到 `dist/epub`，并打包 `dist/books.zip` |
+| `pnpm build-all`        | 构建文档站与 epub，并打包 `dist/books.zip`             |
+| `pnpm deploy`           | 用 `gh-pages` 手动发布文档站                           |
+| `pnpm fmt`、`pnpm lint` | 格式化、lint                                           |
 
 ### 发布与部署
 
