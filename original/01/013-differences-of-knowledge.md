@@ -34,7 +34,7 @@ It was supposed to be an informal gathering, so they showed up in casual wear, t
 
 The restaurant itself was an impressively windowed affair, dominating the outer ring of the building, with seats at the windows and lightly‐colored artificial wood paneling on the inner side. Ryouko had no idea where the kitchen was, but it didn't matter much, since the food and dishes were all dealt with by robotic carts that roamed the aisles, and the ordering was done off of a menu overlay that appeared before your eyes. Easy.
 
-At the moment, she was focusing herself on industriously cutting her steak into easily consumable pieces. She had been the first to order, since she knew the menu of the place reasonably well, but had received her food at the same time as everyone else, after their initial round of hors d'oeuvres. Robots were good at things like that.
+At the moment, she was focusing herself on industriously cutting her steak into easily consumable pieces. She had been the first to order, since she knew the menu of the place reasonably well, but the robots easily managed it so that everyone's entrees were prepared and delivered in sync a suitable period after the hors d'œuvres.
 
 Steak, for lunch, being eaten by a teenage girl, of all things, she mused. Some things just didn't matter in the future. Actually, that was something her grandfather would say. She didn't really have any idea why it would be strange to eat steak for lunch, or what being a teenage girl had to do with anything.
 
@@ -212,7 +212,7 @@ Ryouko looked at the other woman, who looked back at her with a curious, but ple
 
 She thought about it a moment, putting together something she could say in one burst.
 
-"I don't think there's too much to tell, honestly," she said. "My parents are scientists in the Prometheus Research Center, so they know more about the whole magical girl thing than usual. I got a lot of my information from them. They're loving, I guess—I mean that, I'm just not sure how to describe it. I suspect they've been trying to keep me from contracting, though I'm not sure why they'd think that'd be a risk."
+"I don't think there's too much to tell, honestly," she said. "My parents are scientists at the Prometheus Research Center, so they know more about the whole magical girl thing than usual. I got a lot of my information from them. They're loving, I guess—I mean that, I'm just not sure how to describe it. I suspect they've been trying to keep me from contracting, though I'm not sure why they'd think that'd be a risk."
 
 Did a smile just pass over Arisu's face? But no, Ryouko was looking now, and the psychiatrist's face was impassive.
 
@@ -616,7 +616,7 @@ It was a flat out lie, but the woman looked pleased to be recognized.
 
 "Thank you," Ryouko said politely.
 
-"I understand you contracted only recently," the woman said, "and your mentor is Field Marshal Tomoe and Kyouko. Is that right?"
+"I understand you contracted only recently," the woman said, "and your mentors are Field Marshal Tomoe and Kyouko. Is that right?"
 
 The question startled her, but Ryouko couldn't see any guile on the woman's face. The woman surely knew already that the answer was yes, but that didn't mean anything. She was certainly just making conversation.
 
@@ -846,7 +846,7 @@ He turned to face her, and she could see in his eyes that he was struggling with
 
 He surprised her by grabbing her hand and raising it up.
 
-"'Your gem your cockpit, your body your wings,'" he said, gesturing at her ring. "Have you ever heard that? No, of course not;"—he shook his head at himself—"it's censored from the public. But it's the motto of the *Magi Cæli,* the Space Corps. They, more than anyone, learn just how inhuman they are, and they suffer some the highest rates of body loss of any of the branches. They are the only ones told the truth in training; the rest of you are told only to save the gems of your comrades, that the MSY has ways to save them."
+"'Your gem your cockpit, your body your wings,'" he said, gesturing at her ring. "Have you ever heard that? No, of course not;"—he shook his head at himself—"it's censored from the public. But it's the motto of the *Magi Cæli,* the Space Corps. They, more than anyone, learn just how inhuman they are, and they suffer some the highest rates of bodyloss of any of the branches. They are the only ones told the truth in training; the rest of you are told only to save the gems of your comrades, that the MSY has ways to save them."
 
 He dropped her hand and, with a slight lurch, they stopped. Ryouko was surprised; she had somehow missed the fact that they were approaching a walkway.
 

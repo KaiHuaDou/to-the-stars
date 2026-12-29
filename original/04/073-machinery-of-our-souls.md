@@ -270,7 +270,7 @@ Yuma had been furious. Rin and Jeannette had been part of her inner circle when 
 
 What did it all mean? There were plenty of theories to sift through, but by now the leading edge of evidence collection was complete; they were there to see if there was anything *left*, and anything that might be learned by, say, infiltrating the local alien force, with the assistance of the spec ops unit traveling with them.
 
-Not that *she* would be involved in anything so dangerous, or even be allowed to go on‐planet. No, she and her wormhole powers were too valuable, so she would stay in orbit on the cruiser HSS Mandela, which could exit the system at the first sign of trouble.
+Not that *she* would be involved in anything so dangerous, or even be allowed to go on‐planet. No, she and her wormhole powers were too valuable, so she would stay in orbit on the cruiser *HSS Mandela*, which could exit the system at the first sign of trouble.
 
 She sensed Simona approaching, the soul gem signature veering down the corridor towards her alcove.
 
@@ -484,7 +484,7 @@ There was an active silence on their telepathy channel for a few seconds, especi
 
 *We've just finished collecting the surviving physical hardware for analysis,* Patricia said, holding up a sealed preservation canister—the Spec Ops behind her were carrying more.
 
-*Let's get out of here before they nuke the place,* Ayra thought, readying her teleportation magic. *The squid know damn well how important intelligence is.*
+*Let's get out of here before they nuke the place,* Arya thought, readying her teleportation magic. *The squid know damn well how important intelligence is.*
 
 ---
 

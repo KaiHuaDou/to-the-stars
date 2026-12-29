@@ -8,7 +8,7 @@
 >
 > But you know what? That's not really what gets to me. When I was young, I saw almost every part of Earth. Almost every country, in the course of various wars, events, history. None of that is the same anymore. Not just the nation‐states, but the *people*. Where they live. *How* they live.
 >
-> Everything was changed by the wars. You can't empty a world out without emptying out its homes. The bustle of New York City, the towers of the Middle East, the ridiculous *crowds* of India, old Rome—all of that is gone now. We've tried to rebuild the really important stuff, but it's not organic. I've tried visiting—sometimes it feels like even the residents are just lingering tourists.
+> Everything was changed by the wars. The bustle of New York City, the towers of the Middle East, the ridiculous *crowds* of India, old Rome—all of that is gone now. You can't empty a world out without emptying out its homes. We've tried to rebuild the really important stuff, but it's not organic. I've tried visiting—sometimes it feels like even the residents are just lingering tourists.
 >
 > It's funny what survives, though. No one has strictly needed to farm in centuries, and Governance gives every incentive to move into the city, but a few people still insist on living out on the land, working out there even. There are still farms, plantations, ranches, and thank heaven for that.
 >
@@ -24,7 +24,7 @@
 
 "I have to say, I did not expect such a personal visit," Director Volokhov said, escorting his guest down the hallway. "I would have prepared more with more warning. As it is, I hardly have a reception fit for the occasion."
 
-"That won't be necessary," Mami said, shaking her head. "This is just a stopover. I wanted to talk to the girls here personally, since I was so close already. You're really not that far from *Carthago*."
+"That won't be necessary," Mami said, shaking her head. "This is just a stopover. I wanted to talk to the girls here personally, since I was so close already. You're really not that far from Carthago."
 
 She wasn't being entirely honest, of course. The recent successes aboard Adept Blue, and the corresponding task of turning them to Humanity's best advantage, had been occupying much of her mind lately. But no amount of hospitality that Volokhov could place on her would make the job easier.
 

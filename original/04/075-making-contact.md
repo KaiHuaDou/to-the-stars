@@ -718,7 +718,7 @@ Misa squeezed her eyes shut, unhappy about something, then continued in a differ
 
 But it wasn't telepathy, which was the obvious choice for secure communication. Instead, it was a standard person‐to‐person military transmission, the kind of thing Mr. David shouldn't have even had access to. Was this version of Misa incapable of telepathy?
 
-As magical girls, they could scrub the records from Governance records. Was Misa also relying on that?
+As magical girls, they could scrub the logs from Governance records. Was Misa also relying on that?
 
 Kyouko gave Misa a strange look.
 

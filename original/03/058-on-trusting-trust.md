@@ -6,7 +6,7 @@
 
 > "It is a common misconception that Governance is free of conspiracy, that this is guaranteed by the TCF. After all, if you are *sure* that every system shares your system of values, what harm is there in letting every system know what there is to know? They wouldn't act against you."
 >
-> "This naive view is allowed to propagate by Governance, but falls apart under even casual scrutiny. After all, if this were really true, why would Governance maintain a classification system?"
+> "This naïve view is allowed to propagate by Governance, but falls apart under even casual scrutiny. After all, if this were really true, why would Governance maintain a classification system?"
 >
 > "Governance has secrets. Secrets imply groups of people operating in secrecy. Conspiracy follows immediately."
 >
@@ -60,7 +60,7 @@ The bubble reshaped itself, molding around the paper and turning into what looke
 
 ---
 
-It was, Yuma thought, profoundly unsettling to wait for a teapot to boil.
+It was, Yuma thought, profoundly unsettling to wait for a kettle to boil.
 
 On the one hand, it reminded her just how long it had been since she had last done something so low‐tech, so unnecessary by modern standards. On the other hand, it reminded her that she was too used to running at inhuman subjective speeds. She kept finding herself drifting into an accelerated mindstate, in which waiting for a pot of water to boil was like waiting for an eternity to pass.
 
@@ -92,13 +92,13 @@ Yuma rolled her eyes, then did her best pouting expression, letting Tsumugi pat 
 
 "Well, look at that, the water is boiling," Tsumugi said. "I guess I distracted you enough."
 
-Indeed it was, the lid on the pot rattling quietly. Yuma turned the stove off, reaching over with an oven mitt to grab the burning‐hot metal handle. No sense injuring herself even if she could heal it easily.
+Indeed it was, the lid on the kettle rattling quietly. Yuma turned the stove off, reaching over with an oven mitt to grab the burning‐hot metal handle. No sense injuring herself even if she could heal it easily.
 
 She shook her head at the situation. Tsumugi had been eccentric even before she had retired from her bigger duties to return home and manage an MSY safe house. But it was hard to say she had made the wrong choice. Some Ancients envied her her simple satisfaction with life.
 
-Yuma carried the pot of water out to the sitting room, Tsumugi following close behind to slide the *shoji* open, balancing a tray of snacks on one hand.
+Yuma carried the kettle of water out to the sitting room, Tsumugi following close behind to slide the *shoji* open, balancing a tray of snacks on one hand.
 
-They sat carefully, in the traditional style, and she let Tsumugi pour the tea, letting herself settle back into thought.
+They sat carefully, in the traditional style, and she let Tsumugi steep and pour the tea, letting herself settle back into thought.
 
 Where had she been…
 
@@ -326,7 +326,7 @@ Yuma paused rhetorically, as if to think, even though she already knew what she 
 
 She paused again, making a show of taking a deep breath. This would be a long one.
 
-"Suppose for the sake of argument that Valentin really is who this letter implies she is. Then we would have to think that Homura is behind the circumstances surrounding Shizuki Ryouko, the new TCF frameworks, the new tactical computers, and even some of the disappearances, if your Far Seer vision is to be credited. Over the same period of time, Kyouko‐nee‐chan abruptly decided to found a cult, one with unusual success that seems to funnel recruits to this magical ribbon left behind by Homura."
+"Suppose for the sake of argument that Valentin really is who this letter implies she is. Then we would have to think that Homura is behind the circumstances surrounding Shizuki Ryouko, the new TCF frameworks, the new tactical computers, and even some of the disappearances, if your Far Seers vision is to be credited. Over the same period of time, Kyouko‐nee‐chan abruptly decided to found a cult, one with unusual success that seems to funnel recruits to this magical ribbon left behind by Homura."
 
 "When Ryouko reaches contracting age, she and Simona are attacked by a suspicious demon horde spawned from supersaturated grief cubes, with Joanne Valentin nearby. She is saved by Mami‐nee‐san, who also happened to be nearby, and who immediately makes herself the girl's mentor, surely a rarity. Then Kyouko‐nee‐chan shows up almost immediately and makes herself the girl's *other* mentor, a super‐rarity. Then they go on to arrange all aspects of the girl's life and career up until now, a career which intersects neatly with the Orpheus mission, X‐25, Project Armstrong, Homura's students Nana and Azrael, Adept Blue, the TacComps, and on and on and on. You have to admit the coincidences are *striking*."
 

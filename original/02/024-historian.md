@@ -258,7 +258,7 @@ The girl saw Ryouko looking and grinned, descending rapidly down the steps, bag 
 
 The group stared back at her blankly, except Nadya, who looked thoughtful. The team leader reached into the gift bag she had been carrying, extracting a large glass bottle filled with a clear transparent fluid. Before Ryouko could endeavor to move her head so she could read the front side of the Russian label, Nadya stepped forward, presenting the bottle, looking self‐satisfied.
 
-"Oooh," Clarisse chorused melodiously, looking impressed. "Non‐synthesized vodka. High-quality too. Oh, Nadya, you shouldn't have!"
+"Oooh," Clarisse chorused melodiously, looking impressed. "Non‐synthesized vodka. High‐quality too. Oh, Nadya, you shouldn't have!"
 
 The two girls embraced warmly, as the eyes of the rest of the group collectively grew wider.
 

@@ -12,7 +12,7 @@
 >
 > — "*Primary School Civics: Sixth Level Resource on Colonial Organization,*" excerpt.
 
-> "Like everything else, utopia rests in the eye of the soul. Let's not pat ourselves on the back, thinking we've built the perfect world for everybody, for every*thing*. Eudaimonia conforms to the shape of human values, and the evidence we have is that those values vary quite a bit. That's a state of affairs that, by the way, is unheard of in any other species, at least if you believe the Incubators. But even the Incubators have values…"
+> "Like everything else, utopia rests in the eye of the soul. Let's not pat ourselves on the back, thinking we've built the perfect world for everybody, for every*thing*. Eudaimonia conforms to the shape of human values, and the evidence we have is that those values vary quite a bit. That's a state of affairs that, by the way, is unheard of in any other advanced species, at least if you believe the Incubators. But even the Incubators have values…"
 >
 > — Akemi Homura, meeting transcript of the Leadership Subcommittee on Human Development, 2411.
 

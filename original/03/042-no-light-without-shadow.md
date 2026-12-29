@@ -112,7 +112,7 @@ Kana smiled slightly.
 
 "That seems to summarize it, yes," Mami said.
 
-"Back to the previous topic," Clarisse van Rossum said. "It seems to me that what is worrisome is not any one of these issues in particular, but all that is happening now taken together, in gestalt. We have rogue drones attacking our leaders, respected magical girls dying without cause, a rogue colony with impossible technology experimenting on magical girls, and transports being attacked deep behind the lines when traveling randomized trajectories. Things that should not be happening *are,* and that is not all that is going on, is there?"
+"Back to the previous topic," Clarisse van Rossum said. "It seems to me that what is worrisome is not any one of these issues in particular, but all that is happening now taken together, in gestalt. We have rogue drones attacking our leaders, respected magical girls dying without cause, a rogue colony with impossible technology experimenting on magical girls, and transports being attacked deep behind the lines when traveling randomized trajectories. Things that should not be happening *are,* and that is not all that is going on, either."
 
 She peered in the direction of Mami and Kyouko, both of whom were aware what had to come next on the meeting agenda.
 

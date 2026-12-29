@@ -124,7 +124,7 @@ She wondered what Peace‐cultivating would think, if he knew about how Asami's 
 
 The alien sent nothing further, so Ryouko closed their telepathic connection, uncertain what she had achieved.
 
-*It's not exactly a Hollywood romance,* Clarisse thought. *But I think he has a point about pref‐spec‐modification. I'd argue that humans push themselves into enjoying all kinds of things, including relationships. You did it yourself, with Asami,*apart*from your empathy‐organ. When you pushed yourself to tell Asami you loved her, for example, you didn't activate it. I'm not sure the type of chemicals or organ involved really matter, ultimately.*
+*It's not exactly a Hollywood romance,* Clarisse thought. *But I think he has a point about pref‐spec‐modification. I'd argue that humans push themselves into enjoying all kinds of things, including relationships. You did it yourself, with Asami,* apart *from your empathy‐organ. When you pushed yourself to tell Asami you loved her, for example, you didn't activate it. I'm not sure the type of chemicals or organ involved really matter, ultimately.*
 
 *It's a bold claim to say that the alien organ in my brain doesn't really matter,* Ryouko thought sardonically.
 
@@ -154,7 +154,9 @@ She continued:
 
 She thought about those lines. Ryouko liked explicit, even pedantic explanations of feeling, so being direct was fine. And if she sounded more formal than usual: well, it was a letter. So what? But where was she going with this?
 
-> I thought I could relax when it was all over, but instead I find myself stuck in a state of tension. Your old friend—it's kind of funny to me to call her that—Mami‐san got caught by a reporter visiting the Ribbon, along with *Chitose Yuma*, and they were overheard talking about their visions with the Goddess. So *now* there's going to be news about that, and they're going to have to explain about all that, and why they think you're alive.
+> Speaking of awkward, I also had to watch your mom and aunt get into a big fight *at* the funeral. The good kind of fight, in a way, because they both miss and care about you, but Nana is more understanding of why you chose to risk everything. Still, wording that as "Ryouko‐chan chose a hero's death" didn't go over very well.
+>
+> I thought I could at least relax when it was all over, but instead I find myself stuck in a state of tension. Your old friend—it's kind of funny to me to call her that—Mami‐san got caught by a reporter visiting the Ribbon, along with *Chitose Yuma*, and they were overheard talking about their visions with the Goddess. So *now* there's going to be news about that, and they're going to have to explain about all that, and why they think you're alive.
 
 Asami paused for a moment.
 
@@ -178,7 +180,7 @@ Kyouko offered her the chance to discuss some questions in private, and she inte
 
 So she changed outfits and rearranged her hair, making sure to display prominently the flower Ryouko had given her, which had settled in quite well among the strands, and even attracted the occasional bee or butterfly. She had made sure *everyone* knew where it was from.
 
-It was a short trip over to Kyouko's office in the Mitakihara Armory, too short to give her much time to continue her letter, especially not when she passed right by the construction site encompassing the former Prometheus Research Institute, giving her a view that was worth paying attention to.
+It was a short trip over to Kyouko's office in the Mitakihara Armory, too short to give her much time to continue her letter, especially not when she passed right by the construction site encompassing the former Prometheus Research Center, giving her a view that was worth paying attention to.
 
 She had been to this meeting spot a few times already. While she still felt a bit out of place there, amidst the Cult of Hope, she had been feeling more positive about them lately. They believed her about Ryouko, after all.
 
@@ -260,7 +262,7 @@ Asami mentally noted the lack of honorific on "Homura".
 
 "Well, I can't say I object to working with her," she said. "Honestly, I'm a bit relieved it's her."
 
-"Not just her," Kyouko said. "There's a small working group we're trying to get off the ground. The main angle will be tracking down Homura but it won't be limited to that, just because of how much crossover there is with dealing with the TCF conspiracy. That being said, everyone involved has some connection to the topic, and even better, you should already be familiar with most of them. There's Shizuki‐san's aunt, Shizuki Nana, who used to own this case file. There's your training cohort colleague Zhou Meiqing, who was her new recent recruit. And then there's Simona del Mago."
+"Not just her," Kyouko said. "There's a small working group we're trying to get off the ground. The main angle will be tracking down Homura but it won't be limited to that, just because of how much crossover there is with dealing with the TCF conspiracy. That being said, everyone involved has some connection to the topic, and even better, you should already be familiar with most of them. There's Shizuki‐san's aunt, Kuroi Nana, who used to own this case file. There's your training cohort colleague Zhou Meiqing, who was her new recent recruit. And then there's Simona del Mago."
 
 Kyouko paused meaningfully, letting Asami catch up with the sentence.
 
@@ -390,7 +392,7 @@ Not that Ryouko would have welcomed the process; even Peace‐cultivating broach
 
 She hadn't tried to explain the concept of the Goddess to them.
 
-There were other worries that weighed on her mind. None of them were *entirely* sure that she had eluded Thinker‐Preserving's scans, and no matter how much the ship vouchsafed that an attack was impossible here, she couldn't help but be paranoid.
+There were other worries that weighed on her mind. None of them were *entirely* sure that she had eluded /Thinker‐preserving's scans, and no matter how much the ship vouchsafed that an attack was impossible here, she couldn't help but be paranoid.
 
 There was at least little time left to be worried. From here it wasn't far to one of /Ahimsa‐extending's core population centers, Water Circle, near the galactic core. By wormhole, it was only one jump away, though it still required them to transit to and from a nearby black hole, a process that would take about a day.
 
@@ -464,7 +466,7 @@ One of the alien's two eyes watched Ryouko as they said this—a meaningful piec
 
 Lush‐Botanist responded:
 
-*μ·Even more abstruse, I argue, though I know 3n79lRl⊃Universe‐grasping's perplexity better now|μο∪·Low‐grade reality‐distortion, as you predicted|ο∪·In its technical workings, yes, but we are learning about its role in Human life—for example, we have surmised‒73% that Shizuki Ryouko⊃??? and Clarisse⊃??? currently require reality‐warping to survive*
+*μ·Even more abstruse, I argue, though I know 3n79lRl⊃Universe‐grasping's perplexity better now|μο∪·Low‐grade reality‐distortion, as you predicted|ο∪·In its technical workings, yes, but we are learning about its role in Human life—for example, we have surmised‒73% that Shizuki‐Ryouko⊃??? and Clarisse⊃??? currently require reality‐warping to survive*
 
 It didn't take a detailed understanding of Cephalopods for Ryouko to realize they were talking around her. What was interesting was that they were doing it in front of her—did they think she didn't care? Or did it just not matter?
 
@@ -472,13 +474,13 @@ It didn't take a detailed understanding of Cephalopods for Ryouko to realize the
 
 There was a brief telepathic silence.
 
-*·There will be time to consider such matters at length soon—as there is no immediate urgency, Shizuki Ryouko⊃??? and Clarisse⊃??? may as well take some time to adapt to their new surroundings|ৡ·We will meet again in one local‐day*
+*·There will be time to consider such matters at length soon—as there is no immediate urgency, Shizuki‐Ryouko⊃??? and Clarisse⊃??? may as well take some time to adapt to their new surroundings|ৡ·We will meet again in one local‐day*
 
 It folded all of its arms in front of it in the gesture of farewell, then turned and ambled away with a slight rumbling.
 
 Lush‐Botanist turned to Ryouko.
 
-*μ·Survival‐Optimizer strongly opposed accepting Akemi Homura⊃Divine‐seeking's request to retrieve you|ν·In the meeting tomorrow, do not be afraid to speak—administrator‐specialists are garrulous and can manage many simultaneous threads*
+*μ·Survival‐Optimizer strongly opposed accepting Akemi‐Homura⊃Divine‐seeking's request to retrieve you|ν·In the meeting tomorrow, do not be afraid to speak—administrator‐specialists are garrulous and can manage many simultaneous threads*
 
 With that disturbing tidbit of Thinker politics imparted, they started heading towards a waiting tramcar. Some of the nearby crowd realized that their conversation was over and started sending her and Clarisse greetings and empathize‐open requests. She returned tentative replies to all of it, including passing along some messages from Clarisse, though she declined to read anyone else's pref‐spec—it was too mentally taxing, and she had yet to figure out how to avoid running the full comprehension process. She would have to ask about that later.
 
@@ -486,7 +488,7 @@ To her surprise, Feathered‐Defender didn't rejoin them. Instead, she spotted t
 
 Then she saw the other animals around the pond and Clarisse poked her mentally, so that she turned and stopped dead in her tracks. There, at what had been the edges of her peripheral vision, was unmistakably a giraffe, just making its way through the tall grass. She was confident no amount of convergent evolution could reproduce all those details.
 
-*·This habitat is populated by species from the Milky Way, collected by Consensus/Thinker‐Preserving—part of our agreement with them specifies that they bring back whatever specimens they can, particularly if the species is in serious danger from combat operations|·This creature is popular, but unfortunately lonely—we were told it was recovered from a Human preserve, but that its companions had perished*
+*·This habitat is populated by species from the Milky Way, collected by Consensus/Thinker‐preserving—part of our agreement with them specifies that they bring back whatever specimens they can, particularly if the species is in serious danger from combat operations|·This creature is popular, but unfortunately lonely—we were told it was recovered from a Human preserve, but that its companions had perished*
 
 Now that she looked around, she could plausibly identify several of the grass species, and a squirrel‐like rodent that skittered by. Not as definitely as the giraffe, but all were from colony worlds that had fallen to the aliens.
 
@@ -516,7 +518,7 @@ When she had imagined an alien space colony, she had imagined holograms and mach
 
 Perhaps she should have, she realized. It was as much a demonstration of technological mastery as the holograms would have been.
 
-They traced their way around the edge of a small hillock, and a residence tower came into view, sand‐white and carved into a spiral around the hill. Circular doorways opened onto tenuous grey ramps downward, seemingly without regard for efficiency or even safety; there were no railings.
+They traced their way around the edge of a small hillock, and a residence tower came into view, sand‐white and carved into a spiral around the hill. Circular doorways opened onto tenuous gray ramps downward, seemingly without regard for efficiency or even safety; there were no railings.
 
 Her own room was right at the bottom, and the door that slid open led to a set of accommodations that were broadly similar to those on board the ship.
 
@@ -596,7 +598,7 @@ That thought only made her anxious, and she resisted the temptation to hide her 
 
 Survival‐Optimizer motioned to speak, raising the two outermost tendrils of his mouth in the traditional gesture. It struck Ryouko as an uncannily human touch, among all the surrealness.
 
-*ৡ·Let us begin|μ·I will not dispute Shizuki Ryouko⊃???'s sincerity with regard to her key assertions, though there remains room for both strategic deception and reality‐distortion|ξ·Our updated models strongly suggest‒88% that we and the Consensus have been complicit in the mass extermination of sapients—that we have failed in our goals|ν·Our updated models suggest‒43% a breach of Consensus, with exponentially unpredictable and negative possibilities—action must be taken to determine the truth, and we must alert our allies|μ+·Deception which, in most predicted scenarios, would be understandable given her species' circumstances*
+*ৡ·Let us begin|μ·I will not dispute Shizuki‐Ryouko⊃???'s sincerity with regard to her key assertions, though there remains room for both strategic deception and reality‐distortion|ξ·Our updated models strongly suggest‒88% that we and the Consensus have been complicit in the mass extermination of sapients—that we have failed in our goals|ν·Our updated models suggest‒43% a breach of Consensus, with exponentially unpredictable and negative possibilities—action must be taken to determine the truth, and we must alert our allies|μ+·Deception which, in most predicted scenarios, would be understandable given her species' circumstances*
 
 Another administrator, FTuNStB⊃Species‐harmonizer, immediately replied:
 
@@ -614,11 +616,11 @@ Yet another administrator, 1NbCb9W⊃Cooperator, spoke:
 
 Ryouko was beginning to lose track of the varying conversation threads, even with Clarisse helping, packaging the information into temporally distinct chunks as best she could. All the administrators spoke at once, discussing every topic simultaneously, sometimes in ways that intersected each other, and Ryouko quickly found a sense of paralysis wash over her, her eyes darting over the administrators and the other attendees, who seemed to be mostly an audience.
 
-She took a stabilizing breath, and decided: rather than try to consider it all at once—including the numerous threads discussing detailed Tentacle diplomacy, espionage, and other reactions—she would focus on the narrow topics that involved *her*. Cooperator's proposal to inform the Consensus Core quickly gained steam, with those in attendance averring that if they could get the other Tentacles to join them, the unprecedented nature of multiple Tentacles making an accusation would be sufficient to gain credibility—but convincing the other Tentacles to take such a large step would require showing Ryouko and Clarisse to them. And at that point was there any reason not to show them to Consensus Core? It would be admitting to some technical violations of /Thinker‐Preserving's mandate to conduct the war, but did anyone really care about such things under the circumstances?
+She took a stabilizing breath, and decided: rather than try to consider it all at once—including the numerous threads discussing detailed Tentacle diplomacy, espionage, and other reactions—she would focus on the narrow topics that involved *her*. Cooperator's proposal to inform the Consensus Core quickly gained steam, with those in attendance averring that if they could get the other Tentacles to join them, the unprecedented nature of multiple Tentacles making an accusation would be sufficient to gain credibility—but convincing the other Tentacles to take such a large step would require showing Ryouko and Clarisse to them. And at that point was there any reason not to show them to Consensus Core? It would be admitting to some technical violations of /Thinker‐preserving's mandate to conduct the war, but did anyone really care about such things under the circumstances?
 
 It seemed Lush‐Botanist had been right—they would indeed be brought before Consensus proper.
 
-*ξ·We will be willing to meet with any party you need us to, if it's a matter of proving our sincerity|ξ+·As long as our safety is assured,* Ryouko thought, when she had girded herself enough to say something. *ξ·As you know, it is a matter of our species' survival—self‐interested though it is, I must implore you to exert all efforts to stop /Thinker‐Preserving's genocide|ξ+·Your resources far exceed ours*
+*ξ·We will be willing to meet with any party you need us to, if it's a matter of proving our sincerity|ξ+·As long as our safety is assured,* Ryouko thought, when she had girded herself enough to say something. *ξ·As you know, it is a matter of our species' survival—self‐interested though it is, I must implore you to exert all efforts to stop /Thinker‐preserving's genocide|ξ+·Your resources far exceed ours*
 
 She and Clarisse had been given plenty of time to reflect on what they had seen, and the sheer magnitude of the Cephalopod diaspora. As Clarisse had put it, bringing even a single Tentacle unambiguously to "their side" would be an incredible coup—a chance at several, or the Consensus Core itself, was something they had to grab with both hands. This was, quite possibly, the most important thing she would ever do, and she found herself shivering with the effort of containing her emotion. If they were monitoring her physiology, as she was sure they were, they would doubtlessly notice.
 
@@ -648,7 +650,7 @@ Survival‐Optimizer was again the one to respond to her:
 
 The Incubators would never allow that, of course.
 
-*μ·I must warn you of something else, then|μ+·I believe based on my last combat experience near /Thinker‐Preserving's pulsar mines that they have identified me individually, or at least my reality‐warping powers|μ+·They may use this to undermine trust, claiming I am a known and potent threat using my reality‐warping powers to mislead or corrupt you|||||π·We know of no way to do so*
+*μ·I must warn you of something else, then|μ+·I believe based on my last combat experience near /Thinker‐preserving's pulsar mines that they have identified me individually, or at least my reality‐warping powers|μ+·They may use this to undermine trust, claiming I am a known and potent threat using my reality‐warping powers to mislead or corrupt you|||||π·We know of no way to do so*
 
 A loaded set of statements: the former they felt she would have to confess at some point, and the latter was… at least approximately true.
 
@@ -656,7 +658,7 @@ Cooperator commented:
 
 *ξ∪·In your presence, no argument is logically complete, a crisis of facts|ξ+·Even now, our instruments detect low‐level physical irregularities|ξ∪·No solution converges absolutely when viewed from the outside|ν+·Only direct demonstration to other Tentacles will convince|π·We will leave this topic for now, but will request scientific study of your powers|π+·Consensus/Comprehending will be the best equipped*
 
-Ryouko neglected the threads about scientific study, which would be interpreted as not wanting to commit—which was true. She admitted being curious what the aliens would find, but the prospect of being an alien lab specimen made her nervous, at best—and Clarise made sure not to hide her physiological reaction.
+Ryouko neglected the threads about scientific study, which would be interpreted as not wanting to commit—which was true. She admitted being curious what the aliens would find, but the prospect of being an alien lab specimen made her nervous, at best—and Clarisse made sure not to hide her physiological reaction.
 
 To her relief, no one pressed her on the matter, instead focusing on the other topic, which she did not yet fully understand. Fortunately, the discussion clarified: in the presence of reality‐distortion and with so limited information, anything was theoretically possible, including Ryouko maliciously altering everyone in her vicinity. Given their safeguards—which they did not elaborate to her—it was *unlikely*, and they were willing to take a minute risk, even to the point of meeting her in person—but that might not extend to all factions and observers.
 
@@ -674,7 +676,7 @@ Ryouko thought back to, and Clarisse played back, her memories of the incident. 
 
 *|μ·More mysteries, then|μ·A lie about this could have profound implications—this truth may become a great ally*
 
-It was obvious that what she said had again greatly perturbed the aliens, and the tenor of the conversation around her reflected that, filled with discussion of *uncertainty* and *unprecedented* and *contingencies*. For a few minutes she sat there, quietly absorbing the threads around her, fielding a handful of minor questions about her species—no, reality‐warping was not a universal phenotypic trait, yes, as far as she knew, all humans had similarly variable pref‐specs, though Clarisse added that some human‐made AIs might not. And yes, the Human government would welcome peace, particularly with those who knew nothing of the atrocities committed by /Thinker‐Preserving.
+It was obvious that what she said had again greatly perturbed the aliens, and the tenor of the conversation around her reflected that, filled with discussion of *uncertainty* and *unprecedented* and *contingencies*. For a few minutes she sat there, quietly absorbing the threads around her, fielding a handful of minor questions about her species—no, reality‐warping was not a universal phenotypic trait, yes, as far as she knew, all humans had similarly variable pref‐specs, though Clarisse added that some human‐made AIs might not. And yes, the Human government would welcome peace, particularly with those who knew nothing of the atrocities committed by /Thinker‐preserving.
 
 She felt some of the tension leave her; these were much easier topics.
 
@@ -682,7 +684,7 @@ In the last case, Ryouko even had a message to relay: Tomoe Mami's message to th
 
 Finally, Survival‐Optimizer thought:
 
-*μ·We have agreed to dismiss you for now, to avoid wasting your time|μ+·There may be other questions for you later|ξ·It will likely interest you to know that it was I who insisted agents be sent to try to contact, confine, and collect you at the pulsar, as Akemi Homura⊂Divine‐seeking had already given us knowledge of your powers|ξ+·She predicted you would arrive at a certain set of coordinates in deep space after the pulsar detonation, but we were not confident, and it was an opportune chance to test the limits of her predictions of the future|π?·You do not share Divine‐seeking's ability to predict the future, do you*
+*μ·We have agreed to dismiss you for now, to avoid wasting your time|μ+·There may be other questions for you later|ξ·It will likely interest you to know that it was I who insisted agents be sent to try to contact, confine, and collect you at the pulsar, as Akemi Homura⊃Divine‐seeking had already given us knowledge of your powers|ξ+·She predicted you would arrive at a certain set of coordinates in deep space after the pulsar detonation, but we were not confident, and it was an opportune chance to test the limits of her predictions of the future|π?·You do not share Divine‐seeking's ability to predict the future, do you*
 
 *||||π·I do not*
 
@@ -702,15 +704,15 @@ Appendix: "A Demographic Overview of Thinker Civilization"
 
 > Governance eschatological studies have long expected that thanks to the nature of exponential growth, any encounter with a materially‐superior civilization would be an encounter with a *vastly*‐superior civilization. Unfortunately for the hopes of military planners, what information I have been given about the Thinker Consensus fails to contradict this notion.
 >
-> It is necessary to predicate this topic with the caveat that this analysis is based primarily on information I was given by a Thinker Tentacle, stylizing itself as (the rough Standard translation) "/Ahimsa‐extending". However, I have been given little reason to doubt their sincerity, and what Shizuki Ryouko and I have seen is consistent with the information I have provided…
+> It is necessary to predicate this topic with the caveat that this analysis is based primarily on information I was given by a Thinker Tentacle, stylizing itself as (the rough Standard translation) "/Ahimsa‐extending". However, I have been given little reason to doubt their sincerity, and what Shizuki Ryouko and I have seen is consistent with the information I have been provided…
 >
 > […]
 >
 > Thinker population in the Andromeda galaxy is remarkably sparse, two orders of magnitude less than the Governance average per unit area, and thus eight less than even the most conservative estimates of maximal developed population density, in which a hypothesized civilization avoids extensive space habitats, hyperdense planning, or uploading. This observed sparsity is despite the fact that the Thinkers are clearly capable of all of those population practices, and at least some Tentacles willingly adopt them.
 >
-> This seemingly strange paradox is explicable in light of alien history, society, and galactic context. The Thinkers emerged from a stringent population bottleneck into a Triangulum galaxy devoid of sapient competition, and with a societal structure that encouraged fragmentation and separation. Once it was clear that the galaxy was empty and when FTL technology had been sufficiently developed, the Consensus rapidly moved to divide Triangulum between just over fifty tentacles, each of which had relatively minute populations.
+> This seemingly strange paradox is explicable in light of alien history, society, and galactic context. The Thinkers emerged from a stringent population bottleneck into a Triangulum galaxy devoid of sapient competition, and with a societal structure that encouraged fragmentation and separation. Once it was clear that the galaxy was empty and when FTL technology had been sufficiently developed, the Consensus rapidly moved to divide Triangulum between just over fifty Tentacles, each of which had relatively minute populations.
 >
-> This arrangement has since expanded into the much larger, neighboring Andromeda galaxy, and after the intervening millenia the combined sapient Thinker population is in excess of one trillion, and each of the now hundred‐or‐so Tentacles has an average population only somewhat smaller than Governance, with access to the resources of one percent of a larger galaxy. In comparison, Humanity holds less than one‐thousandth of a percent of the Milky Way.
+> This arrangement has since expanded into the much larger, neighboring Andromeda galaxy, and after the intervening millennia the combined sapient Thinker population is in excess of one trillion, and each of the now hundred‐or‐so Tentacles has an average population only somewhat smaller than Governance, with access to the resources of one percent of a larger galaxy. In comparison, Humanity holds less than one‐thousandth of a percent of the Milky Way.
 >
 > […]
 >

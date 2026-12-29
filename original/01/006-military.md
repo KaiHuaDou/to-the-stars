@@ -6,7 +6,7 @@
 >
 > Rampaging magical girls, 〈either〉① amoral villains drunk on the dregs of power 〈or girls gone insane under the stresses and horrors of their new lives〉①, had been a plague on the system from the very beginning, terrorizing weaker girls, unconcerned with the Human population, and generally out for only themselves. 〈Their psychological makeup rendered them immune to the despair‐induced deaths that, for better or worse, otherwise cleansed the system, forcing their elimination to be based solely on the consumption of power.〉①
 >
-> Traditionally, such abhorrents were only eliminated after strenuous effort by other girls and teams or, in the cases of the most powerful, by ad‐hoc alliances devoted to the task. In the emerging new order, it was natural to turn to the MSY instead, which clearly had the necessary manpower. While the original charter called for informal cooperation between teams in an afflicted area, in numerous cases it had proven impossible to collect the necessary manpower before significant damage was done.
+> Traditionally, such abhorrents were only eliminated after strenuous effort by other girls and teams or, in the cases of the most powerful, by ad hoc alliances devoted to the task. In the emerging new order, it was natural to turn to the MSY instead, which clearly had the necessary manpower. While the original charter called for informal cooperation between teams in an afflicted area, in numerous cases it had proven impossible to collect the necessary manpower before significant damage was done.
 >
 > After extensive debate, several of the most powerful and willing girls were collected and placed into a new team dedicated to this task, initially headed by the legendary Tomoe Mami herself. They took to calling themselves the *Guardia di Anima,* the *Soul Guard,* and though the Italian version of the name never quite caught on, this name would eventually accrue to the organization that grew from them. They would become the police force of the MSY, the enforcers of the new order, and the nucleus of the elite military branch familiar to readers today.
 >
@@ -68,7 +68,7 @@ The legendary Mitakihara Four, together and alone. It didn't happen often.
 
 "Chocolate croissants!" Kyouko commented from behind her. "Well, I don't mind if I do."
 
-"So you're here," Yuma said, sticking her head into the room and rubbing her eyes. She had been napping, a very rare occurrence for her, and it showed in her frazzled hair.
+"So you're here," Yuma said, sticking her head into the room and rubbing her eyes. She had been napping, a very rare occurrence for her, and it showed in her frazzled hair, which rearranged itself a few seconds later.
 
 Mami paused her chopping to turn and look, at Yuma sticking her head from Mami's bedroom, at Kyouko seated on the rightward sofa leaning greedily over a coffee table of stacked pastries, at the large picture window in the back, providing another view out over the city. Many families had robotic modular furniture nowadays, but Mami could afford—and had the space for—better.
 
@@ -88,7 +88,7 @@ Yuma smiled infectiously, and both Mami and Kyouko found themselves smiling goof
 
 "Awesome!" Yuma said, getting up and heading for the table where Kyouko had dropped them.
 
-Mami hid another smile. Once, long ago, Yuma would have said "Yay!" but that probably seemed a bit much for a "twenty‐seven"‐year‐old.
+Mami hid another smile. Once, long ago, Yuma would have squealed in excitement but that probably seemed a bit much for a "twenty‐seven"‐year‐old.
 
 "Good afternoon," said a voice in the doorway.
 
@@ -116,17 +116,17 @@ In all honesty, Mami doubted Homura was seriously bothered by it anymore. Having
 
 Though it had been strange how much it used to bother Homura who, the first time, had mumbled something about not having had one in a long time.
 
-"Are you going to throw the October Third party again this year, nee‐chan?" Yuma asked, knowing full well what the answer was.
+"Are you going to throw the October Three party again this year, nee‐chan?" Yuma asked, knowing full well what the answer was.
 
 "Of course," Homura answered levelly. "That party isn't for me, so I have no right to say it's wasteful."
 
 Mami shared a glance with Kyouko.
 
-A very long time ago, Kyouko had made the mistake of comparing Homura's criticism of her birthday party with October Third, the mysterious day where Homura would buy a cake, seal herself in a room, and sing Happy Birthday quietly to herself—as if she didn't already seem crazy enough.
+A very long time ago, Kyouko had made the mistake of comparing Homura's criticism of her birthday party with October Three, the mysterious day where Homura would buy a cake, seal herself in a room, and sing Happy Birthday quietly to herself—as if she didn't already seem crazy enough.
 
 Homura didn't speak to Kyouko for three days.
 
-They were over that now, though, and the end result of the whole incident was that they somehow ended up throwing a whole party every year on October Third—for the birthday of the goddess Homura insisted existed.
+They were over that now, though, and the end result of the whole incident was that they somehow ended up throwing a whole party every year on the third of October—for the birthday of the goddess Homura insisted existed.
 
 Speaking of strange and awkward parties…
 
@@ -264,7 +264,7 @@ Wasn't it time to enjoy the fruits of their labors?
 
 ---
 
-![Homu Birthday (by SilverXP)](https://img.booru.org/tothestars//images/1/ac305fa137cef7ee17e7aa17a53e182fd9bf1ec7.jpg)
+![Homu Birthday (by ChrisTy)](https://img.booru.org/tothestars//images/1/ac305fa137cef7ee17e7aa17a53e182fd9bf1ec7.jpg)
 
 Later that night, they ate their way through the cake Mami had made for the occasion. In the corner of another table, the gifts to Homura were carefully piled, a box of chocolates from Kyouko, and—embarrassingly for the two girls who had obtained them—a pair of absolutely identical next‐generation handguns, extracted nefariously from military prototype storehouses. It was made even worse by Homura admitting that she had already acquired her own, a while back.
 
@@ -636,7 +636,7 @@ Carthago Shipyard, the gigantic Headquarters of *Orbital Space Command*, physica
 
 ---
 
-Arriving in her living quarters on board the station, with its expansive windowed view of Earth, luxurious bed, and other amenities, Mami could only muse on what a shame it was that she was rarely here. Every member of the General Staff had a place to stay on *Carthago,* but it was very rare that more than a handful were physically on‐station.
+Arriving in her living quarters on board the station, with its expansive windowed view of Earth, luxurious bed, and other amenities, Mami could only muse on what a shame it was that she was rarely here. Every member of the General Staff had a place to stay on Carthago, but it was very rare that more than a handful were physically on‐station.
 
 Standing in front of her floor‐length mirror, she regarded herself in the dress uniform she hardly ever wore.
 
@@ -714,7 +714,7 @@ He stopped, looking around to gauge their stunned looks.
 
 "The system is within blink distance of Optatum," Erwynmark said. "As of course we all know. And for all we know, with a functioning wormhole, they wouldn't even *need* supply lines."
 
-Blinking referred to the aliens' ability to run circles around the Human fleet, using an enigmatic blink drive to teleport their ships up to twenty light-years at a time. This had drawbacks compared to a stabilized wormhole—a long blink required hours of charge, followed by almost as much recovery time—but the capability still posed a serious strategic threat. Captured drives had made so little sense to human scientists that they had taken to calling them "Paradox Drives", a name that had stuck.
+Blinking referred to the aliens' ability to run circles around the Human fleet, using an enigmatic blink drive to teleport their ships up to twenty light‐years at a time. This had drawbacks compared to a stabilized wormhole—a long blink required hours of charge, followed by almost as much recovery time—but the capability still posed a serious strategic threat. Captured drives had made so little sense to human scientists that they had taken to calling them "Paradox Drives", a name that had stuck.
 
 "You still want to withdraw the frontal positions and shorten the front?" General de Chatillon sneered, looking at Alexander. "Oh, that would have been fantastic, giving away territory so they can build a wormhole right in the face of a Core World."
 
@@ -852,7 +852,7 @@ He looked around the table.
 
 "Then this meeting is dismissed," he said.
 
-One‐by‐one, virtual simulacra dissolved around the table, until it was only the four of them on the station.
+One by one, virtual simulacra dissolved around the table, until it was only the four of them on the station.
 
 "Don't let them get to you, Mami," Anand said, grabbing her shoulder on the way out.
 

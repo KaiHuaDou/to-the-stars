@@ -690,7 +690,7 @@ Nana seemed to think for a moment, then continued:
 
 "*I see,*" *the woman said, with an equally even expression. Both of them were doing their best to project an air of objective calm.*
 
-*Yuma looked back and forth between the magical girls standing in the room, at Homura with her impassive, crystal eyes, at the older woman with her hard, brittle smile, at the others with their varying expressions of concealed shock, She saw souls, souls that encased themselves in ever‐firmer cages of steel and crystal, seeking invincibility even as their brilliance, their luster, faded to a dull permanent glow.*
+*Yuma looked back and forth between the magical girls standing in the room, at Homura with her impassive, crystal eyes, at the older woman with her hard, brittle smile, at the others with their varying expressions of concealed shock, She saw souls, souls that encased themselves in ever‐firmer cages of steel and crystal, seeking invincibility even as their brilliance, their lustre, faded to a dull permanent glow.*
 
 "*Let me do it,*" *Yuma said, remembering what Homura had said.* "*If I'm going to have this on my conscience, let's not just dress it up in formality and delegation. This is no routine matter; it should never be routine.*"
 

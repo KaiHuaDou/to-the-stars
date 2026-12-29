@@ -56,7 +56,7 @@ Yuma summoned a hammer, a cat‐eared design she hadn't used in a long, long tim
 
 As she flew, she passed the shattered hulks of her former picket ships, dead to the early Raptor barrage. She weaved her way past infrared missile streaks, marked by the gestalt as heading not for her, but for Kyouko's still‐distant ships, and briefly joined a couple friendly missiles heading the other way, providing them cover.
 
-Finally, she vectored toward the nearby sparks of radiation and gravity distortions, where alien frigates swarmed around a fragment of the former asteroid, now animated by Rose‐Merline into an ad‐hoc defense platform.
+Finally, she vectored toward the nearby sparks of radiation and gravity distortions, where alien frigates swarmed around a fragment of the former asteroid, now animated by Rose‐Merline into an ad hoc defense platform.
 
 What she saw—what her sensors saw, what Arisu's clairvoyance saw, what the gestalt saw—would have been dizzying to most, but not to her. The thoughtspeed of a magical girl, the expertise of an Ancient, the custom lace of cognition‐supporting implants she had installed—these guided her to her target, an alien frigate caught in the wrong place at the wrong time.
 
@@ -442,7 +442,7 @@ Ceri saw again the images of her childhood—her parents, her siblings, filtered
 
 When the aliens had come, she had been on another habitat, taking in schooling for a specialty in astrophysics, a topic she had once thought she loved.
 
-*When the time came, you wished for vengeance,* the voice said. *You wished to kill the monsters. But you didn't wish for your family back.*
+*When the time came, you wished for vengeance,* the voice said. *You wished to become the flame that would burn your family's killers to ash… but you didn't wish that your family return from their ash.*
 
 "I damn well know that," she said, through lips she knew she didn't have. "Don't put me through this shit again. It was stupid, okay?"
 
@@ -998,7 +998,7 @@ Moreover, and perhaps just as troubling, Azrael couldn't parse it.
 
 There was a long pause before anyone had a chance to look, as most of the group engaged the aliens. Ryouko had found an alcove in a far bend of the room to crouch in, and she leveled a series of shots past a group of unidentified machines, using a mixed bag of arrow types to keep her enemies from adapting. A few flew straight, piercing a camera drone trying to dive forward. A few others rounded the corner, expending themselves on alien shielding with satisfying, loud pops. One picked an incoming grenade out of the air, slapping it back to its sender.
 
-Whatever satisfaction she might have bled from the achievement was short‐lived, however, as an Adamantium‐class alien trooper smashed through the machines near her with full shields, a massive assemblage of green‐black armor and grey‐black alloy cannon and white‐blue shield sparks intent on pummeling her with sheer momentum even if she killed it.
+Whatever satisfaction she might have bled from the achievement was short‐lived, however, as an Adamantium‐class alien trooper smashed through the machines near her with full shields, a massive assemblage of green‐black armor and gray‐black alloy cannon and white‐blue shield sparks intent on pummeling her with sheer momentum even if she killed it.
 
 Silly to try that against a teleporter, she thought, tensing for a teleport‐assisted backstab—but that proved frustratingly unnecessary when Oda's lightning snapped into the alien's side with impossible momentum, sending it crashing into the sidewall with an explosive crunch. The lightning materialized as girl and spear a moment later, neatly bisecting the cannon.
 
@@ -1042,7 +1042,7 @@ The two of them jerked in surprise, before Ryouko's combat instincts dampened he
 
 *We'll discuss this later,* Ying‐zhi thought. *We can't stay here. It won't stay secure, and Command is sending a recovery team for the goods.*
 
-With the room mostly clear, at least momentarily, Ying‐zhi manifested another barrier, enclosing the vital equipment and bodies into a shimmering golden bubble, dragging it all along the finely grained white and grey flooring, sealing them up for transport.
+With the room mostly clear, at least momentarily, Ying‐zhi manifested another barrier, enclosing the vital equipment and bodies into a shimmering golden bubble, dragging it all along the finely grained white and gray flooring, sealing them up for transport.
 
 As she worked, the team moved into teleport formation around Oda—saving Ryouko for a potential emergency follow‐up teleport—and departed, leaving behind still‐firing Ceph amid a landscape of charred and ruined fabricators. They would head for a new mining station, with as few hostiles as possible, and try to buy some time for the recovery team.
 

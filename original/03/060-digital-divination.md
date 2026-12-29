@@ -24,7 +24,7 @@
 >
 > — Infopedia article, "Astrography," mode: discursive, dynamic infodensity, moderate detail.
 
-> 〈In the following text, 〈〉① indicates content redacted to those without security clearance. The number indicates the degree of security clearance required to access enclosed content.〉①
+> 〈*In the following text,* 〈〉① *indicates content redacted to those without security clearance. The number indicates the degree of security clearance required to access enclosed content.*〉①
 >
 > Throughout the lurid depths of online speculation and storytelling, 〈as well as across the computing clusters of Governance and the Armed Forces,〉② the imaginative have long obsessed over the notion of concealment in deep space— "dark space" as some of the less creative would have it.
 >
@@ -220,7 +220,7 @@ It was also an excuse to break out the summer wear.
 
 Yuma looked at the avatar OBv4r1n3 had chosen, an ethnically unplaceable woman with ridiculous hair past her ankles, just barely tall enough to speak at the podium. Weirdly, it reminded Yuma of, well, herself, if she hadn't turned out to be a much taller adult than anyone anticipated.
 
-"Hi, yes, Miki here," the probe said, as the assembly quieted down with inhuman speed. "And I am here today by special request to present to you my latest composition, "Heart of Obsidian"! Okay, not really. I wish that's what this was, though."
+"Hi, yes, Miki here," the probe said, as the assembly quieted down with inhuman speed. "And I am here today by special request to present to you my latest composition, 'Heart of Obsidian'! Okay, not really. I wish that's what this was, though."
 
 She raised an arm dramatically and the assembled musicians vanished, and her stage expanded in size, growing a viewscreen dozens of meters tall, large enough so that it dominated their fields of vision.
 

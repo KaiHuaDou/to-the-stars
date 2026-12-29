@@ -46,7 +46,7 @@ Ryouko had spent so long speaking with the aliens that she was briefly flummoxed
 
 Then what looked like a penguin stormed out from behind a nearby rock column, as tall as Ryouko's chest and patterned in black and white. It drew up near her, and squawked again, colorful feathers on its head rising nearly to Ryouko's face.
 
-*·Be calm, A1c654u⊃Feathered‐Defender, Shizuki Ryouko⊃??? is our guest, not a threat, and an intelligent creature* Lush‐Botanist thought, to both Ryouko and the creature.
+*·Be calm, A1c654u⊃Feathered‐Defender, Shizuki‐Ryouko⊃??? is our guest, not a threat, and an intelligent creature* Lush‐Botanist thought, to both Ryouko and the creature.
 
 At the same time, the ship explained to Ryouko:
 
@@ -66,11 +66,11 @@ She had the sense now that the animal's telepathy was somewhat artificial, as if
 
 *Ah, the plants,* the creature thought. *I do not understand why Lush‐Botanist cares about these inedible plants, but it is my responsibility to defend them. My greetings as well to Clarisse⊃???, who rides within you? That is also strange.*
 
-*Ah, greetings!* Clarisse thought, handing it to Ryouko to relay. *Humans also retain relationships with partner species. I would not have thought the Thinkers had equivalents, based on observations of Consensus/Thinker‐Preserving.*
+*Ah, greetings!* Clarisse thought, handing it to Ryouko to relay. *Humans also retain relationships with partner species. I would not have thought the Thinkers had equivalents, based on observations of Consensus/Thinker‐preserving.*
 
 *·They do not prefer as we do* Lush‐Botanist thought simply.
 
-*Those are interesting appendages,* Feathered Defender thought, making a short beseeching noise as it reached its beak up towards Ryouko's head. *Can I touch them?*
+*Those are interesting appendages,* Feathered‐Defender thought, making a short beseeching noise as it reached its beak up towards Ryouko's head. *Can I touch them?*
 
 Ryouko jolted backwards, her hair coiling protectively.
 

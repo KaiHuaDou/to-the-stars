@@ -116,7 +116,7 @@ Ryouko turned to look at Sacnite, who had simply fallen silent, ice cream cone i
 
 Ryouko managed to suppress a startled jerk, turning to face the source of the greeting.
 
-Kuroi Nana was standing next to her, almost right in her face, gazing at her with an odd expression. Sacnite was openly staring back. Unless Ryouko missed her guess, Sacnite was surprised by the new girl's resemblance to her adoptive mother.
+Kuroi Nana was standing next to her, almost right in her face, gazing at her with an odd expression. Sacnite was openly staring back—to her, Nana was "the cool aunt" who had helped rescue her from X‐25, and who had then disappeared after bringing her to Earth.
 
 "Where's your mother?" Nana asked.
 
@@ -502,7 +502,7 @@ Ryouko listened, dumbfounded. She hadn't realized just how much went into the to
 
 "It sounds like you're passionate about the subject," Aude said, chewing absently on a nail. "I know that's a bad way of putting it, but that's not a bad thing. There's a lot we can work with here. The problem is integrating this into the storyline of the movie. It will be difficult to include too much about this without it being either distracting, or seeming like a shallow aside."
 
-"I'm not sure just a movie will be sufficient," Kyouko said, shaking her head. "I haven't been told very much about this, but it seems like some people will need to be told about this ahead of time. I hate it say it, but Mami has one installed, and I don't think she has any idea Machina might be sentient. The news might be… hard to take."
+"I'm not sure just a movie will be sufficient," Kyouko said, shaking her head. "I haven't been told very much about this, but it seems like some people will need to be told about this ahead of time. I hate to say it, but Mami has one installed, and I don't think she has any idea Machina might be sentient. The news might be… hard to take."
 
 Annalisa nodded, hair bobbing up and down.
 
@@ -754,7 +754,7 @@ Ryouko spent a moment trying to imagine what it would be like to be on such a pl
 
 Ryouko looked up at Elisa, who was holding the door open and smiling down on her beneficently, and was briefly tongue‐tied.
 
-Shaking her head at herself, she mumbled an apology and stalked into the bar, a subdued affair that suited the eternal night outside. A vague approximation of early modern era Jazz played unobtrusively in the background, with a single couple alone on the dance floor, too enthralled in each other to notice anyone else.
+Shaking her head at herself, she mumbled an apology and stalked into the bar, a subdued affair that suited the eternal night outside. A vague approximation of early modern era jazz played unobtrusively in the background, with a single couple alone on the dance floor, too enthralled in each other to notice anyone else.
 
 "I sort of expected something a bit crazier," Asami said, more honest than Ryouko had intended to be.
 

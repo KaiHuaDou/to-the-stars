@@ -794,7 +794,7 @@ She sighed, then frowned, noticing something.
 
 Alice glanced over, accepting for the moment the change to a seemingly irrelevant topic.
 
-"That? That's the Zeus Research Building. It's been in Mitakihara for at least a century, supposedly. Haven't you ever noticed it before?"
+"That? That's the Zeus Research Center. It's been in Mitakihara for at least a century, supposedly. Haven't you ever noticed it before?"
 
 "No, yeah, that's…" Asaka mumbled emptily, as thought to herself:
 

@@ -8,11 +8,11 @@
 >
 > Why, for instance, did such a group adopt Chitose Yuma as a fifth member? Her inclusion went wildly against the grain of the group's previous activities and avowed beliefs, and they invested significant resources including and training a girl who, by all accounts, was not unusually powerful.
 >
-> Secondly, the life stories of a majority of the group's members share a certain eerie resonance. According to the accounts of other magical girls, Mikuni Oriko, Hinata Aina, and Miroko Mikuru all started their magical careers as vigilantes, with life stories to match. Mikuni was the daughter of a ruined, corrupt politician, and she spent much of her early months tracking down and exposing her father's associates. Hinata was the survivor of a murder‐arson, and Miroko the victim of a rape, and they both achieved vengeance on the perpetrators before embarking on a brief period of targeting other criminals. All three of them eventually became erratic, starting to kill people for the most minor of crimes, with only Oriko appearing to have maintained any semblance of a grip.
+> Secondly, the life stories of a majority of the group's members share a certain eerie resonance. According to the accounts of other magical girls, Mikuni Oriko, Hinata Aina, and Miroko Mikuru all started their magical careers as vigilantes, with life stories to match. Mikuni was the daughter of a ruined, corrupt politician, and she spent much of her early months tracking down and exposing her father's associates. Hinata was the survivor of a murder‐arson, and Miroko the victim of a rape, and they both achieved vengeance on the perpetrators before embarking on a brief period of targeting other criminals. All three of them eventually became erratic, starting to kill people for the most minor of crimes, with only Oriko appearing to have maintained any semblance of self‐restraint.
 >
 > Still, despite all their unstable behavior, they all had at least slight justification for their murders. Things changed with the formation of the Southern Group, with a sudden radical shift of focus: the group began to focus primarily on other magical girls, and to kill those who in many cases appeared to be innocent. In other words, they became fully "evil", a change of behavior which to this day has little explanation.
 >
-> Finally, and perhaps most intriguingly, there is a distinct pattern to be found in these later killings. The magical girls who were their victims were almost always the most erratic, asocial, or aggressive members of their teams, assuming they were even part of a team. That is, those that were killed were often the most obvious recruits for their own group, though it must be stressed that in a slight minority of cases no such connection could be found.
+> Finally, and perhaps most intriguingly, there is a distinct pattern to be found in these later killings. The magical girls who were their victims were almost always the most erratic, asocial, or aggressive members of their teams, assuming they were even part of a team. That is, those that were killed were often the most obvious recruits for their own group, though it must be stressed that in a small minority of cases no such connection could be found.
 >
 > 〈Overshadowing it all is the specter of Oriko's precognition, as by all accounts she was one of the most powerful of her generation, before the unexplained extinction of her magic class. It is baffling to many observers that she would die to a simple demon attack, no matter how massive, or that anyone with knowledge of the future would act as randomly as she seemed to. Many have suggested instead that it was her view of the future that led the Southern Group to undertake the actions that it did, and that it was she who insisted on Yuma's preservation.〉③
 >
@@ -46,19 +46,19 @@ That was the other reason she stayed in this room. It reminded her of what it ha
 
 "Five more minutes," the girl who had been sleeping next to her mumbled sleepily, flailing at her with one arm. The way she did it, grasping and flinging blindly, it wasn't clear if she was trying to pull her back or push her away.
 
-It was Maki, the youngest of her pupils, only twenty-one.
+It was Maki, the youngest of her pupils, only twenty‐four.
 
 Honestly, Kyouko wasn't sure why she still felt the need to do this. Did she miss her childhood, the comfort of having someone sleep next to her? Was she dissatisfied with something?
 
 She shook her head. She didn't know.
 
-Like so many others her age, she had been through a hedonist stage. It had been roughly two centuries ago, right after Unification, when all the hard tasks of the Union had been finished. Then, like all those others, she had let loose, immersing herself in a daily cycle of drink, partying, and secret liaisons with girls a fraction of her age. Seduction had been simple—there was something about being so *old* that made it easy to do.
+Like so many others her age, she had been through a hedonist stage. It had been roughly two centuries ago, right after Unification, when all the hard tasks of the MSY had been finished. Then, like all those others, she had let loose, immersing herself in a daily cycle of drink, partying, and secret liaisons with girls a fraction of her age. Seduction had been simple—there was something about being so *old* that made it easy to do.
 
 Eventually, it lost its appeal, but not before soiling her reputation species‐wide. Mami was nicer about it, but Kyouko had been forced to endure endless smirks and jokes from Homura and Yuma. You'd think Yuma, at least, would lay back about it, but no, it was always *Kyouko* who had to be the butt of jokes. Yuma was untouchable.
 
 Not that Kyouko didn't help to perpetrate that. Yuma was the *imouto.* You didn't mess with that.
 
-Outwardly, she called their teasing slander, but inwardly she knew all those rumors had a certain basis in fact.
+Outwardly, she called their teasing slander, but inwardly she felt a sting.
 
 Regardless, all of that was ancient history now. She had a new purpose in life, even if she *occasionally* returned to old habits.
 
@@ -92,7 +92,7 @@ It seemed a little dimmer than usual, though.
 
 "Anyway, I'm going to be meeting Ryouko‐chan at one with Asaka," Patricia said, putting her finger to her cheek. "Since I'm an enhancement specialist and all of that. Thought you'd want to know. And uh, Sister Clarisse wants to know if you'll be doing morning sermon today. Since you missed last night."
 
-The higher tiers of the Cult hierarchy were addressed "Sister". Kyouko had started the practice, way back when she had been organizing the Cult. It made sense, after all. At first it had seemed cheesy, even to her, but eventually they had all gotten used to it.
+The higher tiers of the Cult hierarchy were sometimes addressed "Sister". Kyouko had started the practice, way back when she had been organizing the Cult. It made sense, after all, even if it sounded cheesy.
 
 However, Kyouko skipped using the title. She was Kyouko. Everyone knew her. And she absolutely refused to be called "Mother" by anyone.
 
@@ -104,13 +104,13 @@ However, Kyouko skipped using the title. She was Kyouko. Everyone knew her. And 
 
 Patricia nodded, then turned to continue heading down the hallway. The whole thing could have been handled by electronic message or telepathy, but the Cult liked to be old‐fashioned in certain ways.
 
-She continued on her way out of the building. It was actually faster to head out the secret back entrance, the way Mami had entered yesterday, but she needed to be seen. She greeted Sisters, Acolytes, worshippers, clasping hands, nodding politely, and pronouncing benedictions.
+She continued on her way out of the building. It was actually faster to head out the secret back entrance, the way Mami had entered yesterday, but she needed to be seen. She greeted Sisters, acolytes, worshippers, clasping hands, nodding politely, and pronouncing benedictions.
 
 She even stopped outside the grand double door of the Hall of the Ribbon to say nice things about a baby some girl had brought in, since it never hurt to say nice things.
 
-It did bother her just a little, though. Yes, girls with service waivers or restricted service, usually government officials or Union administrators, could nowadays much more easily do something crazy like raise a family, but that didn't make it a good idea. It made those on active duty jealous.
+It did bother her just a little, though. Yes, girls with service waivers or restricted service, usually government officials or MSY administrators, could nowadays much more easily do something crazy like raise a family, but that didn't make it a good idea. It made those on active duty jealous.
 
-This war was already damaging the egalitarianism atmosphere of the organization enough. There was no need to aggravate it further.
+This war was already damaging the egalitarian atmosphere of the organization enough. There was no need to aggravate it further.
 
 *Hmm.*
 
@@ -118,7 +118,7 @@ This war was already damaging the egalitarianism atmosphere of the organization 
 
 *Acknowledged,* her tactical computer—her *TacComp*—thought, its thoughts mechanical and unemotional. Sometimes Kyouko wondered if she should apply to get one of those new fancy models, like the one Mami had.
 
-She kept putting it off, though, and in the end, what did it matter anyway? Innovations like always got spread methodically down the ranks, and a Lieutenant General like her would probably get called in for an upgrade in two years or so. She would get it then no matter what.
+She kept putting it off, though, and in the end, what did it matter anyway? Innovations like that always got spread methodically down the ranks, and a Lieutenant General like her would probably get called in for an upgrade in two years or so. She would get it then no matter what.
 
 Kyouko eschewed the large main entrance, though. She needed to be seen, yes, but this particular day, she'd rather it not be widely known where she was going.
 
@@ -814,7 +814,7 @@ Kyouko checked her internal chronometer.
 
 It was time to visit Chitose Yuma.
 
-![Yuma as Governance: Magical Girls](https://img.booru.org/tothestars//images/1/a9639dd54a5f6b80878c8fd3968bfe61ecdf0822.png)
+![Yuma as Governance: Magical Girls (by SilverXP)](https://img.booru.org/tothestars//images/1/a9639dd54a5f6b80878c8fd3968bfe61ecdf0822.png)
 
 ## Chapter End Notes
 

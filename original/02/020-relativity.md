@@ -44,7 +44,7 @@
 >
 > Then, finally, if the surface can no longer be contested, units withdraw into the underground redoubts. These deep bunkers are designed to be supremely defensible, with sealable ventilation systems, geothermal energy sources, carbon dioxide scrubbers modeled after asteroid bases, monitoring systems, protection against sappers, manufacturing facilities, and enough structural reinforcement to resist nuclear and antimatter detonations of tremendous magnitude.
 >
-> These are not impregnable, of course; nothing is. Technological advances ensure that redoubts are nearly impossible to starve out, but sooner or later alien sappers will breach the defenses enough to detonate a HYW in dangerous underground proximity. Most redoubts can withstand multiple such defensive failures, but by the time this stage has been reached, it is generally only a matter of time. Still, the alien troops tied up, the casualties extracted, and the time bought are all invaluable, and there have even been examples of colonial redoubts that held out long enough to be rescued when the world was retaken.
+> These are not impregnable, of course; nothing is. Technological advances ensure that redoubts are nearly impossible to starve out, but sooner or later alien sappers will breach the defenses enough to detonate an HYW in dangerous underground proximity. Most redoubts can withstand multiple such defensive failures, but by the time this stage has been reached, it is generally only a matter of time. Still, the alien troops tied up, the casualties extracted, and the time bought are all invaluable, and there have even been examples of colonial redoubts that held out long enough to be rescued when the world was retaken.
 >
 > — Governance News Distribution, special *War Strategy* edition, "*Stalingrad a Thousand‐fold,*" online article, excerpt.
 
@@ -60,7 +60,7 @@ As it often did at these times, a shadow of a memory flitted across her mind, st
 
 That compliment, from her family minister, had helped set into motion her "career" in art, such as it was. Her family church, the church *sub rosa,* had a large community of artists devoted to the production of art for members' contemplations and admiration—one of the side effects of having a mostly unemployed society—and she had been funneled directly into it, because of her "talent".
 
-The watercolor dispenser on her desk toggled its way through an array of colors, transitioning up and down the color wheel. She stared it, listlessly issuing the mental commands that kept it in motion. At her feet, a small cleaning drone picked up the crumpled remains of previous failed sketches, picking them up with an articulated arm, compressing them, and dumping them neatly into an attached basket.
+The watercolor dispenser on her desk toggled its way through an array of colors, transitioning up and down the color wheel. She stared at it, listlessly issuing the mental commands that kept it in motion. At her feet, a small cleaning drone picked up the crumpled remains of previous failed sketches, picking them up with an articulated arm, compressing them, and dumping them neatly into an attached basket.
 
 She couldn't do it anymore. As a child, it had been easy to follow the expected religious themes and motifs without questioning. Anything to keep the flattery and praise coming.
 
@@ -644,7 +644,7 @@ There were a few moments of hasty equipment gathering, the others following her 
 
 Then, when they were done, they stood under the hole, looking up at the shattered, unfiltered starfield of an FTL shell, before the wide eyes of the other passengers, and those of the damage control crewman with his drones, who was waiting for them to leave so he could patch the hole.
 
-Ryouko looked around her, seeing the world through a fiber‐optic‐laced helmet panel, one designed to transmit much of the EM spectrum. Direct perception was precious to a magical girl, something the designers had apparently considered, if one compared the space suit helmet with the impassive panel‐less infantry helmets.
+Ryouko looked around her, seeing the world through a fiber‐optic‐laced helmet panel, one designed to transmit much of the EM spectrum. Direct perception was precious to a magical girl, something the designers had apparently considered, if one compared the spacesuit helmet with the impassive panel‐less infantry helmets.
 
 On the other hand, she had enchanted the suit, so who knew how the panels really operated anymore?
 
@@ -858,7 +858,7 @@ Ryouko would have tilted her head if she weren't lying on a pillow.
 
 By the time they finally landed on the ground at Charon starport—yet another day later—most of the radiation damage had healed off, aided by the ship's substantial grief cube stockpiles.
 
-As their ship descended through the atmosphere, the shockwave of descent mitigated by a partial anti‐grav assist, the group of them crowded the viewing ports—by this point no longer required to stay in bed for health purposes, with even most of the cosmetic radiation damage having worn off.
+As their ship descended through the atmosphere, the shockwave of descent mitigated by a partial antigrav assist, the group of them crowded the viewing ports—by this point no longer required to stay in bed for health purposes, with even most of the cosmetic radiation damage having worn off.
 
 Compared to the cities of Earth, Charon was not a particularly impressive city. As they entered final descent, and the city's buildings began to look like more than just square insets on the gray‐and‐white ground, Ryouko mused that it would have been possible to see the far edge of the city, the point where the urban concentration began to fade and open land became more visible, from one of the taller buildings in the vicinity. This feat was usually impossible within the crowded megapolises of Earth.
 

@@ -236,7 +236,7 @@ Meiqing halted midtrail.
 
 "Simple" hiking, under excellent conditions on clear trails, without any rock climbing or other difficulties thrown in, was mostly a leisure activity, a way to kill time gawking at scenery without straining oneself too hard. Even with the moderate incline it took them little effort to maintain a brisk pace, although they stopped frequently to take pictures of various fauna with their ocular implants. Even without their military implants or their magic they would have done fine—the hike was designed for civilians, and modern humans had little to fear.
 
-On the way thus far, they had seen five different types of four‐winged bird, what looked like a mini‐pterodactyl, several colorful lizards, and the affectionately‐termed "bear‐deer", which looking startlingly like a bear but was in fact a rather large herbivore. Ryouko knew this because Asami had grabbed her by the arm to point out each and every one of these encounters. In truth, Ryouko was not terribly interested, but she could see the stars in Asami's eyes, and knew not to say anything. That, and Clarisse kept reminding her to "just go with it."
+On the way thus far, they had seen five different types of four‐winged bird, what looked like a mini‐pterodactyl, several colorful lizards, and the affectionately‐termed "bear‐deer", which looked startlingly like a bear but was in fact a rather large herbivore. Ryouko knew this because Asami had grabbed her by the arm to point out each and every one of these encounters. In truth, Ryouko was not terribly interested, but she could see the stars in Asami's eyes, and knew not to say anything. That, and Clarisse kept reminding her to "just go with it."
 
 So she did.
 
@@ -290,7 +290,7 @@ Before any of them could stop her, she vaulted over the railing, dashed to the e
 
 And then she was off, spinning in the air, her human form turning into a small dot in the blink of an eye.
 
-"Well," Meiqing said, finally, a full ten seconds later. "Is she always like that?
+"Well," Meiqing said, finally, a full ten seconds later. "Is she always like that?"
 
 "That sounded like a challenge," Asami said decisively, looking at the two of them. "Let's go."
 
@@ -322,7 +322,7 @@ The air was beginning to fill with an undeniable chill, and though she could shr
 
 Silently, Asami pulled her through a small grove of stunted trees clinging to the top of the mesa, until they were at the very edge of the mountain. Here there were no handrails, and one small step would send either of them into the abyss.
 
-"Okay, I admit, this *also* makes me a little nervous," Ryouko admitted, peering over the edge.
+"Okay, I admit, this *also* makes me a little nervous," Ryouko said, peering over the edge.
 
 "Oh, come on, both of us have plenty of ability to save ourselves if we fell," Asami exhorted. "Let's sit."
 

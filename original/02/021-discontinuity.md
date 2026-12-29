@@ -330,7 +330,7 @@ Kyouko shook her head at herself, then sighed.
 
 ---
 
-"*Yes, mama, I'm doing fine,*" Ryouko said, reclining on her bed and amusing herself by placing CubeBot on her belly and letting it crawl its way back towards the table. On the table at the head of the bed, her soul gem lay charging next to a couple of grief cubes. It seemed like a lifetime since she had last participated in a phone call, that familiar rhythm of back‐and‐forth transmitted thoughts.
+"*Yes, mama, I'm doing fine,*" Ryouko said, reclining on her bed and amusing herself by placing CubeBot on her belly and letting it crawl its way back towards the table. On the table at the head of the bed, her soul gem lay recharging next to a couple of grief cubes. It seemed like a lifetime since she had last participated in a phone call, that familiar rhythm of back‐and‐forth transmitted thoughts.
 
 "*Are you sure?*" her mother responded, narrowing her eyes at Ryouko, conveying a sense of overbearingness through the video feed. Her mother had insisted on the video this time, exploiting her MG status for the extra interstellar bandwidth allotment. It was difficult to properly hold a video call without some sort of fixed spot to glare at, so most people had the video playing at a specific physical location in their field of view. Ryouko had it hovering over her head, between her eyes and the ceiling.
 

@@ -26,7 +26,7 @@
 >
 > 〈At the same time, the burden of Protective Confinement—"*befriending*" —was also beginning to weigh on the resources of the system. While the costs were low compared to the costs of extended imprisonment, and the whole process was a good deal more popular, it indicated an additional need within the system.〉①
 >
-> Initial efforts at rehabilitation were ad‐hoc, relying on intervention by former team members and friends, telepaths, and outside psychiatric consultants—kept quiet by a combination of convincing, bribery, and threats. It quickly became clear that more was necessary, and it was only a year after the assignment of the first judges that the Leadership Committee voted to create, with typical euphemism, a new division "for the rehabilitation and healing of girls too ill to function, and for the protection of the well‐being of new contractees."
+> Initial efforts at rehabilitation were ad hoc, relying on intervention by former team members and friends, telepaths, and outside psychiatric consultants—kept quiet by a combination of convincing, bribery, and threats. It quickly became clear that more was necessary, and it was only a year after the assignment of the first judges that the Leadership Committee voted to create, with typical euphemism, a new division "for the rehabilitation and healing of girls too ill to function, and for the protection of the well‐being of new contractees."
 >
 > Originally viewed as an annoying bureaucratic intrusion into what should be team business, it was this second function that would eventually become the mainstay of the MHD, as the organization of telepaths, empaths, and psychiatrists proved its worth again and again, successfully predicting breakdowns and forestalling disasters. Eventually, it became custom and law for new girls to report to the MHD for an initial assessment, a practice which persists to this day.
 >
@@ -48,7 +48,7 @@
 
 ---
 
-"And you're sure I was dead?" Kyouko asked, in Human Standard. Her voice was unusually pleasant, but subtly commanding.
+"And you're sure I was dead?" Kyouko asked, in Human Standard. Her voice was pleasant, but subtly commanding.
 
 Ryouko had the distinct feeling then of being examined, of twelve pairs of eyes dissecting her with their gazes.
 
@@ -438,7 +438,7 @@ Surface traffic had ramped sharply upward as they left the roadway they had been
 
 Asaka thought for a moment.
 
-"Come to think of it, I've never heard of what exactly it is the Zeus Building does. The same general type of thing, but I haven't heard of anything tangible."
+"Come to think of it, I've never heard of what exactly it is the Zeus Institute does. The same general type of thing, but I haven't heard of anything tangible."
 
 "It must be all classified," Ryouko said, running a quick search on the internet. "I can't find anything online."
 
@@ -508,7 +508,7 @@ Kyouko's voice rang in Mami's ears—or auditory cortex, rather—as she leaned 
 
 Most starships were happy to accept the names recommended to them by the naming committees, usually the name of a city on Earth, or famous scientists, or generals. Others opted to be more creative.
 
-Military AIs were an interesting sort. There were strong ethical issues attendant to the idea of making sentient intelligences that didn't fear death, and enjoyed battle and killing. Not the risk that they would turn on their masters; that was supposed to impossible, and for once Mami believed it, having talked with many herself. The issue was the question: How would you feel, knowing that you had been designed for one purpose, and to derive your satisfaction in life from the accomplishment of that purpose?
+Military AIs were an interesting sort. There were strong ethical issues attendant to the idea of making sentient intelligences that didn't fear death, and enjoyed battle and killing. Not the risk that they would turn on their masters; that was supposed to be impossible, and for once Mami believed it, having talked with many herself. The issue was the question: How would you feel, knowing that you had been designed for one purpose, and to derive your satisfaction in life from the accomplishment of that purpose?
 
 Of course, it was far more effective and ethical than requisitioning civilian AIs to take the same role. The issue was actually a broader version of the same question, applied to all AIs designed for special purposes—was it really fair to shackle a sentience to the love of only one thing? But on the other hand, how could it be right to input a design that you knew wouldn't be happy or maximally efficient at the task desired?
 

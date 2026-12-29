@@ -54,6 +54,8 @@
 
 ---
 
+![Eavesdropping (by KeysClock) https://www.deviantart.com/keysclock](https://img.booru.org/tothestars//images/1/054bb614e2ae4b4188d543384999a1e5437f1fea.jpg)
+
 Kuroi Nana stood at the side of the door, listening in on the conversation of those inside, hands clinging to the wall, straining for stealth.
 
 She stared at the far wall, with its framed painting, waiting for the next sentence, the newest revelation.
@@ -155,6 +157,8 @@ Listening in on the interior of the home with the borrowed monitoring bug she ha
 *What on Earth is going on?* Nana thought again, her thought ringing in Ryouko's head as well.
 
 What was also notable was that Nakase was saying very little, and that the others seemed awkward talking to her. Another observation that seemed meaningful but did little to clarify anything.
+
+![Espionage (by KeysClock) https://www.deviantart.com/keysclock](https://img.booru.org/tothestars//images/1/62c6e901d3d5dce764ee1a912fd22b9e4203be11.jpg)
 
 She sat down on one of the conveniently placed benches on the skyway, looking down at the pristine white faux‐limestone surface, gathering her thoughts. Given the current trend of the conversation, it didn't look like she was going to get any serious insight anytime soon. She'd have to come back tomorrow.
 
@@ -425,6 +429,8 @@ She swallowed the disgust too, clenching her eyes with the effort, still kneelin
 She had strained so hard for forced calm that her voice had seemed almost monotonic, until the burst of emotion at the end.
 
 *Wish granted,* the creature thought. *This transaction has reduced net entropy.*
+
+![Rended Spirit (by KeysClock) https://www.deviantart.com/keysclock](https://img.booru.org/tothestars//images/1/08dc6ce194d47f7aeff3b60fd60288d0694d05b0.jpg)
 
 She didn't know what she expected, but it certainly wasn't the grinding pain that suddenly tore at the center of her heart. She wanted to gasp, but was somehow incapable of doing so.
 
@@ -1103,3 +1109,5 @@ That was right, wasn't it? What did it matter that her parents had lied to her? 
 "I hope so," her mother said, smiling thinly. "You'll have it far worse than I did. But you're probably made of stronger stuff than I was. I guess I'll see just how good a parent I was."
 
 Afterward, they took a nap there together, without any discussion about it. Her mother needed the reassurance, Ryouko thought.
+
+![One Last Nap (by KeysClock) https://www.deviantart.com/keysclock](https://img.booru.org/tothestars//images/1/de6bc15deeecdc510b0a02918e137c7180f18897.jpg)

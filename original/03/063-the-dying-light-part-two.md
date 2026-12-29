@@ -30,9 +30,9 @@
 >
 > Incident: During Akiyama Protocol testing, grief cubes showed signs of imminent demon release. Testing was suspended and the rapid reaction team was summoned, but no demon release occurred. 〈A‐instrument recordings display a clear discontinuity in the data feed, and grief cubes subsequently show completely nominal behavior. First Hypothesis: Anomalous grief cubes abruptly reverted to "normal" attractor state. Second Hypothesis: Anomalous grief cubes were modified by Incubator, or other unknown actor.〉‡
 >
-> Relevant Data: Available at request per DSA‐2440.
+> Relevant Data: Available at request per DSA‒2440.
 >
-> 〈Followup: Institute Director Valentin was on‐hand and ordered a full surveillance sweep of the area, with no useful result. An Incubator was later questioned by the rapid reaction team, and admitted having been alerted to potential existence of anomalous grief cubes shortly before incident, but denied "substantial" modification of cubes and claimed not to understand what had occurred.〉‡
+> 〈Follow‐up: Institute Director Valentin was on‐hand and ordered a full surveillance sweep of the area, with no useful result. An Incubator was later questioned by the rapid reaction team, and admitted having been alerted to potential existence of anomalous grief cubes shortly before incident, but denied "substantial" modification of cubes and claimed not to understand what had occurred.〉‡
 >
 > 〈Result: Investigation into incident was handed by facility security over to Soul Guard.〉‡
 >
@@ -510,7 +510,7 @@ She waited a moment for Ryouko to digest the thought, then added:
 
 As if summoned by Patricia's words, the images filled her mind.
 
-More than images, she realized. She felt a kind of *understanding*, deeper rooted than any human cortical dump. The aliens were indeed configuring the pulsar mines into an ad‐hoc blink cannon, as they had thought, though the process had been almost completely dismantled by the human attacks. A blink cannon was quite simple in principle, once you could make wormholes in the first place. Lacking a stable gate on both sides, range was limited, but you could, with some effort, project the necessary gravitational effect to your exit point. It involved a certain kind of resonance, involving either very flat or—unexpectedly—very curved space‐time, not unlike her own teleportation.
+More than images, she realized. She felt a kind of *understanding*, deeper rooted than any human cortical dump. The aliens were indeed configuring the pulsar mines into an ad hoc blink cannon, as they had thought, though the process had been almost completely dismantled by the human attacks. A blink cannon was quite simple in principle, once you could make wormholes in the first place. Lacking a stable gate on both sides, range was limited, but you could, with some effort, project the necessary gravitational effect to your exit point. It involved a certain kind of resonance, involving either very flat or—unexpectedly—very curved space‐time, not unlike her own teleportation.
 
 She felt the sting of something sharp in her head, and almost reacted violently, only barely realizing that it had been Clarisse trying to get her attention.
 
@@ -666,7 +666,7 @@ If they really thought she was untrustworthy, they wouldn't let her teleport the
 
 It took Ryouko a moment to get her bearings again.
 
-Here, at the lip of the open wormhole, the world was split in twain, the alien Taklamakan Sector and its pulsar on the one hand, and the human Tigric Sector with its gate assembly on the other, divided by a swirl of light that dazzled the eyes.
+Here, at the lip of the open wormhole, the world was split in twain, the alien Taklamakan Sector and its pulsar on the one hand, and the human Euphratic Sector with its gate assembly on the other, divided by a swirl of light that dazzled the eyes.
 
 As she watched, frigates and a few magical girl teams sped through to the far side. The withdrawal was underway.
 

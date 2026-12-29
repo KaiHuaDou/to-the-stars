@@ -461,7 +461,7 @@ She shook her head.
 
 It felt weird saying the words, as if the very concept of someone "hitting" on her was too strange.
 
-"No," Patricia said, shaking her head again, then pinning her with a look. "It's too much of a coincidence. The Hero of Orpheus is a hot commodity right now. And with your family background, a Shizuki girl wandering into a bar dressed to entice going after you can't be anything else. Not every suitor is going to send you a nice monographed letter. For all we know, Shizuki Sayaka sent the girl herself."
+"No," Patricia said, shaking her head again, then pinning her with a look. "It's too much of a coincidence. The Hero of Orpheus is a hot commodity right now. And with your family background, a Shizuki girl wandering into a bar dressed to entice going after you can't be anything else. Not every suitor is going to send you a nice monogrammed letter. For all we know, Shizuki Sayaka sent the girl herself."
 
 Ryouko frowned, feeling strange. She didn't like thinking ill of people on so little evidence, but Patricia just seemed so *sure.*
 

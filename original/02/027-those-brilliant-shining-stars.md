@@ -20,7 +20,7 @@
 >
 > 〈Despite the advent of clonal body‐replacement technology, attitudes about bodyloss within the MSY remain remarkably unchanged, even among the numerous individuals who know about the cloning system. Even after the trauma of the first bodyloss fades into memory, the loss of the second or third body is still considered a major negative event, somewhat less important than loss of a family member in combat, and the individual in question often receives numerous conciliatory messages from friends, and there is even occasionally a ceremonial party.〉②
 >
-> 〈One major exception to this is the Magi Cæli, where bodyloss is common enough that it is no longer considered a serious setback, and the mages affected shrug off the transition from body to body; indeed, a rookie is not considered truly bloodied until she's "lost her first." "Your gem your cockpit, your body your wings." is, in fact, one the Magi Cæli's internal mottos.〉②
+> 〈One major exception to this is the Magi Cæli, where bodyloss is common enough that it is no longer considered a serious setback, and the mages affected shrug off the transition from body to body; indeed, a rookie is not considered truly blooded until she's "lost her first." "Your gem your cockpit, your body your wings." is, in fact, one the Magi Cæli's internal mottos.〉②
 >
 > — Infopedia article, "*Magical Girl Clonal Replacement,*" section: "*MSY Culture,*" mode: discursive, high infodensity, moderate detail.
 
@@ -496,7 +496,7 @@ The gateway opened, armor plate sliding concentrically away from the entrance, t
 
 As they emerged outward into the blackness of space, a set of barrage guns emerged from the sides of their exit, firing upward and sealing together to block the opening. There was no better way of resembling a gun emplacement than by actually being a functional gun emplacement, after all.
 
-They emerged into the chaos of deep space combat, the sky resplendent with emissions throughout the EM spectrum, except for near‐blackness at X‐ray or higher, which for safety reasons was blocked by both their forcefield and armor. Fighter craft and drones from both sides crisscrossed the sky, too fast for him to follow. In the near distance, cruisers and frigates struggled against the mass of alien craft, while immediately behind him, *HSS Arminius*'s close‐defense guns bombarded the area with flak and short‐range lasers.
+They emerged into the chaos of deep space combat, the sky resplendent with emissions throughout the EM spectrum, except for near‐blackness at x‐ray or higher, which for safety reasons was blocked by both their forcefield and armor. Fighter craft and drones from both sides crisscrossed the sky, too fast for him to follow. In the near distance, cruisers and frigates struggled against the mass of alien craft, while immediately behind him, *HSS Arminius*'s close‐defense guns bombarded the area with flak and short‐range lasers.
 
 As they sped away, ensconced in their stealth bubble, he couldn't resist turning his head to look upon the deteriorating hulk of the Arminius, still fighting as best it could. Gashed with massive holes, major parts of the ship shattered where containment fields had failed on some of the ship's engines, it was easy to see that the ship was on its last legs. A variety of small transports and escape pods, most not graced with stealth generators, fled the area, a sizable percentage of them getting shot down almost immediately.
 

@@ -146,7 +146,7 @@ I'm supposed to remind you that Oriko doesn't really see everything—she only s
 
 "I remember Kana telling us about that incident," Mami said, shaking her head. "That should have been the end of it. I told the others it was time to work together and get rid of Oriko once and for all. No one ever listens."
 
-Yuma shifted uncomfortably. If Mami had any blind spots, Oriko was definitely one of them. Mami had never seemed to realize it might have been entirely reasonable for the other teams in the city to demure on the idea of having every single one of them assault Oriko's mansion in an apocalyptic showdown. Even aside from the numerous casualties such a venture would have inevitably caused, Mami never seemed to notice the obvious likelihood that Yuma herself would have ended up among the deceased.
+Yuma shifted uncomfortably. If Mami had any blind spots, Oriko was definitely one of them. Mami had never seemed to realize it might have been entirely reasonable for the other teams in the city to demur on the idea of having every single one of them assault Oriko's mansion in an apocalyptic showdown. Even aside from the numerous casualties such a venture would have inevitably caused, Mami never seemed to notice the obvious likelihood that Yuma herself would have ended up among the deceased.
 
 Usually at this point Kyouko or Homura would have jumped in to change the topic, but neither of them were here, leaving Yuma to try to continue the conversation.
 
@@ -228,7 +228,7 @@ Just what is going on? *she thought. They were in their own territory on a demon
 
 *More importantly, she now had a constant lead on the rest of her teammates, who were indeed keeping their power emissions suppressed and staying oddly stationary. It looked like they were inside a large, abandoned‐looking warehouse next to a small factory complex.*
 
-*By this point Yuma had slowed to a walk, gazing around her in wonder and confusion, though she remained watchful for any workers who might wonder what a girl in cosplay was doing way out here. What on Earth were they doing here? She couldn't sense a single demon or even a whiff of miasma—not for miles and miles.*
+*By this point Yuma had slowed to a walk, gazing around her in wonder and confusion, though she remained watchful for any workers who might wonder what a girl in cosplay was doing way out here. What on Earth were they doing here? She couldn't sense a single demon or even a whiff of miasma—not in the entire district.*
 
 *Yuma had been keeping her own soul gem emissions as clamped down as possible to avoid giving away her position to Tanaka Yui and her team, but now she clamped it down even further, dismissing even her own transformation. If there was one thing altering her own brain structure had done, it was improve her ability to see the obvious: whatever it was Oriko and the others were doing here, Yuma wasn't intended to know about it.*
 
@@ -1280,7 +1280,7 @@ Yuma sighed.
 
 Mami blinked, and set down the tea, seemingly done with what she was saying.
 
-*No one who did what she did deserves to live, Yuma,* Mami thought, without changing expressions. *It doesn't matter if you had to be the one to deliver justice, or how you had to do it. There is a difference between being one who starts it, and the one who* finishes *it.*
+*No one who did what she did deserves to live, Yuma,* Mami thought, without changing expressions. *It doesn't matter if you had to be the one to deliver justice, or how you had to do it. There is a difference between being the one who starts it, and the one who* finishes *it.*
 
 Internally, Yuma sighed. If only Mami could see *everything* that way… She couldn't, though. No one could. Not even Yuma, not all the time.
 

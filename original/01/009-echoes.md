@@ -20,9 +20,9 @@
 >
 > The veracity of these supposed visions is thus highly doubtful.
 >
-> 〈While it is true that there exist instances of girls predicting the future with apparent accuracy, based on these supposed visions, there are equally many instances of these predictions failing to happen. Cult members insist that this is due to purposeful avoidance on their part, but even if this were true, there is another, much simpler explanation that can be proposed: Magical girl legends are littered with examples of girls with precognition, and there are numerous girls still living who remember meeting one. Such visions could simply be tapping into a poorly‐understood power, done in the throes of religious passion.〉①
+> 〈While it is true that there exist instances of girls predicting the future with apparent accuracy based on these supposed visions, there are equally many instances of these predictions failing to happen. Cult members insist that this is due to purposeful avoidance on their part, but even if this were true, there is another, much simpler explanation that can be proposed: Magical girl legends are littered with examples of girls with precognition, and there are numerous girls still living who remember meeting one. Such visions could simply be tapping into a poorly‐understood power, done in the throes of religious passion.〉①
 >
-> 〈It is, however, strange that after the early parts of the Information Age, pure precognitive magical girls appear to disappear entirely from the record, and none have been contracted since.〉①
+> 〈It is, however, strange that after the early parts of the Information Age, precognitive magical girls appear to disappear entirely from the record, and none have been contracted since.〉①
 >
 > — Infopedia article, "*The Ribbon,*" mode: discursive, high infodensity, moderate detail; excerpt.
 
@@ -132,7 +132,7 @@ Ryouko caught Patricia rolling her eyes at that.
 
 "There were so *many,*" Ryouko complained.
 
-Her hair waved in strands behind her back like so many tentacles, shifting back and forth to allow drones passage and aid the cleaning process while trying to maintain a semblance of her preferred hairstyle. This applied to the others as well, of course.
+Her hair waved in strands behind her back like so many tentacles, shifting back and forth to allow drones passage and aid the cleaning process while trying to maintain a semblance of her preferred hairstyle.
 
 "You know, it's always been my opinion that they should do the cortical datadump *first,*" Asaka said. "It's ridiculous to expect teenagers to read all of that. Or adults for that matter."
 
@@ -202,7 +202,7 @@ Asaka narrowed her eyes.
 
 Patricia smirked.
 
-"Because I'm just so beautiful," she simpered sarcastically, putting her hand to her face. Asaka shook her fist threateningly.
+"Because I'm just so beautiful," she simpered sarcastically, putting her hand to her face. Asaka shook her head in mock disgust.
 
 "So you were into games?" Ryouko asked.
 
@@ -480,7 +480,7 @@ She held up her arm and looked at it, as if she could really tell anything just 
 
 *She said everything would be fine if she made some adjustments,* Ryouko thought. *But damned if this doesn't make me paranoid.*
 
-*But no enhancement system has malfunctioned in over a century.* *Surely they must have it perfected by now.*
+*But no enhancement system has malfunctioned in over a century.* Surely *they must have it perfected by now.*
 
 "It's all a bit new," she said, smiling nervously at Asaka as they walked down a long hallway lined with impassive metal doors. "The implants are growing as we speak, right?"
 
@@ -520,7 +520,7 @@ She stopped, grabbing a pistol off the rack and holding it out to Ryouko so she 
 
 Ryouko took it, feeling its weight—rather nervously, she had to admit. Weapons were not something she had ever handled.
 
-"It's a SW‒155 officer's pistol," Asaka said, smiling in such a way as to give Ryouko the impression she *liked* talking about weapons. "You're required to keep one with you whenever you're in alien combat. It might not look much compared to some of the other things here, but it's one of the most advanced weapons in existence."
+"It's an SW‒155 officer's pistol," Asaka said, smiling in such a way as to give Ryouko the impression she *liked* talking about weapons. "You're required to keep one with you whenever you're in alien combat. It might not look much compared to some of the other things here, but it's one of the most advanced weapons in existence."
 
 She paused.
 

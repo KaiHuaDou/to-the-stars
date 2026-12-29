@@ -695,7 +695,7 @@ The simulation dissolved around them.
 
 *She got up slowly and unsteadily, leaning on the wall, forcing herself towards her bedroom, toward the smell of fire. The doorway was ringed by black char marks, and when she finally reached the threshold, so that she could see the smoking, blackened ruins of her bedroom, she felt something snap inside her.*
 
-*She did not stop to consider that it must have taken deliberate effort to burn the contents of her room and nothing else. She knew only that they must pay.*
+*Perhaps she should have considered a plan of approach, stockpiled grief cubes, sought allies, but she couldn't reach that part of her mind. She knew only that they must pay.*
 
 They must **pay**.
 
@@ -703,7 +703,7 @@ They must **pay**.
 
 Mami woke with a gasp, the remains of the anger still swirling in her mind. She lay there for a long while. It had been a long time since she had last had that particular dream.
 
-She wished she could say that she remembered nothing after that, that her next memory was of Hinata Aina's maddening, insane laughter ringing in her ears as Kyouko forcibly dragged her away from the Southern Group, binding her with that flexible spear of hers, succeeding only because Mami had too little strength left in her to effectively resist.
+She wished she could say that she remembered nothing after that, that her next memory was of Oriko's smug, snickering smile burning into her mind as Kyouko forcibly dragged her away from the Southern Group, binding her with that flexible spear of hers, succeeding only because Mami had too little strength left in her to effectively resist.
 
 The truth was, she remembered every last second of it, every last second of her inexhaustible rage overriding every other possible consideration—of her ceasing to care for her own life, as long as she could extract some measure of revenge.
 

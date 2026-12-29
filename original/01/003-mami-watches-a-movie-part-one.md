@@ -22,9 +22,7 @@ By the time Mami reached the theatre, she had changed her entire appearance.
 
 Most of the disguise was quite trivial. It was simple to ask her hair to drop down into a relaxed conformation—she was extremely thankful she no longer had to do her hair every morning—simple to transform her soul gem into a less standard bracelet, and also simple to dismiss her *personal* transport in a secluded area and instead board a civilian‐standard model.
 
-If only she could grab a hooded coat out of a clothing supplier and then be done with it.
-
-Unfortunately, in this age of ubiquitous facial recognition, that simply wouldn't be enough.
+If only she could grab a hooded coat out of a clothing supplier and then be done with it. But in this age of ubiquitous facial recognition, that simply wouldn't be enough.
 
 Thus, she was obliged to walk into the theatre with a miniature holoemitter stuck to the side of her cheek, one capable of distorting her appearance to that of someone else who lived in the area, someone who vaguely resembled the famous Marshal Mami, but obviously wasn't. Another one stuck to her finger concealed the tell‐tale flower fingernail mark.
 
@@ -56,9 +54,9 @@ Above them all, in a cloud of white mist, you could almost make out the form of 
 
 And, of course, to Homura's left stood Mami herself, musket at attention on her shoulder, two more floating in the air pointed at imaginary targets. She looked regal.
 
-Mami couldn't help but smile a little. Nowadays, computers carefully retouched the actors' faces and bodies so that they looked just like the originals, but they could never resist turning up the attractiveness just a little. Personally, Mami couldn't recall either Kyouko or Homura having chests *quite* that large, but she supposed she shouldn't begrudge a little pandering to the audience.
+Mami couldn't help but smile a little. Nowadays, computers carefully retouched the actors' faces and bodies so that they looked just like the originals, but they could never resist turning up the attractiveness just a little. Personally, Mami couldn't recall either Kyouko or Homura being quite so buxom, but she supposed she shouldn't begrudge a little pandering to the audience.
 
-The movie industry definitely kept up with the latest technology, for what it was worth. For instance, given how much easier it was to do nowadays, it was now considered a point of professionalism for actors to become fluent in the language their characters spoke, and audiences were expected to use their language enhancements to keep up, if that language wasn't their own—though the lazier ones could activate a voiceover if they really wanted. It was a better experience to do it the harder way, however.
+The movie industry definitely kept up with the latest technology, for what it was worth. For instance, given how much easier it was to do nowadays, it was now considered a point of professionalism for actors to become fluent in the language their characters spoke, and audiences were expected to use their language enhancements to keep up, if that language wasn't their own—though the lazier ones could activate a voiceover if they really wanted.
 
 She moved on, avoiding the obvious temptation to just stand and stare, especially at herself. It would have been a little suspicious.
 
@@ -124,7 +122,7 @@ The main lights dimmed to darkness—a completely unnecessary effect that was mo
 
 In truth, it was easily possible to also block out the voices of the other members of the audience, but it was deliberately not done. What was the point of a group viewing if you were going to be isolated in a bubble the entire time? The whole point was so you could hear the reactions of those around you, in the form of "oohs" and "aahs". Extended commentary was usually not appreciated, however.
 
-Despite the boy's complaints, the movie got to the point refreshingly fast, at least from Mami's antiquated perspective, pausing only to let all of them make their choices about whether to allow the movie to direct what they turned their head to look at. Mami went ahead and agreed. She was content to let the director take her wherever he or she wanted to.
+Despite the boy's complaints, the movie got to the point refreshingly fast, at least from Mami's antiquated perspective, pausing only to let all of them make their choices about whether to allow the movie to direct what they turned their head to look at. Mami went ahead and agreed. She was content to let the director take her wherever they wanted to.
 
 Mami found herself looking at eye‐level down a broken‐down paved street, of the old asphalt style. It was deserted, and the houses looked rundown.
 
@@ -150,7 +148,7 @@ Slipping the paper into the basket, the woman looked up at the rain—the room k
 
 "I'm sorry," she said.
 
-Finally, the perspective changed, and instead of being the women, she turned her head left to watch the back of the woman as she ran away through the rain, weeping. She had the distinct feeling of lying on her back.
+Finally, the perspective changed, and instead of being the woman, she turned her head left to watch the back of the woman as she ran away through the rain, weeping. She had the distinct feeling of lying on her back.
 
 She turned her head to look back up, and saw the umbrella above her, shielding her. Next to her, the wooden door creaked open.
 
@@ -180,7 +178,7 @@ Then came the hospital stays, the drugs, the surgical procedures, the girl sedat
 
 The girl grew older, and lost her faith, hurling away her leather bible when one of the nuns tried to pray with her, weeping so inconsolably in her hospital bed that the nun was asked to leave, and the hospital counselor called in.
 
-Finally, miraculously, one final operation, and the girl was pronounced fit to be discharged, still alive after all. She was old enough now to leave the orphanage, and when her caretakers arrived to beg their former sure recruit to stay and attend the Catholic school, she refused, head bowed but inflexible. They conferred, shook their heads sadly, and told her that they would arrange an apartment for her and bring her the forms for a new school, that she would find money in an account every month, and that they hoped that she would find it in her heart to forgive God.
+Finally, miraculously, one last operation, and the girl was pronounced fit to be discharged, still alive after all. She was old enough now to leave the orphanage, and when her caretakers arrived to beg their former sure recruit to stay and attend the Catholic school, she refused, head bowed but inflexible. They conferred, shook their heads sadly, and told her that they would arrange an apartment for her and bring her the forms for a new school, that she would find money in an account every month, and that they hoped that she would find it in her heart to forgive God.
 
 The day of the discharge approached, and the girl prepared herself solemnly, telling herself that it would be the start of a new life. No more waiting.
 
@@ -556,7 +554,7 @@ She nodded at the girl with glasses, Kuroi, who was their representative.
 
 "You have the right idea," Homura said, leaning forward. "With no boss, you can run to your own schedule, but the customers still expect you to be there when needed. With just three girls and demons to fight, it's just not possible to keep it up."
 
-"But with the new cooperation plan, we can, is that where you're going with this?" said the girl with spiked hair, Tanaka.
+"But with the new cooperation plan, we can, is that where you're going with this?" said the girl with twin ponytails, Tanaka.
 
 "Exactly," Homura said, pointing. "With the efficiencies we could extract, it should always be possible to have at least one girl minding the counter, so to speak. And I have a better idea than a snack stand, one that takes advantage of our unique skills."
 

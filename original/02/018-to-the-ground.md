@@ -32,7 +32,7 @@ De Chatillon made a pyramid with his hands and shifted in his chair—black, exp
 
 Field Marshal Tomoe Mami watched the exchange in silence, leaning on the virtual table with both elbows, hands clasped under her chin. She watched how de Chatillon kept his eye on the Fleet Admiral, the kind of subtle gesture that, under more mundane circumstances, would have tempted her to speculate about the unmarried General. She watched how Sualem wrung his hands nervously, apparently without realizing it, in full sight of everyone in the room, and watched Fleet Admiral Xing fiddle with one of those old‐fashioned input tablets he favored.
 
-They were meeting in the familiar General Staff meeting room, of course, except that this time Mami was viewing it through remote virtuality, as real as the people seated around her might seem. Some members of the General Staff favored their own personal virtualities, with fancy glowing tables or a starry background or what have you, but Mami preferred to keep it simple, residing in a simple replication of the cozy *Carthago* meeting room, with its giant mahogany table, matching wooden paneling, and framed portraits of Unification Wars commanders. Among other things, she had grown used to the feeling of the table under her elbows and the warm lighting of the miniature chandelier above them.
+They were meeting in the familiar General Staff meeting room, of course, except that this time Mami was viewing it through remote virtuality, as real as the people seated around her might seem. Some members of the General Staff favored their own personal virtualities, with fancy glowing tables or a starry background or what have you, but Mami preferred to keep it simple, residing in a simple replication of the cozy Carthago meeting room, with its giant mahogany table, matching wooden paneling, and framed portraits of Unification Wars commanders. Among other things, she had grown used to the feeling of the table under her elbows and the warm lighting of the miniature chandelier above them.
 
 It didn't quite feel so cozy today, though.
 
@@ -54,7 +54,7 @@ To Mami's right sat a special guest, not a member of the Staff, but invited here
 
 Xing apparently liked commenting, since it was often quite clear that everyone could get the relevant information from their implants and didn't need him to say it explicitly.
 
-This time, though, what little chatter there was in the room quieted down, as they watched the operatives put on breathing helmets, holster whatever conventional weapons they thought necessary to bring, strap on their equipment packs—complete with personal stealth generators, grief cubes, and anti‐grav to lighten the load. One of the girls, Mami knew, was exceptionally rare: a pocket dimension generator, capable of storing and conjuring equipment from her hands. She would be carrying the heavy weaponry, and the PAYNE nuclear device.
+This time, though, what little chatter there was in the room quieted down, as they watched the operatives put on breathing helmets, holster whatever conventional weapons they thought necessary to bring, strap on their equipment packs—complete with personal stealth generators, grief cubes, and antigrav to lighten the load. One of the girls, Mami knew, was exceptionally rare: a pocket dimension generator, capable of storing and conjuring equipment from her hands. She would be carrying the heavy weaponry, and the PAYNE nuclear device.
 
 With a staccato of light flashes, muted by the clairvoyance, they transformed, their armor following the transformation—customized and enchanted by MSY specialists to bear the process, rather than just vanish as clothing did. The moon didn't have a standard oxygen atmosphere, and there was no sense taking the risk that the aliens would vent the atmosphere of the facility once the alarms went up, as they had in the past. Sure, the operatives could push on, but operating on no oxygen cost a lot of magic.
 
@@ -66,7 +66,7 @@ The girls gathered in a cluster in the middle of the ship, a few of them pressin
 
 This was it.
 
-Atmospheric insertion was one of the riskiest portions of the mission. Alien sensors were exceptionally good, and they had no magical stealth generators capable of concealing an entire ship moving inside the moon's relatively thick atmosphere—it was too difficult to hide the reentry shockwave, even on the gentlest possible anti‐grav assisted descent.
+Atmospheric insertion was one of the riskiest portions of the mission. Alien sensors were exceptionally good, and they had no magical stealth generators capable of concealing an entire ship moving inside the moon's relatively thick atmosphere—it was too difficult to hide the reentry shockwave, even on the gentlest possible antigrav assisted descent.
 
 They had considered the options in the planning meeting beforehand.
 
@@ -568,7 +568,7 @@ The metal landed on the ground with a smash, followed by a sickening gush of flu
 
 *Primary objective is down,* Clarisse thought, reemphasizing what Ryouko could also see on other channels.
 
-At that moment, with surprise dissipated, the main attack opened, less‐precise artillery shells raining down on now defenseless alien rear positions, while more precise guided projectiles and missiles tore into frontline fortifications, along with the firepower of long‐range mages firing from anti‐grav platforms. Without seeing it, Ryouko could easily imagine the stealth mages withdrawing from the heavy air forces, while the Aer Magi, heavy dive bombers, and fighters descended towards the alien positions, the most advanced mages operating in free flight, while most relied on some degree of technological support.
+At that moment, with surprise dissipated, the main attack opened, less‐precise artillery shells raining down on now defenseless alien rear positions, while more precise guided projectiles and missiles tore into frontline fortifications, along with the firepower of long‐range mages firing from antigrav platforms. Without seeing it, Ryouko could easily imagine the stealth mages withdrawing from the heavy air forces, while the Aer Magi, heavy dive bombers, and fighters descended towards the alien positions, the most advanced mages operating in free flight, while most relied on some degree of technological support.
 
 The ground shook underneath Ryouko, subtly different from the usual concussion of landing shells, and she knew that that meant Meiqing was attacking. In her mind's eye, Ryouko could see that her platoon was in action as well, the massive transmitters of the armor and support vehicles cutting through alien interference in the region for as long as they still held numerical superiority and were able to smash jamming devices.
 
@@ -576,7 +576,7 @@ While her platoon was part of the spearhead, the formation that would break the 
 
 She chose not to dwell on that.
 
-She withdrew her attention, and refocused entirely on what they were currently doing. Their secondary objective was a nearby collection of alien self‐firing artillery, but they were already tearing through that with relative ease, the more physically‐powered girls bashing through forcefields with main force—such as a massive electric bolt—while the others applied varying degrees of artfulness in circumventing the forcefields. The AI‐controlled artillery simply didn't have enough personal defenses to counter them, nor where there sufficient infantry guards.
+She withdrew her attention, and refocused entirely on what they were currently doing. Their secondary objective was a nearby collection of alien self‐firing artillery, but they were already tearing through that with relative ease, the more physically‐powered girls bashing through forcefields with main force—such as a massive electric bolt—while the others applied varying degrees of artfulness in circumventing the forcefields. The AI‐controlled artillery simply didn't have enough personal defenses to counter them, nor were there sufficient infantry guards.
 
 Ryouko, for her part, summoned her most powerful attack—a scorpion artillery piece—and smashed the projectile through three of the devices. The attack took a lot out of her—she felt tired after doing it—but the robotic arm in her bag could be relied on to apply grief cubes as needed. The attack felt novel, even though she must have done it dozens of times by now.
 

@@ -1,12 +1,12 @@
 # Chapter 1: A Wish
 
-> While basic instruction on the consequences and responsibilities of wish‐making is, from an ethical standpoint, mandatory, this requirement must be balanced against the greater good of Human society. Instructors are forbidden from divulging more about the Incubator system than is present in the course curriculum; this restriction lasts until pupils are past recruitment age, typically considered as ending at twenty. While concern for your pupils is laudable, silence is your responsibility as a citizen, and as a member of Human society. Violation of this policy will be met with immediate loss of position followed by possible punitive measures…
+> While basic instruction on the consequences and responsibilities of wish‐making is, from an ethical standpoint, mandatory, this requirement must be balanced against the greater good of Human society. Instructors are forbidden from divulging more about the Incubator system than is present in the course curriculum; this restriction lasts until pupils are past recruitment age, considered as ending at twenty. While concern for your pupils is laudable, silence is your responsibility as a citizen, and as a member of Human society. Violation of this policy will be met with immediate loss of position followed by possible punitive measures…
 >
 > — "*Universal Guidelines for Middle School Instructors (12th revision),*" excerpt.
 
 > Taking into account the updated military requirements forwarded to me by MAISL, my projections indicate that production will soon be insufficient to meet aggregate demand. Therefore, I recommend immediate cuts to Alloc distribution to all households and civilian organizations, distributed regressively down the volunteer productivity scale, as outlined in the accompanying charts. In addition, Chart Five outlines classes of goods and services that will now require Allocs to purchase. Consultation with CHAI indicates that while morale will suffer, civic unrest will remain nominal. Unfortunately, times have changed.
 >
-> — Recommendation by the *Production and Allocation Machine* (PAL), adopted unanimously by the CEC under expedited procedures.
+> — Recommendation by the Production and Allocation Machine (PAL), adopted unanimously by the CEC under expedited procedures.
 
 ---
 
@@ -14,11 +14,11 @@ Shizuki Ryouko opened her eyes slowly, the ceiling sharpening into focus above h
 
 It had been a nice dream, involving cake.
 
-She sat up and stretched, one arm raised high, instinctively querying her chronometer. It was *10:11:23,* it seemed, the knowledge injecting itself into her stream of consciousness.
+She sat up and stretched, one arm raised high, instinctively querying her chronometer. It was *10:11:23*, the knowledge injecting itself into her stream of consciousness.
 
-She grunted in annoyance. She had hoped to get up earlier than that. Ah well, it hadn't been worth setting an alarm.
+She grunted in annoyance. She had hoped to get up earlier than that. Still, it hadn't been worth setting an alarm.
 
-Slipping out of her covers, she slid her feet into her favorite bunny slippers, the ones that squeaked as she walked. They had sentimental value, but she insisted to her friends that they were "just some old slippers that were a gift." Her diminutive stature seemed to cause her friends to think of her as a bit of a child, and she didn't want to do anything to further that impression.
+Slipping out of her covers, she slid her feet into her favorite bunny slippers, the ones that squeaked as she walked, the ones she insisted to her friends that were "just some old slippers that were a gift." Her diminutive stature seemed to cause her friends to think of her as a bit of a child, and she didn't want to further that impression.
 
 Grabbing a change of clothes off the rack, she started pulling off her nightclothes. It was a little tedious; some people, especially many of her male classmates, were lazy enough to just wear the same self‐cleaning clothes all day, every day. Others, preferring a more personal touch, had robots to do the dressing for them.
 
@@ -80,7 +80,9 @@ She lingered a bit longer, looking out at the horizon. Then she tossed the dustc
 
 "Can you believe this shit?" her grandfather asked, as she entered the main room.
 
-It was a crowded room, designed to serve as living space, entertainment area, and dining area, with modular furniture to suit it. Many things were cheap, but space in a dense urban hub like Mitakihara City was always at a premium. As a consequence, most families in the city rubbed elbows in extremely cramped flats—and no one wanted to live outside a city, because it was both expensive and boring. Not the flats—those were government‐allocated anyway, and *much* easier to get when away from the city. With the majority of citizens spending government distributed incomes, differences in prices between urban and rural areas reflected mostly the cost of transporting goods—and thus, goods were always more expensive away from the centers of production, in the cities. Governance was disinclined to mitigate the difference, since it preferred denser cities anyway for productivity, efficiency, environmental, and surveillance reasons. It was just one of the many practical compromises to theoretical eudaimonia.
+It was a crowded room, designed to serve as living space, entertainment area, and dining area, with modular furniture to suit it. Many things were cheap, but space in a dense urban hub like Mitakihara City was always at a premium. As a consequence, most families in the city rubbed elbows in extremely cramped flats—and no one wanted to live outside a city, because it was both expensive and boring.
+
+Not the flats themselves—those were government‐allocated anyway, and *much* easier to get when away from the city. It was the living costs: since production costs were negligible, differences in prices between urban and rural areas mostly reflected transportation costs. Goods were always more expensive away from the centers of production, the cities. Governance was disinclined to mitigate the difference, since it preferred denser cities anyway for productivity, efficiency, environmental, and surveillance reasons. It was just one of the many practical compromises to theoretical eudaimonia.
 
 "I told you not to swear in front of Ryouko, Dad," her mother said, frowning, as Ryouko took a seat at the table.
 
@@ -200,7 +202,7 @@ Well, synthesized food was quite good, so it wasn't that big a deal.
 
 She looked around, tracing the source, a table about halfway across the room.
 
-She squeezed her way past other tables, seating herself firmly next to Simona, a foreign exchange student who had joined her little group of friends. Across from her sat her two other friends, the long‐haired Chiaki and the pig‐tailed Ruiko.
+She squeezed her way past other tables, seating herself firmly next to Simona, a dark‐skinned foreign exchange student who had joined her little group of friends. Across from her sat her two other friends, the long‐haired Chiaki and the pig‐tailed Ruiko.
 
 Her tray of crepes was already there, waiting, deposited by the robotic server.
 
@@ -238,7 +240,7 @@ Ryouko gave her a warning look, but the damage was done.
 
 "Well, train to be a spaceflight engineer or something," Ruiko said, chewing her food, assuming Ryouko's response was a no. "Or I don't know, something to do with space elevators. I haven't really looked into it myself. Actually, it doesn't sound half‐bad."
 
-"I might do something like that," Ryouko said gamely, just trying to end the topic.
+"I might do something like that," Ryouko said gamely, trying to end the topic.
 
 "I tell you—" Chiaki began, waving her chopsticks.
 
@@ -320,7 +322,7 @@ She wondered what it would be like to be someone like her.
 
 She waved up at the classroom, smiling kindly at the teenagers waving back.
 
-*Well, I found what we came here to seek,* the creature said.
+*Well, I found what we came here for,* the creature said.
 
 *So there is a prospect here after all?*
 
@@ -346,7 +348,7 @@ They held this entire conversation with faces as motionless as if they were carv
 
 Reaching a narrow, one‐vehicle‐wide private tube, she passed through a doorway sized for one person, which closed behind her.
 
-She then stepped into her personal vehicle, and in her case, it really was *personal,* intended for only her use at all times, and rather larger than the typical model. Then, in a maneuver that dated back into the mists of human history, she got out the other side into the backside of the tube, relying on the bulk of the vehicle to block her from view. Its size really helped in situations like this.
+She then stepped into her personal vehicle, and in her case, it really was *personal*, intended for only her use at all times, and rather larger than the typical model. Then, in a maneuver that dated back into the mists of human history, she got out the other side, relying on the bulk of the vehicle to block her from view.
 
 She transformed, ribbons of light enveloping her, hoping the brightness of the event wasn't obvious from the other side.
 
@@ -368,13 +370,13 @@ Try as she might, she didn't manage to involve herself more than cursorily in th
 
 Being a magical girl…
 
-Many girls dreamed of it, despite all their parents' illegal discouragement. After all, you could have one wish for whatever you wanted, and the certainty of being lauded as a hero besides. In exchange for that, many, viewing the sterile desert of their current lives, would gladly pay the price.
+Many girls dreamt of it, despite all their parents' illegal discouragement. After all, you could have one wish for whatever you wanted, and the certainty of being lauded as a hero besides. In exchange for that, many, viewing the sterile desert of their current lives, would gladly pay the price.
 
 More importantly for her, magical girls were not bound by any of the travel restrictions that encumbered mere normal folk, though whether this was a blessing or a curse depended on your perspective.
 
 By the special conscription acts enacted nearly twenty years ago, all new girls owed the Human military thirty years of service, immediately, and the minimum age for combat involvement was dropped drastically, to thirteen.
 
-In the service, they were sent all across the local region of space, to planets and stations that no mere civilian could see. Outside of it, on leave or after—hypothetical—honorable discharge, they received the same bonuses accorded to all military veterans, which included unlimited travel wherever you wanted on Earth or its colonies, and the right to settle anywhere.
+In the service, they were sent all across Governance space, to planets and stations that no mere civilian could see. Outside of it, on leave or after—hypothetical—honorable discharge, they received the same bonuses accorded to all military veterans, which included unlimited travel wherever you wanted on Earth or its colonies, and the right to settle anywhere.
 
 Once you accepted the forced entry into the military, Earth treated its saviors quite well. They entered not as privates, but as second lieutenants, with associated training, pay, and benefits, and could easily climb upward with good performance. They received special living quarters, special mentoring, and the best damn psychiatric care and monitoring possible.
 
@@ -436,7 +438,7 @@ Well, things change.
 
 *Until later,* Kyubey thought, trotting off.
 
-"Goodbye," Mami said politely, before focusing her attention back on the task at hand.
+"Goodbye," Mami said, before focusing her attention back on the task at hand.
 
 She had left the public transport channels because she wanted to get off the surveillance grids.
 
@@ -452,7 +454,7 @@ Striding forward, she reached into her skirt pocket and pulled out an old‐fash
 
 Mami slipped into the hallway, carefully closing the wooden door behind her.
 
-She took a moment to breathe in the scent of the wood. It was so rare to find wood anywhere nowadays, except in the form of trees.
+She took a moment to breathe in the scent of the wood. It was so rare to find wood anywhere nowadays; now, finally, Humanity mostly left the trees alone.
 
 Then she walked down the hallway, the distant voice of a sermon echoing through. A girl stepped to the side to let her pass, her eyes widening with recognition. Another watched her from the corner, eyes strangely passive.
 
@@ -546,7 +548,7 @@ She probably knew.
 
 That day twenty years ago had changed Kyouko's life.
 
-Neither of them had ever put any stock before in Homura's crazy babblings about a Goddess of Hope waiting for them at the end of the Law of Cycles, or her dark mutterings about the state of the world.
+Neither of them had ever put any stock in Homura's crazy babblings about a Goddess of Hope waiting for them at the end of the Law of Cycles, or her dark mutterings about the state of the world.
 
 How had she put it…
 
@@ -650,7 +652,7 @@ She paused, deciding how to explain it.
 
 "Hmm," Mami said, frowning. "Sounds like a computer problem. So all those people complaining have a point after all. This has to be fixed immediately."
 
-"Only computers don't make mistakes like that," Kyouko said. "Not anymore. And just to be sure, I had some girls examine the computer systems—secretly, of course. As far as they can tell, everything should be working perfectly fine."
+"You know computers don't make mistakes like that," Kyouko said. "Not anymore. And just to be sure, I had some girls examine the computer systems—secretly, of course. As far as they can tell, everything should be working perfectly fine."
 
 "Could still be a mistake," Mami said.
 
@@ -812,13 +814,13 @@ She lay down on the grass, looking across the water. They were directly across f
 
 "Why did you follow me?" Ryouko asked. "Actually, before you answer that, how did you even know to follow me?"
 
-The tanned Simona sat down, then lay down, emulating her position.
+Simona sat down, then lay down, emulating her position.
 
 "It was obvious," she said. "Why else would you be here?"
 
 "Was it really?"
 
-Simona made a noncommittal gesture with her hand, shifting the grass.
+Simona made a noncommittal gesture, sifting the grass with one hand.
 
 Ryouko didn't press the topic.
 
@@ -864,7 +866,7 @@ That wasn't the only reason, though.
 
 "I can't really explain it," she said. "Nothing here excites me. Nothing I could do seems worth it. The humans on Earth don't *do* anything anymore, except at best sit home and think. I feel useless, being here."
 
-"It used to be you could escape by going somewhere else on the planet," Simona added. "But not anymore. Of all people, *I* should know. Earth is the same now anywhere you go. Zaire, Persia, America—it doesn't matter. The people speak different languages, and they make a painful show of keeping their cultures intact, but it's really the same people everywhere, now. The same people, the same cities, the same ideas—the *monoculture.* If you can't fit in, you have nowhere to go but *up.*"
+"It used to be you could escape by going somewhere else on the planet," Simona added. "But not anymore. Of all people, *I* should know. Earth is the same now anywhere you go. The Sahel, Assam, America—it doesn't matter. The people speak different languages, and they make a painful show of keeping their cultures intact, but it's really the same people everywhere, now. The same people, the same cities, the same ideas—the *monoculture.* If you can't fit in, you have nowhere to go but *up.*"
 
 The words resonated with Ryouko in a disturbing manner. Somehow, she knew exactly what followed.
 
@@ -1092,7 +1094,7 @@ Drugged as she was, she wasn't even scared. She turned, preparing to grab the gi
 
 Simona looked up at her with wide eyes, comprehension dawning.
 
-Then, faster than thought, the wall to Ryouko's left exploded open with searing light, blasting the demon in front of her with rubble. The two on her right shattered, and the demon to her left lurched backwards, dragged by a ribbon tied around its body. It fired wildly, beam hitting the ceiling uselessly. Its skull blew open, shards dissipating into nothingness even as they scattered.
+Then, faster than thought, the wall to Ryouko's left exploded open with searing light, blasting the demon in front of her with rubble. The two on her right shattered, and the demon to her left lurched backwards, dragged by a yellow string—a *ribbon*—tied around its body. It fired wildly, beam hitting the ceiling uselessly. Its skull blew open, shards dissipating into nothingness even as they scattered.
 
 All of this took place faster than even Ryouko's accelerated nervous system could process, and she found herself judging the results post‐event.
 
@@ -1168,7 +1170,7 @@ Mami watched her for a moment, then looked up at the darkening sky.
 
 Mami looked at her, expression strangely neutral.
 
-"Our bodies are better than anything that the military has ever managed," she said flatly. "And the mental enhancements damage our combat performance; we *need* our emotions, for obvious reasons. Not to mention that the recoil could easily be a fatal disaster if it happened in a magical girl."
+"Our bodies are better than anything that the military has ever managed," she said flatly. "And the mental enhancements can damage our combat performance; we *need* our emotions, for obvious reasons. Not to mention that the recoil could easily be a fatal disaster if it happened in a magical girl."
 
 She stopped suddenly, looking to her right.
 

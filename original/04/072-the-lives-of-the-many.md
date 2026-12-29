@@ -39,21 +39,21 @@ They were still high on the mountain, six thousand meters above sea level and tw
 
 Instead, she had asked for and received an ample set of equipment: alpine clothing and mountaineering gear, procured within minutes in exactly her size—one benefit of all the measuring they did on her, she supposed. Feathered‐Defender had been curious about it at first, but couldn't understand why she would willingly enter such an inhospitable environment.
 
-The view as she emerged was comparable to nothing she had seen outside of simulation, as inexperienced as she was with mountain vistas: a horizon of snow‐capped rock, with verdant valley below, especially now that the morning skies were clear. Mountain‐wandering had suggested she and Clarisse descend toward more populated locales—after a brief huddle with Survival‐Optimizer and other senior staff about whether the proper information security protocols were in place.
+The view as she emerged was incomparable to anything she had seen outside of simulation, as inexperienced as she was with mountain vistas: a horizon of snow‐capped rock, with verdant valley below, brilliant in the clear morning sky. Mountain‐wandering had suggested she and Clarisse descend toward more populated locales—after a brief huddle with Survival‐Optimizer and other senior staff about whether the proper information security protocols were in place.
 
-Thankfully, there was little way in the way of true peril. /Somatic‐diversity enjoyed testing their physical limits, and the suggested route down was hardly easy going—but it had stable rock, consolidated snow, and hidden radio beacons regularly pointing the way. She made excellent time, thanks to Clarisse guiding her through the necessary ropework.
+Thankfully, there was little in the way of true peril. /Somatic‐diversity enjoyed testing their physical limits, and the suggested route down was hardly easy going—but it had stable rock, consolidated snow, and hidden radio beacons regularly pointing the way. She made excellent time, thanks to Clarisse guiding her through the necessary ropework.
 
 There were no other climbers; a decree‐request from the Tentacle's logistics managers had caused most civilians to route away from the mountain. According to Survival‐Optimizer's drone, the only ones being kept around were those with the pref‐specs least likely to leak to the media, and most likely to make the desired impression on Ryouko. That included even the fliers.
 
-The hours slipped by, climbing transitioned to trekking, and soon enough the air thickened and the temperature rose as she approached the level of the highest‐flying Thinkers, some of which turned to pass by, extending telepathic greetings as they peered down at the unfamiliar alien. It wasn't long before the boldest of them came in for a landing, just as she was resting on a rock eating through a noon‐time meal of… a nutrient bar that the scientists had promised was optimized for her physiology.
+The hours slipped by, climbing transitioned to trekking, and soon enough the air thickened and the temperature rose as she approached the level of the highest‐flying Thinkers, some of which turned to pass by, extending telepathic greetings as they peered down at the unfamiliar alien. It wasn't long before the boldest of them came in for a landing, just as she was resting on a rock eating through a noon‐time meal: a nutrient bar that the scientists had promised was optimized for her physiology.
 
-She had been given polite advance warning, but still couldn't help but stare at the new arrival, DZaArxb⊃Raptor‐weaving, who stood taller than her on bird‐like claws, with a second set of the usual Cephalopod tentacle arms folded underneath massive wings, covered in twitching scales. The overall profile reminded her of the Optatum eagles Azrael had once shown her.
+She had been given polite advance warning, but still couldn't help but stare at the new arrival, DZaArxb⊃Raptor‐weaving, who stood taller than her on bird‐like claws, with a second set of the usual Cephalopod tentacle arms folded underneath massive wings, covered in reptilian scales. The overall profile reminded her of the Optatum eagles Azrael had once shown her.
 
 *μ·I am privileged to make your acquaintance|μ+·It is a stroke of luck that I, of the Thinker multitudes, may be among the first to behold a new kind of sapient—even if you are dangerous, the risk is worthwhile|ν·I hear you have an empathy‐organ, may we exchange?*
 
 She accepted the request, and spent a moment digesting what she received.
 
-*μ?·Are you exploring this world and our Tentacle||ν·You are reluctant to adopt a winged‐body but a jump in a personal anti‐gravity suit would be faster and more interesting if your species does not have the option—I can personally endorse the novelty of the experience*
+*μ?·Are you exploring this world and our Tentacle||ν·You are reluctant to adopt a winged‐body but a jump in a personal antigravity suit would be faster and more interesting if your species does not have the option—I can personally endorse the novelty of the experience*
 
 It actually *did* sound interesting, from at least a technical perspective, and the option had even come up in her planning. However, she had preferred to take the more rigorous route, both because she suspected /Somatic‐diversity wanted to see her take the long way and because she really did want to test her abilities a little.
 
@@ -153,7 +153,7 @@ The smaller one in blue folded its tentacles and thought:
 
 *ৡ·Hello, strange aliens|∈·No one told us you would be visiting us here|∈·We are surprised our caregivers would allow a potential danger so close*
 
-The child's head—the part Ryouko could see—began as a shade of pale copper‐green, with a fringe of iridescence where the skin caught the light. But as he thought, parts of it began shifting, growing darker, then brighter, before patterns of striped green and yellow began criss‐crossing right‐to left, growing ever more rapidly and shifting constantly in hue and pattern.
+The child's head—the part Ryouko could see—began as a shade of pale copper‐green, with a fringe of iridescence where the skin caught the light. But as he thought, parts of it began shifting, growing darker, then brighter, before patterns of striped green and yellow began crisscrossing right‐to left, growing ever more rapidly and shifting constantly in hue and pattern.
 
 *Faster than any terrestrial octopus,* Clarisse commented. *This is how they originally communicated, apparently. It's a shame they don't seem to do it much anymore.*
 
@@ -349,7 +349,7 @@ No further elaboration came, until at length Mountain‐wandering's granddaughte
 
 Ryouko considered dissembling, but decided against it. She knew Perspective‐pursuer really did want to learn what was on her mind.
 
-*·The commonly‐accepted Human notion of long‐term stability turns out to be a controversial one within Consensus|μ∈·Some Tentacles completely reject the idea that a 'final' pref‐spec is desirable, with the eldest members even designing elaborate schemes to avoid the possibility|μ∈·Some Tentacles, while embracing the notion of finding the best pref‐spec for oneself, differ considerably on what that means: whether to minimize it to almost nothing, to massively expand it, to align it with an external or even objective ideal; how much to focus on changing one's pref‐spec to match the world versus changing the world—or virtual world—to match one's pref‐spec; if an infinite cycle of pref‐specs is superior, if adopting or rejecting the pref‐specs of others is nobler, and on and on|+·One thing is for certain: my species' authorities were overconfident, enshrining long‐term stability as the ideal goal—I see no reason why Thinker philosophy would be inapplicable, and some of those espousing opposing philosophies are millennia older than we*
+*·The commonly‐accepted Human notion of long‐term stability turns out to be a controversial one within Consensus|∈·Some Tentacles completely reject the idea that a 'final' pref‐spec is desirable, with the eldest members even designing elaborate schemes to avoid the possibility|∈·Some Tentacles, while embracing the notion of finding the best pref‐spec for oneself, differ considerably on what that means: whether to minimize it to almost nothing, to massively expand it, to align it with an external or even objective ideal; how much to focus on changing one's pref‐spec to match the world versus changing the world—or virtual world—to match one's pref‐spec; if an infinite cycle of pref‐specs is superior, if adopting or rejecting the pref‐specs of others is nobler, and on and on|+·One thing is for certain: my species' authorities were overconfident, enshrining long‐term stability as the ideal goal—I see no reason why Thinker philosophy would be inapplicable, and some of those espousing opposing philosophies are millennia older than we*
 
 *|⌃·To me personally, this long‐term‐stability you reference is undesirable, as it would be to most of /Somatic‐diversity, assuming I interpret it correctly|⌄·Your allies in /Ahimsa‐extending would mostly agree with your people's philosophers, of course|·It is rather uncivilized to impose a preference for it upon a whole species*
 
@@ -375,7 +375,7 @@ That kind of special treatment for relatives of magical girls was common and eve
 
 Well, that, and the fact that Ryouko wasn't the emotionally sensitive type, he had thought with wry amusement. And as for Nana… she had long preferred to live her own life.
 
-Across his months on Persepolis, the two sides had waged a pitched attritional battle both on ground and in space, but without massive fleets or sector‐wide stakes. They weren't even bleeding each other dry. Not with the manufacturing technology they had or the vast planetary reserves they could tap. In a way, they were just holding each other in place.
+Across his months on Persepolis, the two sides had waged an attritional battle on ground and in space, but without massive fleets or sector‐wide stakes. They weren't even bleeding each other dry. Not with the manufacturing technology they had or the vast planetary reserves they could tap. In a way, they were just holding each other in place.
 
 The days had passed quickly, without change, while for the rest of his family, events proceeded at a pace that felt dizzying to him. His younger daughter had gotten divorced, then moved to a new planet, then adopted a child. His granddaughter had been whisked away to perform secret research, surfaced briefly with his older daughter to liberate a rogue colony, disappeared to perform secret research again, and then abruptly died a hero's death.
 
@@ -453,7 +453,7 @@ Abe was glad she hadn't brought up the tensions between the militia and the bett
 
 But, as a shopkeeper, Nahid served both sides, and from her chats Abe had detected no resentment from *her* towards them, at least.
 
-"I've heard some people say you had the option to leave and didn't take it," Reika said. "'Staying on a front‐line planet like this is obviously a noble decision, but it's still a decision.'"
+"I've heard some people say you had the option to leave and didn't take it," Reika said. "'Staying on a frontline planet like this is obviously a noble decision, but it's still a decision.'"
 
 That drew an eye‐roll.
 

@@ -108,7 +108,7 @@ They were part of a secret experimental project to see if it was possible to des
 
 The sponsoring group had kept them secret from Governance, as part of an audacious gambit. They were the answer to the question: If Governance were potentially compromised, how could it possibly hope to fix its own problems, if its own agents might be compromised? The answer there lay with magical girls, and ensuring that in some sense the right hand couldn't know what the left hand was doing.
 
-But a conspiracy like that was *always* short of manpower, and so had killed two birds with one stone. She and her sisters had been given a short, relatively normal childhood, but their growth to adulthood had been accelerated far more than Governance typically allowed. They represented a hedge of bets: on the one hand, adult agents for the conspiracy, on the other, a small chance of an eventual contract. They had, after all, been carefully pieced together from the recorded genomes of some of the most powerful magical girls who had ever lived.
+But a conspiracy like that was *always* short of manpower, and so had killed two birds with one stone. She and her sisters had been given a short, relatively normal childhood, but their growth toward adulthood had been accelerated far more than Governance typically allowed. They represented a hedge of bets: on the one hand, eventual adult agents for the conspiracy, on the other, a small chance of a contract. They had, after all, been carefully pieced together from the recorded genomes of some of the most powerful magical girls who had ever lived.
 
 She watched the experiment with sharp eyes, the two magical girls below her casting their spells inside the gravity chamber, without any idea of who had helped grant them this new success. Soon it would be done, and Simona would reap the rewards of her work, as limited as they were.
 
@@ -380,6 +380,8 @@ She made a vague gesture around the room, which was decorated by assorted ill‐
 
 Maki thought about saying something soothing and obvious, perhaps something about keeping faith in the Goddess, or how Maki would be there for her, but that seemed… trite, perhaps. Kyouko knew that already, and it would hardly be meaningful.
 
+She toyed with the pendant Kyouko had given her.
+
 No, she had to think of something else, something Kyouko would actually hear.
 
 "I'm trying to distract you because you're getting stuck in a rut," Maki said. "Ever since you had that vision, you've been in a kind of, I don't know, melancholy or something. You just go around complaining and worrying, and talking about how old you are. It's not like you at all."
@@ -390,7 +392,7 @@ Kyouko seemed to gradually still, opening her mouth to say something, then raisi
 
 Maki was taken aback by the sudden moroseness, and indeed the frank honesty. She knew, of course, what their relationship was about on some level. Every relationship was a mutually beneficial exchange of some sort. That was what all the guides loaded into her implants said. But to just hear it said like that…
 
-"No, I'm not being honest," Kyouko said, tapping her knuckles on the mattress. "Not entirely. It's not just all this conspiracy stuff weighing on my mind. There's a reason I don't stick around with any one girl too long. Eventually it stops being brand new, and instead of making me feel younger, it just reminds me of what I've lost."
+"No, I'm not being honest," Kyouko said, tapping her knuckles on the mattress. "Not entirely. It's not just all this conspiracy stuff weighing on my mind. There's a reason I don't stick around with any one girl too long. Eventually it stops being brand‐new, and instead of making me feel younger, it just reminds me of what I've lost."
 
 Maki closed her eyes, feeling queasy for a moment.
 

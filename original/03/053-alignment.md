@@ -48,7 +48,7 @@ Sayaka shrugged vaguely.
 
 She paused mid‐stride, considering the question one last time.
 
-"Lots of luck, but I was also prepared and paying attention," Sayaka said. "The luck was that I came across her in the first place, when I was helping fight that suspicious demon swarm in Paris. You remember that?"
+"Lots of luck, but I was also prepared and paying attention," Sayaka said. "The luck was that I came across her in the first place, when I was helping fight that suspicious demon swarm here in Paris. You remember that?"
 
 "Yes," Yuma said. "I didn't look into it much myself, but there were two magical girls involved who never registered with the system. One of them was you…"
 
@@ -220,7 +220,7 @@ Simona looked uncomfortable for a moment, seeming to gather herself. Her fingers
 
 "That is?" Yuma asked.
 
-"That whatever results you get are retrieved by your most trusted agent, and pass only your eyes and hers before anyone else," Simone said. "We're taking a bet that when you see some of our secrets, you will see the value of keeping them secret yourself. Part of the value for us here is the convincing of *you*."
+"That whatever results you get are retrieved by your most trusted agent, and pass only your eyes and hers before anyone else," Simona said. "We're taking a bet that when you see some of our secrets, you will see the value of keeping them secret yourself. Part of the value for us here is the convincing of *you*."
 
 "Well, that makes things easy!" Yuma said, keeping up her faux‐childish demeanor. "If you're willing to do *that*, then the only thing we have to discuss are the terms of this 'deal' you want to make."
 
@@ -308,7 +308,7 @@ She couldn't remember the last time she had taken a real break, which she suppos
 
 *Forget it, it was rhetorical,* Mami thought.
 
-Mami had started to acclimate to the voice in her head, but couldn't deny that it bothered her. Mentally, it felt like being naked and not being able to put your clothes back on, in front of a younger version of herself. In principle you knew they were your friend and would never judge, but it made her feel vulnerable.
+Mami had started to acclimate to the voice in her head, but couldn't deny that it bothered her. Mentally, it felt like being naked and not being able to put your clothes back on, in front of a younger version of yourself. In principle you knew they were your friend and would never judge, but it made her feel vulnerable.
 
 But, runaway analogies aside, she had to admit it was actually rather nice to have a friend to always talk to. There had been points in her life where something like that would have been everything in the world to her.
 
@@ -516,7 +516,7 @@ The vendors greeted them as they passed, treating her as if she were a regular, 
 
 "Hey look, roti!" Machina pointed, tugging at Mami's hand. "Can we get some?"
 
-Before Mami had a chance to respond, Machina grabbed one off the stack, rolled it up, and began eating it, exchanging only the briefest of greetings with the vendor. She was obviously enjoying this, somehow.
+Before Mami had a chance to respond, Machina grabbed one off the stack, rolled it up, and began eating it, exchanging only the briefest of greetings with the vendor. Because this was a colony world, Mami was then forced to sheepishly pay for the food. Machina was obviously enjoying this, somehow.
 
 They continued together until the stalls began to thin out. Then, abruptly, Mami felt her legs moving of their own accord, turning away from the main walkway, past a Goan sausage stand, and up to an inconspicuous doorway where a hooded woman reclined against the wall.
 
@@ -550,7 +550,7 @@ Mami did as suggested, tearing into the meat with a gusto that reminded her of K
 
 "Interesting body, by the way," Machina commented to Homura. "Your usual one not good enough?"
 
-"My main is supposed to be on Earth right now," Homura said, shrugging. "So I had to be someone else to be here without raising suspicion."
+"That one is supposed to be on Earth right now," Homura said, shrugging. "So I had to be someone else to be here without raising suspicion."
 
 Mami furrowed her brow. Body? In the vision she was very obviously Homura, but if in reality she had been inhabiting other… bodies…
 

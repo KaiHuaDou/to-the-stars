@@ -176,7 +176,7 @@ Her mother glanced back, then pulled the folded scrap of paper out of her pocket
 
 "My sister is visiting," her mother said, still tending her eggs. "She said she's bringing company, and she wants to talk to you. Alone, without me or Asami‐chan. I've already told the physics lab you two will be late. I guess this will be a good chance for Asami to show me around the university?"
 
-She regarded the piece of paper in her hand for a moment, then shoved it into the feed hole on the side of the synthesizer she had brought from Earth. The synthesizer would break the paper down into composite parts, which it would then either store or recycle to a central distribution point.
+She regarded the piece of paper in her hand for a moment, then shoved it into the feed hole on the side of the synthesizer she had brought from Earth. The synthesizer would break the paper down into component parts, which it would then either store or recycle to a central distribution point.
 
 "I was supposed to destroy it," she said, shrugging.
 
@@ -208,7 +208,7 @@ She let her voice develop a tinge of snark, to let her mother know she was still
 
 "No, she didn't say anything specific. It must be sensitive, if she's excluding her own family."
 
-Ryouko let the exchange lapse into silence. Asami had developed that unhappy look she got when forced to listen to a deliberately cryptic conversation, an occurrence that was starting to become too often nowadays. Ryouko would hear the displeasure later, she was certain.
+Ryouko let the exchange lapse into silence. Asami had developed that unhappy look she got when forced to listen to a deliberately cryptic conversation, a too‐frequent occurrence nowadays. Ryouko would hear the displeasure later, she was certain.
 
 "Asami, I don't really know what this is about either, but the work my aunt does is highly secret. Even if I did know what was going on, I wouldn't be allowed to tell you. She doesn't even want to tell her own sister! Think about it."
 

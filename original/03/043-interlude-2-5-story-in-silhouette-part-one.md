@@ -4,7 +4,7 @@ Interlude Ⅱ.5: Story in Silhouette
 
 > One way to look at the Second Law is that only systems in a stable steady‐state endure, and thus in the long run that all systems must tend towards stability. When put that way, it seems obvious, tautological even, and yet it has very important consequences. After all, neither life nor sentience is stable, only meta‐stable, and thus in the long run neither life nor sentience is possible. Such is the cruelty of the Second Law, which even the Incubators fear, and it is probably not a coincidence that the essence of magical girls, and of the all‐important wish, is *change.*
 >
-> Yet with all the drumbeat of progress, and all that we, as an organization, have accomplished, it is difficult not to perceive in our progress the inevitable slide towards stability. Many of us are now entering our fourth century of life; some of us, even, our fifth. The Mental Health Division finds comfort in steering those of us it can into its favored "Long‐run Stability", which it highlights with pretty little pictures of oak trees and mountains. I, for one, intend to fight this eternal senescence. Raging against the dying of the light is the essence of what life *is.*
+> Yet with all the drumbeat of progress, and all that we, as an organization, have accomplished, it is difficult not to perceive in our progress the inevitable slide towards stability. Many of us are now entering our fourth century of life; some of us, even, our fifth. The Mental Health Division finds comfort in steering those of us it can into its favored "Long‐term Stability", which it highlights with pretty little pictures of oak trees and mountains. I, for one, intend to fight this eternal senescence. Raging against the dying of the light is the essence of what life *is.*
 >
 > — Anonymous post on MSY internal forums. The last two lines are often attributed, apocryphally, to Clarisse van Rossum.
 
@@ -24,7 +24,7 @@ Interlude Ⅱ.5: Story in Silhouette
 >
 > "Here's another good one: 'It is history that teaches us to hope.' That one's Robert E. Lee though…"
 >
-> — Akemi Homura, unused quote collected for "*Akemi Homura, an Official Biography,*" (MSY Internal), 2405. MSY‐classified material is viewable only with permission from the Leadership Committee.
+> — Akemi Homura, unused quote collected for "*Akemi Homura, an Official Biography,*" (MSY Internal), 2405.
 
 > "Is this world even worth saving? What exactly have I been fighting for? Answer me! I'm ordering you to tell me! If you don't, then…"
 >
@@ -48,7 +48,7 @@ Ryouko's head was spinning, but she found she could think clearly, despite the d
 
 *Am I dead?* she asked.
 
-*No, merely reduced to a soul gem,* the voice said. *Right now, you're in the Prometheus Institute, on Earth, being outfitted for a new body. The operation was a success, by the way.*
+*No, merely reduced to a soul gem,* the voice said. *Right now, you're in the Prometheus Research Center, on Earth, being outfitted for a new body. The operation was a success, by the way.*
 
 Ryouko thought about those words.
 
@@ -116,11 +116,11 @@ Mami shook her head, clearly unhappy with the idea.
 
 Yuma let out a breath, looking down at the café au lait set in front of her, which she hadn't touched. Of course Mami would think that way; it was one of her defense mechanisms.
 
-"We will all have to make the transition to long‐run stability at some point," Yuma said, "though some of us may already be there. I'm sure you know why this meeting was necessary, though."
+"We will all have to make the transition to long‐term stability at some point," Yuma said, "though some of us may already be there. I'm sure you know why this meeting was necessary, though."
 
 Yuma saw Mami's eyes soften and knew that at that moment they were sharing the same memory: the three of them together on Earth twenty years ago, Mami's eyes tearful as she tried to pull the three of them into a mutual pledge.
 
-"You once asked us to promise that we would never let what happened to Homura happen again—that we would keep an eye on each other and do whatever was necessary to keep each other stable," Yuma said. "I believe that applies here. While I personally doubt that Kyouko's problems with relationship and romance can seriously be that dangerous, it is something that would be best to resolve when the opportunity arises."
+"You once asked us to promise that we would never let what happened to Homura happen again—that we would keep an eye on each other and do whatever was necessary to keep each other stable," Yuma said. "I believe that applies here. While I personally doubt that Kyouko's problems with relationships and romance can seriously be that dangerous, it is something that would be best to resolve when the opportunity arises."
 
 Mami sighed, looking away from Yuma towards the third person seated at their table, who had stayed silent the entire time. MG, Yuma's auxiliary AI, sipped silently on her espresso, calm under the scrutiny.
 
@@ -882,7 +882,7 @@ Mikuru‐san was used by some gangs to make money, for a long time after her par
 
 ---
 
-"That's horrible," MG said, with the kind of absolute revulsion Governance AIs reserved only for a Core Right violations. It was one thing that set AIs apart from organic humans: a set of absolute, unbreakable morals. If there was an equivalent to an AI religion or ideology, the Volokhov Criterion was it, written indelibly into their software.
+"That's horrible," MG said, with the kind of absolute revulsion Governance AIs reserved only for a Core Right violations. It was one thing that set AIs apart from organic humans: a set of absolute, unbreakable morals. If there was an equivalent to an AI religion or ideology, the Trusted Computing Framework was it, written indelibly into their software.
 
 Yuma couldn't help but find something a little disquieting in that, though of course AIs themselves never saw anything wrong with it.
 
@@ -890,7 +890,7 @@ Yuma couldn't help but find something a little disquieting in that, though of co
 
 "*Thanks,* Mom," MG responded sarcastically. "*Aren't you the one who always says we should know evil to fight it?*"
 
-Yuma sipped her coffee to conceal her unease. That kind of line she always found biting; what exactly was it that she saw MG as? Was it indeed daughter? Did she see MG as a young version of herself, someone to protect from the ravages of the world until it was safe? Someone to live the life she had never had?
+Yuma sipped her coffee to conceal her unease. That kind of line she always found biting; what exactly was it that she saw MG as? Was it indeed "daughter"? Did she see MG as a young version of herself, someone to protect from the ravages of the world until it was safe? Someone to live the life she had never had?
 
 She peered into the ripples of her coffee, and wondered if she regretted what she had become.
 
@@ -1412,7 +1412,7 @@ Her cup of tea reappeared, and she picked it up, chugging rather than sipping at
 
 "She obviously performed some kind of mental manipulation on you," Mami said, sipping her tea more calmly—though she was drinking a *lot* of tea. "It's not your fault at all."
 
-"Did she though?" Yuma said. "I've had many years to think about what happened, and I'm not fully convinced. She clearly lifted my mood, but think of all the times we've used a mood‐lifting spell on our teams. There's no evidence she did anything more than that. At very least, I don't think she would have been able to control me if I hadn't wanted to be controlled. It left me feeling guilty for a long time."
+"Did she though?" Yuma said. "I've had many years to think about what happened, and I'm not fully convinced. She clearly lifted my mood, but think of all the times we've used a mood‐lifting spell on our teams. There's no evidence she did anything more than that. At the very least, I don't think she would have been able to control me if I hadn't wanted to be controlled. It left me feeling guilty for a long time."
 
 Mami shook her head.
 
@@ -1540,7 +1540,7 @@ Another message, *Clarisse thought to Yuma.* This time from me, because I'm not 
 
 ---
 
-"The way Clarisse talks almost makes it seem like she might have known what happened to Sayaka," Mami said, frowning. "Do you know if she does?"
+"The way Van Rossum talks almost makes it seem like she might have known what happened to Sayaka," Mami said, frowning. "Do you know if she does?"
 
 Yuma shook her head.
 
@@ -1556,7 +1556,7 @@ Mami made a face as if she had just bitten into something unpleasant.
 
 She stirred her tea.
 
-"I'm still surprised Clarisse has fallen in with Kyouko's Cult nonsense," she said, finally.
+"I'm still surprised Van Rossum has fallen in with Kyouko's Cult nonsense," she said, finally.
 
 "Clarisse has always been different from the rest of us, even the Ancients," Yuma said placidly, finally taking a sip of her coffee. "I can understand why she would want to seek meaning in her long life."
 

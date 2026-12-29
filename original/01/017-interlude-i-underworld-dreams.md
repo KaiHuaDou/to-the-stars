@@ -1236,7 +1236,7 @@ He could feel Kaoru watching the two of them.
 
 The eight of them crowded into the elevator, sorting themselves so that the four subordinate mobsters stood in the front, while the remaining four stood in the back. The leader watched the two of them carefully, head turned.
 
-One of the men pushed a button for the very top floor, down near the bottom of the multiple columns of buttons.
+One of the men pushed a button for the very top floor, in the upper right corner of the multiple columns of buttons.
 
 Elevators had seen remarkably little change over the years, Ito mused. The button system worked too well to be worth replacing.
 

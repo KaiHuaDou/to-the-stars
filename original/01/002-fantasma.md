@@ -32,7 +32,7 @@ It was all a bunch of gamesmanship. The principal complication nowadays was the 
 
 Girls just couldn't resist. There was no longer the risk that they would be labeled delusional for talking, and the Incubators could no longer use whatever unsavory methods they had previously used to stop them.
 
-Alright, so that last part was only speculation among magical girls, but fairly well‐founded speculation, at that.
+Alright, so that last part was only speculation among magical girls, but fairly well‐founded speculation, from what she knew.
 
 Thus, nowadays, despite the impression given to the public that the contract decision was deliberate and carefully thought out, potential recruits were rushed through their contracts like so many sheep, with phrases like "one‐time offer" and "limited‐time only". This was done even if it risked alienating the girls.
 
@@ -56,7 +56,7 @@ Mami had to intervene. The last thing she wanted was for the girl to have doubts
 
 In short, she needed to get Simona out of the way.
 
-Mami cleared her throat, solely for the purpose of interrupting them.
+Mami cleared her throat to interrupt them.
 
 "Let's discuss what to do now," she said, giving them a meaningful look.
 
@@ -88,7 +88,7 @@ She nodded.
 
 Simona looked at Ryouko, clearly not wanting to be cooperative. Ryouko stared back.
 
-"Come on," Mami repeated, tugging at Simona's arm and, this time, the girl acquiesced.
+"Come on," Mami repeated, tugging at Simona's arm. This time, the girl acquiesced.
 
 "Shizuki Ryouko, eh?" Kyouko said, as Mami and Simona walked off. "Interesting name."
 
@@ -122,7 +122,7 @@ Nowhere near as famous as Mami or Homura or Yuma, Kyouko was still a celebrity i
 
 Founding the Cult was nothing to sniff at, but it paled in comparison to the kind of legends Mami and Homura had carved out for themselves, or to Yuma's constant appearances within the Directorate.
 
-In fact, to be perfectly honest, Ryouko didn't know much about the Cult at all. She thought of them as part of the persistent religious subculture that was still present everywhere. Put another way, the Cult was to magical girls as door‐to‐door Christian evangelists were to most of the world—or even all of Human space.
+In fact, to be perfectly honest, Ryouko didn't know much about the Cult at all. She thought of them as part of the persistent religious subculture that was still present everywhere. Put another way, the Cult was to magical girls as Christian evangelists were to most of the world—or even all of Human space.
 
 She hadn't recognized the girl at first, but it made sense that she would be here. She had just met Mami, after all.
 
@@ -190,7 +190,7 @@ Instinctively, she looked down.
 
 She found herself wearing a bright green dress, a lacy affair running all the way from her chest to her calves, where it flared out and ruffled. The sleeves were similar, and the chest was ornately decorated with various green buttons, the centerpiece of which was the shining green star soul gem attached to the base of her neck, seemingly stuck there.
 
-![Ryouko is amazed by transformation (by toxiguest)](https://img.booru.org/tothestars//images/1/ca2c9f0bc4c060f4d20d432694484a44c57d004b.png)
+![Ryouko is amazed by transformation (by toxicguest)](https://img.booru.org/tothestars//images/1/ca2c9f0bc4c060f4d20d432694484a44c57d004b.png)
 
 Conscious of a slight pressure on her left hand, she raised it—and found herself looking at a crossbow nearly the length of her entire arm. But yet, despite its size and obvious weight, it was hardly any effort at all to manage. It seemed almost like an extension of herself.
 
@@ -566,7 +566,7 @@ This time, Mami watched Simona carefully, but the girl kept her head down in sil
 
 Finally, she nodded, slowly.
 
-![Simona is sad in car with Mami (by toxiguest)](https://img.booru.org/tothestars//images/1/6fb16c7f3e52b19f3c132c043b881255330aac00.png)
+![Simona is sad in car with Mami (by toxicguest)](https://img.booru.org/tothestars//images/1/6fb16c7f3e52b19f3c132c043b881255330aac00.png)
 
 With suspiciously good timing—Mami had ordered the transport to slow down to give them time—they were at Simona's home.
 
@@ -586,9 +586,9 @@ She was glad she had come. Left alone, Simona could have become a major blight o
 
 Reviewing the events of the day, Mami frowned. This new grief cube issue was troubling. Grief cube distribution was the lifeblood of all magical girls, and even the slightest hint of irregularity would be enough to sow discord throughout their ranks. Besides that, there were genuinely troubling aspects to the whole issue. A computer problem would have almost been preferable, since it would be easy to understand and address. A system that appeared to be functioning perfectly, but produced imperfect results—that had disturbing implications.
 
-She would have to tread carefully. A combination of covert investigation and private inquiries would be required.
+She would have to tread carefully.
 
-Mentally, she started to issue a classified order—then paused. She reworded the message to ask for a personal meeting. A better idea than putting it in writing.
+A combination of covert investigation and private inquiries would be required. Mentally, she started to issue a classified order—then paused. She reworded the message to ask for a personal meeting. A better idea than putting it in writing.
 
 And yes, Yuma should be talked to, but Kyouko could take care of that.
 
@@ -596,7 +596,7 @@ She leaned back, relaxing.
 
 Then, with nothing better to do, she checked her messages.
 
-The set of messages that asserted themselves at the edge of her consciousness was merely the small subset of her messages that her personal AI, Machina, rated important. In truth, there were probably many more important messages than just that, but her assistant provided her with only what she could realistically read in one sitting.
+The set of messages that asserted themselves at the edge of her consciousness was merely the small subset of her messages that her personal tactical computer, Machina, rated important. In truth, there were probably many more important messages than just that, but her assistant provided her with only what she could realistically read in one sitting.
 
 She grabbed a scone and began munching at it, reading the ones that most interested her first, letting them dump their contents into her memory.
 
@@ -614,6 +614,8 @@ Her next message was a voice message from Fleet Admiral Xing. He was very annoye
 
 She made a note to Machina to schedule a meeting with the both of them. It was time to sort this out.
 
+The frustration led her to lose her focus for a moment.
+
 *What am I doing?* she thought. *I still have six hours of vacation left, and here I am doing work.*
 
 *Well, what am I supposed to do?* she thought. *It'd be impolite to show up and interrupt Kyouko now, and I have nowhere to go.*
@@ -626,7 +628,7 @@ So, the production committee of *Akemi* and related propaganda committees wanted
 
 *I really should schedule something though,* she thought. She had already gone to the trouble of allowing them to interview her, and had even done a little publicity…
 
-But, she thought. Maybe a movie was just the thing. Not a public appearance, which she was certainly not in the mood for, and for which it was too late anyway, but if she could sneak herself into a holotheatre, she could check out just what kind of terrible historical inaccuracies about her Hollywood was peddling now.
+But, she thought, maybe a movie was just the thing. Not a public appearance, which she was certainly not in the mood for, but if she could sneak herself into a holotheatre, she could check out just what kind of terrible historical inaccuracies about her Hollywood was peddling now.
 
 Of all the cities to stay the same over the centuries, of course *that* city would.
 
@@ -640,7 +642,7 @@ The trick, of course, was to get into the theatre incognito.
 
 ---
 
-![Ryouko and Kyouko dive into combat (by toxiguest)](https://img.booru.org/tothestars//images/1/2229c70b9166e3400e2182606d1a6f98c1777d1a.png)
+![Ryouko and Kyouko dive into combat (by toxicguest)](https://img.booru.org/tothestars//images/1/2229c70b9166e3400e2182606d1a6f98c1777d1a.png)
 
 There was a brief period, just a few seconds, where Ryouko had to focus, and she could feel something shifting around her—
 
@@ -648,7 +650,7 @@ And then they were there, in midair, already falling into the middle of the cros
 
 "Do your best!" Kyouko exhorted, and the girl propelled herself forward despite the lack of anything to push on.
 
-Ryouko shook her head. It was time to focus.
+Ryouko clenched her fists. It was time to focus.
 
 Below her, the demons were starting to look up, at her and the darkening sky. There wasn't much time left before they would start attacking her.
 
@@ -662,7 +664,7 @@ And then she blinked to ten feet to her left, allowing the beams from the demons
 
 *It really does come naturally,* she thought.
 
-She twirled in the air, extending her left arm downward, arbalest bolts deploying and firing at an absurd rate, the string of the bow humming with speed. Her spin spread the bolts outward in a wide arc, spearing demons in a wide circle below her.
+She twirled in the air, extending her left arm downward, arbalest bolts deploying and firing at an absurd rate, the string of the bow humming in tune. Her spin spread the bolts outward in a wide arc, spearing demons in a wide circle below her.
 
 Between her arbalest and the stationary green bolts were the narrowest of strings, barely visible. But they were enough to connect her to them through the gaseous air.
 
@@ -708,11 +710,11 @@ The rest continued to try and keep Ryouko in the air, but their rate of fire slo
 
 *Now's your chance!* Kyouko's voice called out in her head.
 
-She blinked straight down to the ground, pressing her hand to the pavement, even though she didn't really need to. She was right in the middle of a dense pack of demons, who hadn't even yet realized she was there.
+She blinked straight down to the ground, pressing her hand to the pavement. She was right in the middle of a dense pack of demons, who hadn't even yet realized she was there.
 
 Again, a small smile snuck onto her face.
 
-And then she was on the other side of the street, hand still pressed to a thin layer of the same pavement, surrounded by the bottom halves of over a dozen demons, which quickly vanished.
+And then she was on the other side of the street, hand still pressed to a thin layer of the same pavement, surrounded by the bottom halves of over a dozen demons, which quickly toppled to the floor and vanished.
 
 The street was clear. They had almost gotten her. She couldn't maintain constant blinking like that. She was nearly out—
 
@@ -734,11 +736,11 @@ She looked at the mob of the demons advancing on her. Where had they come from?
 
 *I didn't think I'd die so quickly,* she thought morbidly.
 
-![Ryouko mobbed by demons (by toxicguest](https://img.booru.org/tothestars//images/1/1675e4665bec4e1dbf42f157ed02b9fd5636904f.png)
+![Ryouko mobbed by demons (by toxicguest)](https://img.booru.org/tothestars//images/1/1675e4665bec4e1dbf42f157ed02b9fd5636904f.png)
 
 She raised her arbalest, gathering the energy for an explosive bolt, hoping desperately that none of them would fire on her in the seconds that would take.
 
-The red apparition that was Kyouko shot out of a side street, slashing.
+The red apparition that was Kyouko blasted out of a side street, spear slashing.
 
 And then another. And another.
 
@@ -752,7 +754,7 @@ Another Kyouko—and this time, Ryouko was pretty sure this was the real one—a
 
 *Prepare another!* Kyouko thought. Ryouko nodded and complied, swallowing even as she watched Kyouko dodge and weave among the remaining demons, neatly compacting them into a smaller mass with some sort of red chain‐linked wall, even as their beams failed to strike home. She even speared a couple while she was at it.
 
-Finally Kyouko leapt away from the pack, leveraging herself high into the air with her spear. Ryouko didn't have to be told. She fired into the mass.
+Finally Kyouko leapt away from the pack, leveraging herself high into the air with her spear. Ryouko didn't have to be told: she fired into the mass.
 
 Breathing heavily, she squinted. They were gone.
 
@@ -848,7 +850,7 @@ But why hadn't it worked? She had been well under her mass limit, and she couldn
 
 Ryouko nodded, and grabbed Kyouko by the upper arm, preparing for the teleport.
 
-"By the way," Kyouko commented. "You should enjoy it. It's probably the last time you'll ever sleep a full night. Now let's go."
+"By the way," Kyouko commented. "You should enjoy it. It might be the last time you'll ever sleep a full night. Now let's go."
 
 They went.
 
@@ -975,7 +977,7 @@ Ryouko turned to look, and saw a girl, in costume, yes, but with no obvious weap
 Curious, Ryouko queried further.
 
 - **Occupation:** *Magical Girl* (active service)
-- **Rank:** *Colonel*
+- **Rank:** *Lieutenant Colonel*
 - **MG Classification:** *Miscellaneous,* *Technological Specialist*
 - **MG Weapon:** *Drone Swarms*
 - **Immediate Commanding Officer:** *Sakura Kyouko, Lieutenant General*

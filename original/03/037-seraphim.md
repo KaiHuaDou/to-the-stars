@@ -216,7 +216,7 @@ She began drafting a classified memo.
 
 "*And yet, it is often one of the hardest. It takes a great deal of experience, an understanding of others, and even of yourself.*"
 
-"*Nice speech,*" *Kyouko said, sucking a lollipop.* "*Sounds like we're trying to meditate. You telepaths are* weird.
+"*Nice speech,*" *Kyouko said, sucking a lollipop.* "*Sounds like we're trying to meditate. You telepaths are* weird."
 
 *Mami blinked, turning to look at her.*
 
@@ -704,7 +704,7 @@ She looked up, gesturing at the pair of feathered wings, and the fan, which Ryou
 
 Ryouko felt an uneasy sense of surprise emanating from Clarisse, and didn't have to guess what it was about.
 
-Asami sighed, shaking her head.
+Azrael sighed, shaking her head.
 
 "I don't expect you to understand, but it was *beautiful.* We built spires in the sky, giant towers, with thermal eddies everywhere, where you could fly for hours while barely trying. We did everything in flight—weddings, parties, you name it."
 
@@ -756,7 +756,7 @@ Ryouko looked at her in surprise, and realized that Asami meant what she was say
 
 Azrael stood decisively, pulling off her jacket. She turned around and pulled the bulkier pair of wings off of the wall, lifting the heavy object with surprising deftness and moving it behind her head.
 
-Ryouko, who was expecting a simple locking mechanism, almost jumped when a set of metal manipulators sprouted out of the midbody of the wings, reaching for Azrael's back. She let go of the wings, which settled themselves into place, seeking out the spines and connection ports and attaching itself adroitly. A moment later, the rigid‐looking outer segments of the wings folded downward, bending and shaping itself around her with smoothness that was eerily organic.
+Ryouko, who was expecting a simple locking mechanism, almost jumped when a set of metal manipulators sprouted out of the midbody of the wings, reaching for Azrael's back. She let go of the wings, which settled themselves into place, seeking out the spines and connection ports and attaching adroitly. A moment later, the rigid‐looking outer segments of the wings folded downward, bending and shaping themselves around her with smoothness that was eerily organic.
 
 Then, Azrael walked towards the wall with the hologram, pulling the metal "fan" off the wall and placing it on her back, where the same procedure repeated itself, though a little more awkwardly, due to the device having to reach into the back of her dress.
 

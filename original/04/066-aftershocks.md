@@ -356,7 +356,7 @@ The alien's body evinced no distress, nor did its telepathy carry any, despite t
 
 Ryouko almost felt jealous. All she wanted to do now was collapse into bed and recuperate. Did the aliens even *have* proper beds? Did they even sleep? The main risk of extended consciousness for magical girls was increased emotional instability, after all.
 
-*|μ·You will need basic cultural grounding, but you will need to rest and repair your combat‐body first|∈ν·We must synchronize with Consensus/Ahimsa‐extending as soon as possible to consider further actions|∈ν·We can plan corrective measures when we reach Andromeda‐Bar‐One|μ+·Perhaps not a combat‐body—perhaps‒83% even a first‐body.*
+*|μ·You will need basic cultural grounding, but you will need to rest and repair your combat‐body first|ν∈·We must synchronize with Consensus/Ahimsa‐extending as soon as possible to consider further actions|ν∈·We can plan corrective measures when we reach Andromeda‐Bar‐One|μ+·Perhaps not a combat‐body—perhaps‒83% even a first‐body.*
 
 Before Ryouko could respond, she sensed…
 
@@ -372,15 +372,15 @@ Ryouko did not relish having to explain, nor did she wholly trust Homura's judgm
 
 She didn't finish the thought, and worried that the alien would not understand, but a specific sense of comprehension, a "completed‐your‐thought", came via one telepathic header.
 
-*·Divine‐seeking indicated that there may be an issue with the consumed waste products, and that you should provide them to us so that we may eject them into deep space|●·Understandable|·As this matter has, we suspect, some relation to your reality‐warping, it is likely that /Ahimsa‐extending, and the Consensus itself, will have questions about it in the future, and it may be in both our interests for you to speak||*
+*·Divine‐seeking indicated that there may be an issue with the resulting waste products, and that you should provide them to us so that we may eject them into deep space|●·Understandable|·As this matter has, we suspect, some relation to your reality‐warping, it is likely that /Ahimsa‐extending, and the Consensus itself, will have questions about it in the future, and it may be in both our interests for you to speak||*
 
 It paused, and then when Ryouko offered no reply:
 
-*·For now, rest, recuperate, and learn about our society|+·Improved understanding will be necessary for later negotiations, and we predict‒97% our sharing of information will increase trust as well|+∪·e7FpscJ⊃Lush‐botanist will provide you all you need to know|+∪·Query the ship telepathically, from anywhere within, to learn*
+*·For now, rest, recuperate, and learn about our society|+·Improved understanding will be necessary for later negotiations, and we predict‒97% our sharing of information will increase trust as well|+∪·MwRSCOx⊃Lush‐Botanist will provide you all you need to know|+∪·Query the ship telepathically, from anywhere within, to learn*
 
 It gestured at a featureless part of the wall, and Ryouko became aware of *something* there, lurking behind the walls, telepathically ready.
 
-*·We have prepared accommodations for you nearby, though you are free to explore||·Lush‐botanist will assist your movement|*
+*·We have prepared accommodations for you nearby, though you are free to explore||·Lush‐Botanist will assist your movement|*
 
 The alien folded its tentacles in front of it at the same time.
 
@@ -400,7 +400,7 @@ The small room she had now arrived in was, in a way, remarkably straightforward.
 
 All in all, the room could have plausibly been passed off as designed for a human, were it not for the poles that surrounded the cushioned area—meant for curling your tentacles around when sleeping or resting, apparently.
 
-That wasn't enough of a difference to matter to her, and with that decided she discarded her spacesuit, finally dispelling her transformation with all its frills, letting the pieces fall off in chunks onto the floor.
+That wasn't enough of a difference to matter to her, and with that decided she discarded the remnants of her spacesuit, finally dispelling her transformation with all its frills, letting the pieces fall off in chunks onto the floor.
 
 She requested that her medical bed roll next to the cushions and then, with a tremendous effort, she rolled herself off, landing face‐first into what felt like—and sounded like—some kind of mushy water bed. Not exactly human cushions after all, then.
 
@@ -494,7 +494,7 @@ First, a question of measurement: What was ten thousand "homeworld‐years" ago 
 
 Ryouko frowned, wrinkling her brow. Did it just say…
 
-*||?ν∈·You are an upload|?ν∈·You are originally organic* she asked, feeling a bit crass, but knowing it likely didn't matter here.
+*||ν∈?·You are an upload|ν∈?·You are originally organic* she asked, feeling a bit crass, but knowing it likely didn't matter here.
 
 *||ν·Indeed|ν+·The creation of a Thinker aligned to an instrumental task is dispreferred by the Consensus, and avoided when at all possible—instead, Thinkers who are already suited to the task are recruited, incentivized to reproduce, or even, in extremis, permitted to multiply; /Star‐faring is an example of the second case*
 
@@ -562,7 +562,7 @@ Well, "love" was the wrong word, but…
 
 Ryouko felt the mental tingle of incoming information, and Clarisse quickly helped her unpackage what turned out to be yet another pref‐spec—but this time, for a third party.
 
-*μ·This is a pref‐spec spectrum for /Thinker‐Preserving|μ+·Your empathy‐organ will not be able to perform a truly detailed analysis—we've been running our analyses on some of our largest computing centers, and taking into account the spectrums of /Thinker‐preserving's allied Tentacles—but it should be illustrative|ν·I am running a new analysis with the information you have given, but it does not change the result that the actions you report are out of bounds|ν+·Perhaps, with your secrets, you will reach a different conclusion*
+*μ·This is a pref‐spec spectrum for /Thinker‐preserving|μ+·Your empathy‐organ will not be able to perform a truly detailed analysis—we've been running our analyses on some of our largest computing centers, and taking into account the spectrums of /Thinker‐preserving's allied Tentacles—but it should be illustrative|ν·I am running a new analysis with the information you have given, but it does not change the result that the actions you report are out of bounds|ν+·Perhaps, with your secrets, you will reach a different conclusion*
 
 Ryouko frowned, taking a moment to figure out how to do what the ship was suggesting. The /Thinker‐preserving faction was indeed very different from /Ahimsa‐extending. It weighed the lives of Thinker individuals far higher than those of other species, sapient or not. This was arguably the faction's dominant aspect, but not to the point of monomaniacism—it still valued other species *somewhat*.
 
@@ -772,4 +772,4 @@ She tapped her glass a few times against the table, then set it down, letting th
 
 It was the Future, as Governance liked to say, but she was still a believer in old‐school journalism–some of the time anyway. She would send one of her girls on a stakeout, for a few days at a minimum, to get a real sense of the Ribbon and the magical girls reaching out to it.
 
-Who knows what she might find?
+Who knew what she might find?

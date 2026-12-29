@@ -10,13 +10,13 @@
 >
 > […]
 >
-> According to the equations of Volokhov, consciousness is less of a discrete entity, and more of a fluid, existing across a vast spectrum of possible strengths, and, with the proper tweaking, capable of mergers, splitting, and other feats that are not typically thought of in conjunction with the idea of "mind".
+> 〈According to the equations of Volokhov, consciousness is less of a discrete entity, and more of a fluid, existing across a vast spectrum of possible strengths, and, with the proper tweaking, capable of mergers, splitting, and other feats that are not typically thought of in conjunction with the idea of "mind".〉①
 >
-> Where the theory runs into perplexity is not within its own edifice, which stands refreshingly paradox‐free, but in contact with a truly alien, unexpected development: the idea of souls, introduced by the Incubators. The idea of soul gems carrying "souls"—minds, even, perhaps—as discrete entities runs counter to the grain of the consensus established by Volokhov, and the intersection of the two technologies introduces a host of unsettling questions. What happens to the "soul" of a magical girl installed within the Governance hierarchy? Does her "soul" expand to cover the underground processing cores that offload computational load? Does it remain distinct somehow? Can the symbiotic advisory AI, fused so directly into the mind of the Representative, influence this "soul"? What of the magical girl's mysterious powers?
+> 〈Where the theory runs into perplexity is not within its own edifice, which stands refreshingly paradox‐free, but in contact with a truly alien, unexpected development: the idea of souls, introduced by the Incubators. The idea of soul gems carrying "souls"—minds, even, perhaps—as discrete entities runs counter to the grain of the consensus established by Volokhov, and the intersection of the two technologies introduces a host of unsettling questions. What happens to the "soul" of a magical girl installed within the Governance hierarchy? Does her "soul" expand to cover the underground processing cores that offload computational load? Does it remain distinct somehow? Can the symbiotic advisory AI, fused so directly into the mind of the Representative, influence this "soul"? What of the magical girl's mysterious powers?〉①
 >
 > 〈Similar questions apply, of course, to the military.〉①
 >
-> Instead of sweeping these issues under the rug, as has been done so far, I think humanity would be better served to study these issues closely, and develop an understanding, before the contradictions introduced by them arise to plague the current system.
+> 〈Instead of sweeping these issues under the rug, as has been done so far, I think humanity would be better served to study these issues closely, and develop an understanding, before the contradictions introduced by them arise to plague the current system.〉①
 >
 > — Joanne Valentin, DS Physics, 2445, "*Volokhov and Soul Gems: What we must study,*" opinion post to IntSci networked science platform, written for popular consumption, excerpt.
 
@@ -194,7 +194,7 @@ Just as Ryouko realized what was happening, Clarisse transformed, a burst of bri
 
 She stretched forward with her hand, reaching for what appeared to be Juliet's chest, then seemed to think better of it, casting a glance in Ryouko's direction.
 
-Clarisse's whispered something under her breath, and Ryouko noted something appearing on the girl's head—
+Clarisse whispered something under her breath, and Ryouko noted something appearing on the girl's head—
 
 With that, both Clarisse and Juliet vanished, leaving Ryouko blinking.
 
@@ -262,7 +262,7 @@ In the distance, she sensed Erwynmark and the other admirals of the seven fleets
 
 Her awareness of the world expanded, the implants gently releasing the strictures of her merely human perception—those strictures that, for better or worse, applied to magical girls as well. Instead of seeing only what was in front of her, her field of view widened, reaching around her, so that she could "see" in every direction. She grew gradually aware of events far distant from her, of Apollo and Artemis's orbital defenses and remaining ships huddling into desperate defensive positions, of tens of millions of ground troops and colonial militia fortifying, bracing themselves for what was to come. Only the other fleets—Gul's and Anand's task forces—stayed out of her awareness, the need for radio silence inhibiting communication.
 
-With the sensors of seven fleets, she saw the electromagnetic emissions of the world around her—radio, infrared, ultraviolet, X‐ray, gamma—the colors of the spectrum, augmented by the subtleties of wave polarization and single‐photon effects, revealing unimaginable forms of sensory perception. The throbbing of the fleet's FTL drives, the flexing of space‐time around them, the Field Theory that underpinned it all—she understood it not with a painfully‐learned physicists' grasp of the world, but at a deep instinctual level, as the ships of her fleet did.
+With the sensors of seven fleets, she saw the electromagnetic emissions of the world around her—radio, infrared, ultraviolet, x‐ray, gamma—the colors of the spectrum, augmented by the subtleties of wave polarization and single‐photon effects, revealing unimaginable forms of sensory perception. The throbbing of the fleet's FTL drives, the flexing of space‐time around them, the Field Theory that underpinned it all—she understood it not with a painfully‐learned physicists' grasp of the world, but at a deep instinctual level, as the ships of her fleet did.
 
 In the depths of her mind, she felt something fundamental shifting, pieces of her personality rearranging around something new. Slowly, she began to regard the constituents of the fleet not merely as tools at her disposal, but as limbs of her body. Erwynmark thought, and commanded—Zhukov thought, and commanded—Machina thought, and commanded—and it became difficult to separate their actions from her own.
 

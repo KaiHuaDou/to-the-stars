@@ -52,7 +52,7 @@ Kyouko sat back down, sighing.
 
 "She'll be fine," Yuma said, pulling at her hair baubles. "That's my read, given that she asks to see her own clone. Arisu‐chan's already been informed, and she says her psychological profile suggests she'll get over it. Really, the bigger problem is her relationship with her parents. There might be some problems there."
 
-"I tend to agree with Yuma-chan here," Mami said, speaking up for the first time in a while. "Obviously, you've spent more time with her than me, but the MHD tends to be accurate about these things. She seemed disgusted, yes, but not overwhelmingly. She kept it pretty together, but I'm not sure she'll trust her parents after this."
+"I tend to agree with Yuma‐chan here," Mami said, speaking up for the first time in a while. "Obviously, you've spent more time with her than me, but the MHD tends to be accurate about these things. She seemed disgusted, yes, but not overwhelmingly. She kept it pretty together, but I'm not sure she'll trust her parents after this."
 
 "She shouldn't anyway, I guess," Kyouko grumbled. "She'll learn that, eventually."
 
@@ -358,7 +358,7 @@ There was an actual pause in the conversation, something that rarely occurred.
 
 Without further comment, the document readout appeared in front of her eyes, text with accompanying pictures on the side. She thought about asking for an acceleration of input, or audio, or perhaps even VR, but decided against it. She would prefer to take her time with it.
 
-Initially, it was material she already knew. Family details: her mother was the daughter of a physician and a housewife, her father the son of a mathematician and physicist—pictures all included and familiar, of course. They had both become biologists, her mother more the neuroscientist with a nanotechnology background, her father a more traditional cellular sort. Her grandparents were all retired and living in various places, except for her maternal grandmother, who—here was a new fact, information they had never been able to previously find—was stationed on the Apollo Shipyard, at the spear tip of the Euphratic Incursion. She was a captain in the station defense forces, recently promoted and transferred.
+Initially, it was material she already knew. Family details: her mother was the daughter of a physician and a housewife, her father the son of a mathematician and physicist—pictures all included and familiar, of course. They had both become biologists, her mother more the neuroscientist with a nanotechnology background, her father a more traditional cellular sort. Her grandparents were all retired and living in various places, except for her maternal grandmother, who—here was a new fact, information they had never been able to previously find—was stationed on the Pollux shipyard above Apollo, at the spear tip of the Euphratic Incursion. She was a captain in the station defense forces, recently promoted and transferred.
 
 Ryouko raised her eyebrow at that. She had thought that the woman would be much harder to find, that it wouldn't just be a matter of looking her up once she had military clearance.
 
@@ -876,7 +876,7 @@ Her mother swallowed.
 
 "Ryouko," she said. "Say hi to your ancestor. This is, uh—"
 
-"She knows," Kana explained. "I gave her the information. Technically, I'm her grandfather's grandmother—oh, it's not worth going into. I certainly don't look like it, don't you think?"
+"She knows," Kana explained. "I gave her the information. Technically, I'm her grandfather's grandmother's—oh, it's not worth going into. I certainly don't look like it, don't you think?"
 
 Ryouko's family nodded, but Ryouko herself looked back blankly.
 

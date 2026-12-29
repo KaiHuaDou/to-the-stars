@@ -96,7 +96,7 @@
 
 *The trail led well outside the city of Amador, past a thin strip of suburbs and into bucolic robotic ranchland, where weary genetically‐engineered sheep grazed on sparse vegetation, interspersed with a few locals who had chosen to try a rural life. The gravity of their situation was definitely starting to get to her; Misa couldn't shake the sense that she was being watched.*
 
-*The trail led to a remote lab, registered on the map as an agricultural research facility.*
+*The trail ended at a remote lab, registered on the map as an agricultural research facility.*
 
 *Misa hadn't intended to get herself mired too deeply. The original goal was only to take a look and see if she could figure out what was going on. If Hermina had been willingly recruited into some kind of Governance black op, then she was going to leave well enough alone and get out. If there was something more sinister going on, then even if it was a matter of saving a friend, she had to consider calling for help. Was it really wise for a magical girl, even of her skills, to take on a potentially hostile magical girl conspiracy alone?*
 
@@ -308,7 +308,7 @@ The next memory was tagged differently, and Kyouko realized with a start that it
 
 "*Homura gave you memories?*" Kyouko asked, dumbfounded.
 
-Van Rossum raised an eyebrow, suddenly miffed that Kyouko had gotten the memories first. Or jealous, Kyouko thought.
+Clarisse raised an eyebrow, suddenly miffed that Kyouko had gotten the memories first. Or jealous, Kyouko thought.
 
 "*Then I blew up the facility myself to hide her tracks, and let them Reformat me to wipe it all away, even the feelings regarding Hermina's 'death' that led me there. So her memories were obviously pretty convincing.*"
 
@@ -334,7 +334,7 @@ Of more interest to Kyouko, these memories heavily censored Homura's emotional s
 
 No, Kyouko concluded. Homura had never rejected suffering. She just didn't want to share it with others.
 
-Even so, glimmers of a dark, fatalistic mood flickered through. It was more ineffable sentiment than concrete notion: the hesitation before healing an injured arm, l'appel du vide of joining an unwinnable battle in a destroyed city, the fatalistic welcome for a squadron of enemy fighters that broke off to chase only her, the disdainful roteness in executing a score of aliens downrange.
+Even so, glimmers of a dark, fatalistic mood flickered through. It was more ineffable sentiment than concrete notion: the hesitation before healing an injured arm, l'appel du vide of joining an unwinnable battle in a destroyed city, the stoic welcome for a squadron of enemy fighters that broke off to chase only her, the disdainful roteness in executing a score of aliens downrange.
 
 Were those real feelings, or was Kyouko imputing false emotion onto mere actions? She doubted herself, suddenly.
 
@@ -714,7 +714,7 @@ Homura tried, initially, to find and extinguish this conspiracy herself, stubbor
 
 Then she explored *outside* Human space, using the human‐operable alien stealth device she had obtained from the drones' starship to penetrate deep into the Sonoran sector. She found some alien supply lines, and work being done on what Kyouko recognized as something similar to the wormhole station destroyed in the Saharan Raid, but no alien home worlds or TCF conspiracy—Utopia Unbound—home bases.
 
-Her only substantive finds after months were a pair of seemingly‐abandoned conspiracy listening posts—similar to that found by the Task Force, Kyouko thought. A substantive hint, but not enough.
+Her only substantive finds after months were a pair of seemingly‐abandoned conspiracy listening posts—similar to that found by the Task Force, Kyouko thought. A hint, but not enough.
 
 Meanwhile, the war situation went from bad to worse. Sure, some of the initial attacks had been turned away, but every time Homura returned, more systems had fallen, with losses now concentrated in the Indus Sector. All this despite the largest mobilization that Humanity had ever seen.
 
@@ -1108,7 +1108,7 @@ And here the memory skipped again.
 
 *But, there was still progress. If nothing else, some of the biological techniques provided had helped them build the body of Joanne Valentin, a mundane clone of a volunteer without a trace of direct magic. Of course they knew how to clone, but many of the finer points of modifying the brain to be closer to Homura's required the mediation of neural implants with plenty of alien technique.*
 
-*Though in truth, the main body of innovation was still magic‐based. The neural implants made the process easier, but they still needed her soul gem to perform the main body of work. After that came the* really *hairy part, involving deeply experimental soul mage techniques to 'dilute' her soul into the new body. The very concept was worrisome, even to her, but it was so useful she had even done it more than once, since it allowed her to keep many irons in the fire.*
+*Though in truth, most of the innovation was still magic‐based. The neural implants made the process easier, but they still needed her soul gem to perform the main body of work. After that came the* really *hairy part, involving deeply experimental soul mage techniques to 'dilute' her soul into the new body. The very concept was worrisome, even to her, but it was so useful she had even done it more than once, since it allowed her to keep many irons in the fire.*
 
 *Routine regroupings allowed her to synchronize herself across copies, and with time they had expanded the process to others. Only the original body with the soul gem could use magic—unlike Utopia Unbound—but they were working on a process for at least transferring the soul gem to another body, so she could use her magic to infiltrate without looking like, well, Akemi Homura.*
 
@@ -1206,7 +1206,7 @@ Misa spoke immediately, not yet giving her a chance to recover.
 
 "*Okay, you can't just blast me with all of that at once,*" Kyouko thought, struggling to organize her thoughts in a way that she hadn't experienced in many years, not counting Maki. She needed time to think.
 
-Kyouko handed over the data crystal reader to Van Rossum. Impatient, Gracia got Van Rossum to agree to let her mind‐read alongside her—they sat down together in the Tanaka posture.
+Kyouko handed over the data crystal reader to Clarisse. Impatient, Gracia got Clarisse to agree to let her mind‐read alongside her—they sat down together in the Tanaka posture.
 
 Kyouko did find some amusement watching the looks on their faces as they absorbed the memories. What a day.
 
@@ -1220,13 +1220,13 @@ Kyouko had, of course. She knew her own mentee.
 
 Oh Goddess, that was *another* can of worms. She hoped Shizuki Ryouko could forgive Homura. And the Goddess.
 
-"*Okay, I have* many *questions,*" Van Rossum interjected. "*Let me see if I have this narrative straight. The Goddess set Homura against the TCF conspiracy back in 2440, right before she fell off Internal Security's radar. In 2441, the Goddess arranged a meeting between Homura and the 'friendly aliens' that we saw attempting to negotiate with Governance in the video from the asteroid. They gave Homura the biotechnology to build whatever alien brain organ they use to communicate with each other, and Homura's scientists then figured out how to build that into Shizuki Ryouko, so that, over a decade later, Ryouko could go successfully negotiate with the friendly aliens. The Goddess insisted it* had *to be Ryouko, and it* had *to wait until that much later, in order to prevent worse possible futures. In the meantime, Homura's conspiracy infiltrated themselves into Governance using cloned mundane bodies, and was fighting a cold war of some kind against the TCF conspiracy as late as 2445, the last memory. But clearly that continued escalating, because by 2450 in New California she was regularly going out to destroy Utopia Unbound's facilities herself.*"
+"*Okay, I have* many *questions,*" Clarisse interjected. "*Let me see if I have this narrative straight. The Goddess set Homura against the TCF conspiracy back in 2440, right before she fell off Internal Security's radar. In 2441, the Goddess arranged a meeting between Homura and the 'friendly aliens' that we saw attempting to negotiate with Governance in the video from the asteroid. They gave Homura the biotechnology to build whatever alien brain organ they use to communicate with each other, and Homura's scientists then figured out how to build that into Shizuki Ryouko, so that, over a decade later, Ryouko could go successfully negotiate with the friendly aliens. The Goddess insisted it* had *to be Ryouko, and it* had *to wait until that much later, in order to prevent worse possible futures. In the meantime, Homura's conspiracy infiltrated themselves into Governance using cloned mundane bodies, and was fighting a cold war of some kind against the TCF conspiracy as late as 2445, the last memory. But clearly that continued escalating, because by 2450 in New California she was regularly going out to destroy Utopia Unbound's facilities herself.*"
 
-Kyouko was newly impressed by Van Rossum, and barely avoided staring. How had she kept track of all that?
+Kyouko was newly impressed by Clarisse, and barely avoided staring. How had she kept track of all that?
 
 "*Pretty much,*" Misa said. "*But while I'm giving you all this quite valuable intel, there's a question you haven't asked yet, though you've probably thought of it. If I'm willing to show you all this, why couldn't Akemi Homura come herself?*"
 
-"*Surely she could have at least used one of her extra bodies, if she was worried about capture,*" Van Rossum commented.
+"*Surely she could have at least used one of her extra bodies, if she was worried about capture,*" Clarisse commented.
 
 The man Misa was wearing as a body smiled oddly, shrugging and looking off to the side in a way that was just a tiny bit uncanny, or so Kyouko imagined.
 
@@ -1240,11 +1240,11 @@ Kyouko held up a hand to interject.
 
 "*Maybe. We don't know yet. That was all only one piece of what I'm here to tell you. The truth is, there's a bigger problem than Homura refusing to meet with you all: not long after the TCF breach was repaired, Homura started refusing to speak with the Goddess.*"
 
-She looked between the three of them for their reactions. Gracia looked a bit overwhelmed, Van Rossum looked thoughtful, and Kyouko…
+She looked between the three of them for their reactions. Gracia looked a bit overwhelmed, Clarisse looked thoughtful, and Kyouko…
 
 "*Why after* that?" Kyouko thought, turning it over rapidly in her mind. "*No, wait why at all? She has a Ribbon in her personal possession, and a personal relationship. That's a level of direct guidance She gives no one*—gave *no one, until Homura recently, apparently. We knew she was special, but—*"
 
-"*I wouldn't go so far,*" Van Rossum interjected. "*Remember, I got quite a few instructions myself, long ago. Maybe not all the time, but the guidance was pretty direct. And I'll admit here that I was and am still not happy with all of it. Though I can't say I really understand Homura's reasons here.* I *had moral qualms. I don't think that's* her *problem.*"
+"*I wouldn't go so far,*" Clarisse interjected. "*Remember, I got quite a few instructions myself, long ago. Maybe not all the time, but the guidance was pretty direct. And I'll admit here that I was and am still not happy with all of it. Though I can't say I really understand Homura's reasons here.* I *had moral qualms. I don't think that's* her *problem.*"
 
 "*Well, regardless of* how *it happened, it's definitely happened,*" Misa thought. "*And none of us have been granted any Ribbon guidance either, not even when Prometheus fell. So we're stuck. We pulled off the Goddess's twenty‐year plan—Shizuki Ryouko is going to set off a chain reaction that will end the war and save Humanity. That was the whole point. But we don't know what the follow‐through is. Are we really supposed to just sit back and watch? Some of us in the Coordinating Group don't think so—hell,* Homura *doesn't think so. For the first time we're flying blind, and if something doesn't change, I think we're going to crash.*"
 
@@ -1260,13 +1260,13 @@ Kyouko took that in for a moment.
 
 "*Maybe,*" Misa thought. "*We can consider it. I would have to talk to the others. She might really disappear if you try it.*"
 
-"*If I may speak plainly, what even* are *you all still up to?*" Van Rossum asked. "*Is there a reason you can't just come in from the cold, so to speak? Sure, there was the stunt at Adept Blue, but is there a reason you couldn't have just warned us, if you knew the aliens were going to attack us?*"
+"*If I may speak plainly, what even* are *you all still up to?*" Clarisse asked. "*Is there a reason you can't just come in from the cold, so to speak? Sure, there was the stunt at Adept Blue, but is there a reason you couldn't have just warned us, if you knew the aliens were going to attack us?*"
 
 "*We* didn't *know,*" Misa thought. "*We hardly know anything anymore. But, given the leak at Persepolis, we figured it was a priority target and needed defense, especially given its connections to Shizuki Ryouko—after all, her grandfather was targeted on Persepolis, which hardly seems a coincidence. It was only luck that we got to Persepolis first, by the way. We were only there investigating Ceph behavior. That's one of the only things Homura* has *really pushed to do recently; she claims we must be missing something.*"
 
 Misa shook her head slightly; Kyouko wasn't sure at what.
 
-"*Do you know what technique this Utopia Unbound is using to split between bodies and into drones?*" Van Rossum asked. "*You shared details of what* you *do, but it's more relevant to us what* they *do, so we can prepare countermeasures.*"
+"*Do you know what technique this Utopia Unbound is using to split between bodies and into drones?*" Clarisse asked. "*You shared details of what* you *do, but it's more relevant to us what* they *do, so we can prepare countermeasures.*"
 
 Misa seemed to think about that a moment.
 

@@ -10,7 +10,7 @@
 >
 > 〈In structure, the Far Seers are most similar to a Guild, with a charter and internal organization that closely resembles that of Guilds such as Shields Up and Backstabbers United. However, unlike most such Guilds—and like the Telepaths' Guild—the Far Seers have not degenerated into an effective social club, and have held onto their purpose and roots.〉④
 >
-> 〈This purpose may perhaps be most efficiently expressed by quoting the Far Seer charter:〉④
+> 〈This purpose may perhaps be most efficiently expressed by quoting the Far Seers charter:〉④
 >
 > 〈"…to ensure that the MSY is always aware, and always ready. The gift of magic allows us to gather intelligence and knowledge in ways unimaginable to even the most gifted of mortal strategists. To paraphrase Sun Tzu, if we know our enemy and know ourselves, we will never be in peril. Thus we aspire to *always* know our enemy, but even more importantly, to *always* know ourselves."〉④
 >
@@ -190,7 +190,7 @@ There was a moment of silence while they pondered that statement. Kyouko glanced
 
 "A disturbing thought comes to mind," Yuma said. "This conspiracy has shown considerable reach. This topic came up during the Leadership Committee meeting, but it is not inconceivable further attempts on some of us might be made, or might have already been made without us realizing. For instance, you were present when the Institute for Theoretical Gravitonics was sabotaged on Eurydome."
 
-The last statement was directed at Kyouko, who glanced around at Clarisse and Nadya for their reactions. They seemed interested, not puzzled, which meant that they had done the classified reading Yuma had granted them. She shouldn't really have expected otherwise out of Ancients before a truly important meeting, but… well, sometimes people got busy. One of the reasons she had made a presentation about everything was that it gave her a non‐awkward way to inform Nadya and Clarisse about specific topics. It seemed she had underestimated them.
+The last statement was directed at Kyouko, who glanced around at Clarisse and Nadya for their reactions. They seemed interested, not puzzled, which meant that they had done the classified reading Yuma had granted them. She shouldn't really have expected otherwise before a truly important meeting, but… well, sometimes people got busy. One of the reasons she had made a presentation about everything was that it gave her a non‐awkward way to inform Nadya and Clarisse about specific topics. It seemed she had underestimated them.
 
 "Personally, I rather doubt the sabotage was directed at me," Kyouko said. "My visit to the facility was not pre‐planned, and the room I was standing in didn't even collapse. If anything, my presence there helped to save Shizuki Ryouko's life."
 
@@ -546,7 +546,7 @@ Ryouko sucked at her strawberry‐and‐sugar drink through a straw. Natsume's s
 
 "Now, now Elisa," Airi said. "They're not trying to make a big‐budget movie. This is just historical documentary‐type stuff. Educational museum stuff, you know."
 
-Ryouko did her best to tune them out, casting a glance at Asami and squeezing her hand. The somewhat pretentiously‐named Archives of Man was one of the most prestigious modern museums in the world, constructed in a region of aboveground, central Paris damaged in the war, and as such had taken a disturbingly long trip for them to get to.
+Ryouko did her best to tune them out, casting a glance at Asami and squeezing her hand. The somewhat pretentiously‐named Archives of Man was one of the most prestigious modern museums in the world, constructed in a region of aboveground central Paris damaged in the war, and as such had taken a disturbingly long trip for them to get to.
 
 She didn't exactly broadcast the fact, but she *loved* this kind of colonial documentary, and had spent much of her childhood watching similar productions on the internet. She probably should have been disturbed that Natsume had been able to guess at her interests, but Ryouko was far too used to that kind of thing by now.
 
@@ -724,7 +724,7 @@ Ryouko looked the Matriarch over, remembering abruptly the young girl she had se
 
 "Fallout wine?" Sayaka asked rhetorically, picking up a glass. "You *do* spoil us, even if the whole idea is a rather silly fad."
 
-*Wine brewed by wine fanatics during the teeth of the Unification Wars,* Clarisse filled in. *It is a tinge radioactive, and was only safe to consume after the completion of Project Eden. Supposedly it has an exotic mixture of tastes due to the mutated grapes.*
+*A vintage produced by wine fanatics during the teeth of the Unification Wars,* Clarisse filled in. *It is a tinge radioactive, and was only safe to consume after the completion of Project Eden. Supposedly it has an exotic mixture of tastes due to the mutated grapes.*
 
 *I thought this looked* different, Ryouko thought, tilting a glass to try to scan it before setting it back down.
 

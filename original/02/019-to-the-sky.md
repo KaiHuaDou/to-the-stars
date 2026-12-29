@@ -50,9 +50,21 @@ It was, frankly, exhausting. Ryouko was constantly pushing the limits of how oft
 
 Their counterpunch would never happen.
 
+---
+
+> "*Major alien fleet has arrived in star system. There are insufficient fleet resources in the vicinity to effectively contest. Planetary evacuation order has been issued.*"
+
+---
+
 > "*Orbital defenses significantly compromised. Orbital bombardment inbound.*"
 
-Evacuation meant, of course, that teleporters and their associated companies and battalions would take a starring role, pulling MGs back to transport ships as fast as possible, with only the slightest attention to paid to the impact on the remaining troops. Defense lines contracted as much as possible while trying not to present obvious bombardment targets. Grief cube supply lines took on sudden enormous priority. In short, the military focused on evacuating its core assets at the expense of everything else.
+---
+
+> "*Orbital defense station VIII‐Delta no longer responsive… Armor Company E coming under heavy orbital bombardment and scattering for self‐protection; will be unable to help contain breaches… Battalion VII to cancel tactical counterattack and fall back to Hill 62…*"
+
+---
+
+Evacuation meant, of course, that teleporters and their associated companies and battalions would take a starring role, pulling MGs back to transport ships as fast as possible, with only the slightest attention paid to the impact on the remaining troops. Defense lines contracted as much as possible while trying not to present obvious bombardment targets. Grief cube supply lines took on sudden enormous priority. In short, the military focused on evacuating its core assets at the expense of everything else.
 
 And Ryouko wouldn't be doing any of the fighting. Instead, she would be teleporting constantly back and forth with members of her platoon and other MGs, pulling out MG after MG of her corps to evacuation areas. It bothered her, on some deep level. It was also a bit like running a marathon without implant support.
 
@@ -552,7 +564,7 @@ Ryouko sighed. She was too tired to argue with the device at this moment in time
 
 There was a long pause. Ryouko thought the conversation over, but then Asami said, finally:
 
-"During garrison duty, we're going to learn our initial assignments," she said. "What do you think are the chances that we end up stationed together?"
+"During garrison duty, we're going to learn our initial assignments. What do you think are the chances that we end up stationed together?"
 
 Ryouko turned and looked at the other bed, but the girl wasn't looking in her direction.
 

@@ -1,6 +1,6 @@
 # Chapter 49: Transition State
 
-> 〈In the following text, 〈〉① indicates content redacted to those without security clearance. The number indicates the degree of security clearance required to access enclosed content.〉①
+> 〈*In the following text,* 〈〉① *indicates content redacted to those without security clearance. The number indicates the degree of security clearance required to access enclosed content.*〉①
 >
 > The telepathic arts, as practiced by the Telepaths' Guild, have always been a bit of an oddball among the various classes of magic. Lacking much of the direct flashiness of so many other magic types, telepathy has instead developed along a more esoteric, inwardly‐focused route, full of secret manipulations, meditation, and invisible attacks. This aesthetic extends even to the customs of the Guild, which eschew flashy decoration and events in favor of simple rituals, and to the cultural nonchalance of the Guild towards "routine" mind‐reading, which is conducted as a matter of unremarkable course.
 >
@@ -10,7 +10,7 @@
 >
 > — Julian Bradshaw, "*Mahou Shoujo: Guild, Government, and Matriarchy,*" excerpt.
 
-> 〈In the following text, 〈〉① indicates content redacted to those without security clearance. The number indicates the degree of security clearance required to access enclosed content.〉①
+> 〈*In the following text,* 〈〉① *indicates content redacted to those without security clearance. The number indicates the degree of security clearance required to access enclosed content.*〉①
 >
 > 〈I had viewed the Marshal's recent ascension to the Chair of the General Staff with a mixture of natural pride and alarm. I see now that while she has held up under the pressure better than I expected, the alarm was very warranted. That being said, I view her willingness to confide her stress in me, and her delegation of responsibilities to allies like Admiral Anand, as signs of a healthy awareness of her own limits and responsible stress management. (A funny thing to be saying about someone of her age!)〉⑤‡
 >
@@ -668,7 +668,7 @@ They sat there on the bed a while longer, holding hands, watching and wondering.
 
 Appendix: "Secret Research"
 
-> 〈In the following text, 〈〉① indicates content redacted to those without security clearance. The number indicates the degree of security clearance required to access enclosed content.〉①
+> 〈*In the following text,* 〈〉① *indicates content redacted to those without security clearance. The number indicates the degree of security clearance required to access enclosed content.*〉①
 >
 > 〈Like all governments since at least the dawn of the industrial age, Governance has found it prudent to operate a network of secret research facilities. While officially there is no need for Governance to do so, as there are no longer any rival nation‐states to keep secrets *from,* in practice *Governance: Science and Technology* defines three classes of secret research:〉③
 >

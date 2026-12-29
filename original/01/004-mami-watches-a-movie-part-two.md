@@ -60,11 +60,11 @@ She knew the details behind what was happening in front of her.
 
 They had arrived in chartered starships, and as passengers on commercial liners, by the tens of thousands, in a phenomenon so marked it had even attracted the attention of the media. Why were so many apparently school‐age girls heading for Epsilon Eridani? Why did none of them appear to have living parents? Why weren't any of them enrolled in school? How had so many of them slipped under society's radar? Who were the mysteriously named social organizations chartering all these ships and paying for the tickets? What was their goal? It would definitely have been the story of the year, if it weren't for the ongoing alien invasion occupying everyone's full attention.
 
-The government, Yuma reported, was conducting a quiet investigation into the anomaly, but hadn't stopped any of the travelers, partly due to the efforts of embedded MSY representatives. And, not surprisingly, the invasion occupied all its time.
+The government, Yuma reported, was conducting a quiet investigation into the anomaly, but hadn't stopped any of the travelers, partly due to the efforts of embedded MSY representatives, and partly due to the invasion occupying all its time.
 
 Now, the girls, for the most part posing as groups of tourists, had slipped away from the evacuation queues—this time, everything was organized, and it had already been decided who would stay and who would leave immediately—to head to predetermined spots throughout the region. They ignored the warnings and drones and MPs warning them to go back, using their powers when necessary to proceed, and when they reached where they were going, they settled down and waited. The most vulnerable teams, near the expected landing points, or within close proximity of military units, were accompanied by those rare girls that had cloaking powers.
 
-Above them, orbiting near the battle in space, helpless refugee ships struggled with supposed engine problems, and weapons platforms with military grade cloaking waited silently, the cargo holds of both packed with girls in space combat suits, with as high a ratio of girls from the space stations as possible.
+Above them, orbiting near the battle in space, helpless refugee ships struggled with supposed engine problems, and weapons platforms with military grade cloaking waited silently, the cargo holds of both packed with girls in space combat suits, composed as much as possible by those who lived in space.
 
 They didn't *need* the suits, since they didn't *need* to breathe, but it was a lot less taxing on the soul gem to have the suit. In the same way, they could all fly their way through a vacuum competently, but the maneuvering jets used less magic.
 
@@ -76,7 +76,7 @@ Like those on the ground, they waited for the signal to swarm the alien cruisers
 
 She and the facsimile Mami were seated inside an agricultural silo, on a now‐abandoned farm. They wore signal amplifiers attached to the back of their necks, to reinforce their ability to view the situation at hand.
 
-This Mami still maintained a teenage appearance, in solidarity with the strange preferences of her friends. It was only later that Mami had chosen to age herself slightly, since it was a bit difficult to project command authority as a teenage girl.
+This Mami still maintained a teenage appearance; it was only later that Mami had chosen to age herself slightly, since it was a bit difficult to project command authority as a teenage girl.
 
 Nearby, a teleporter and barrier generator stood nervously, acting as a bodyguard, along with several other girls working pieces of equipment. Outside, a sizable concentration of girls occupied the farm grounds and arborage, part of the mobile reserve. Several of them maintained a shroud over the area.
 
@@ -496,7 +496,7 @@ There was only one scene left.
 
 There was a brief shot of the sign of the Acropolis Hotel, to help establish location, and a glimpse of the reporters camped outside, to help establish the situation.
 
-Kyouko and Mami around a mahogany and glass table piled high with plates of delicate hors d'oeuvres. The room was palatial, huge even by the standards of the uncramped colonies. Every possible luxury was thought of, from the decorations on the wall, to the enormous bed, to the wine cooler and gold trimmings.
+Kyouko and Mami stood around a mahogany and glass table piled high with plates of delicate hors d'oeuvres. The room was palatial, huge even by the standards of the uncramped colonies. Every possible luxury was thought of, from the decorations on the wall, to the enormous bed, to the wine cooler and gold trimmings.
 
 It was one of those rooms that would have actually cost Allocs back on Earth, and was positively exorbitant here in New Athens.
 
@@ -574,7 +574,7 @@ Kyouko stayed silent, eating her pastry.
 
 "Field Marshal Mengale," Kyouko said, holding up her hand as if to read from an invisible list. "General Sullivan. General Abdulla. Fleet Admiral O'Hara."
 
-"Science and Technology," Mami said, picking up the cue. "Military Affairs. Manufacturing and Distribution. Health and Happiness. Colonial Affairs and Colonization. Law and Order. Artificial Intelligence. Public Opinion. And those are only the government representatives who happen to also sit on the Directorate."
+"Science and Technology," Mami said, picking up the cue. "Military Affairs. Manufacturing and Distribution. Health and Happiness. Colonial Affairs. Artificial Intelligence. Public Opinion. And those are only the government representatives who happen to also sit on the Directorate."
 
 "I can start on major media personas," Kyouko suggested facetiously.
 

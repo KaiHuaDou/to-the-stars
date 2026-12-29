@@ -20,7 +20,7 @@ Interlude Ⅲ: Manifest Destiny
 >
 > Nor was the MSY as fervently devoted to expansion as many modern readers imagine, especially not during the early years. Political disagreements developed about the scope and nature of potential expansion, and an abortive nationalist movement tried to keep the organization confined to Japan, convinced that expansion would be more trouble than it was worth, or even immoral. This was an argument that was overcome only by the inducements of commerce, continued foreign entanglements, and the expansionist vision of the Founders.
 >
-> …
+> […]
 >
 > In the end, one of the MSY's biggest assets was its benevolent reputation, one which the organization would more and more consciously cultivate over time. Practical and financial inducements weren't always enough. Pure strength wasn't always enough. Even carefully‐drafted, meticulously‐tailored integration agreements weren't always enough.
 >
@@ -36,7 +36,7 @@ Interlude Ⅲ: Manifest Destiny
 >
 > — Julian Bradshaw, "*Mahou Shoujo: Their World, Their History,*" excerpt.
 
-> "Given recent events, it has become clear to this committee that our knowledge of the world beyond our borders is enormously inadequate, a fact which has had operational and strategic consequences for our activity. Attempts to ameliorate this blind spot with Soul Guard and other ad‐hoc initiatives have proven woefully insufficient."
+> "Given recent events, it has become clear to this committee that our knowledge of the world beyond our borders is enormously inadequate, a fact which has had operational and strategic consequences for our activity. Attempts to ameliorate this blind spot with Soul Guard and other ad hoc initiatives have proven woefully insufficient."
 >
 > "Moreover, the need to occasionally take unusual or special actions to counteract emerging threats has proved immiscible with the other activities of the Soul Guard, requiring different skillsets, unique resources, and an exercise of discretion that is of far different scope and depth."
 >
@@ -48,7 +48,7 @@ Interlude Ⅲ: Manifest Destiny
 >
 > Rules Committee Act #4223 "*For the Creation of New Special Intelligence Group*" signed by Executive with a vote of 8‐2. Signed on behalf of the Leadership Committee: Akemi Homura, First Executive. Witnessed: Chitose Yuma, Head: Science Division.
 
-> 〈In the following text, 〈〉① indicates content redacted to those without security clearance. The number indicates the degree of security clearance required to access enclosed content.〉①
+> 〈*In the following text,* 〈〉① *indicates content redacted to those without security clearance. The number indicates the degree of security clearance required to access enclosed content.*〉①
 >
 > 〈Executive hereby directs Directors Chitose and Tomoe to assemble a committee to study the problem of forming the new Black Heart Division, and to report findings in one month. Recruitment, meetings, and findings should be carried out and reported in strict confidentiality, with appropriate measures left to the discretion of Chitose and Tomoe.〉③
 >
@@ -84,11 +84,11 @@ Interlude Ⅲ: Manifest Destiny
 
 "I just want to make a difference. I *wish* to. All of this, all of our suffering, all our experiences. It must all be worth it."
 
-Those words resonated in Akiyama Akari's ears, the naive utterings of a naive teenager, a lifetime ago.
+Those words resonated in Akiyama Akari's ears, the naïve utterings of a naïve teenager, a lifetime ago.
 
 *Several* lifetimes ago, really.
 
-But even though that naive teenager was long gone, she had a tendency to leap through time to give Akari grief even now, all these years since those words had made her soul gem shine. After all, her wish still hadn't come true.
+But even though that naïve teenager was long gone, she had a tendency to leap through time to give Akari grief even now, all these years since those words had made her soul gem shine. After all, her wish still hadn't come true.
 
 A high‐pitched whine rang in her ears, and she watched on an eyepiece as Captain Han's exoskeletal augments drove the battering ram forward. The front gate of the apartment building blew off its hinges instantly, and the TNC auxiliaries dove in, rifles at the ready.
 
@@ -100,7 +100,7 @@ The girl next to Akari, Sato Yamanako, began pulling her outside before she coul
 
 Once, Akari had wondered why the MSY even bothered attaching mundane auxiliaries to Soul Guard raids. One explanation was simple—it made them look like a government operation, an explanation their agents in Seoul would back up if anyone asked. Even better, they could sometimes avoid using magic at all, which made things nice and tidy.
 
-The *other* reason made a lot more sense to her now. They were professionals, often furtively‐recruited ex‐military, and they leavened the massively‐overstretched Soul Guard deployments with experienced, disciplined veterans, complimenting their own pre‐2060 veterans.
+The *other* reason made a lot more sense to her now. They were professionals, often furtively‐recruited ex‐military, and they leavened the massively‐overstretched Soul Guard deployments with experienced, disciplined veterans, complementing their own pre‐2060 veterans.
 
 Yamanako pulled her into the darkness, using the line of police‐like vehicles to hide them from prying eyes, passing operatives watching the windows and broken‐down doorways, backs bulging with exoskeletal attachments.
 
@@ -1252,7 +1252,7 @@ The current ruler of North Korea is the aging Park Sung‐won, who seized contro
 
 It is important to remember that though North Korea has a reputation as an ironclad dictatorship, Park has never enjoyed the kind of absolute control his predecessors did. From what we can tell, he is reliant on the support of a number of key military officials, who have divided the country between them. If he is truly dying, it isn't clear what would happen or who would be his successor.
 
-In that context, an international crisis is tremendously destabilizing. Mundane experts have long speculated that the attack in Seoul was part of some kind of domestic power play, and might not have had the approval of the entire North Korean state. While the North Koreans themselves may or may not know better, internal factions may have decided that the truth of the matter is irrelevant if they can successfully pin the blame on their opponents."
+In that context, an international crisis is tremendously destabilizing. Mundane experts have long speculated that the attack in Seoul was part of some kind of domestic power play, and might not have had the approval of the entire North Korean state. While the North Koreans themselves may or may not know better, internal factions may have decided that the truth of the matter is irrelevant if they can successfully pin the blame on their opponents.
 
 If Park dies, it'd be a good play—so good, everyone might try it. In the worst case, we may even see a civil war."
 
@@ -1818,7 +1818,7 @@ They had practiced three times in the days before. If the bomb was close enough 
 
 There was no time left to think. Akari gritted her teeth as the sky, Mami, and airport swirled away into the smoke.
 
-Akari found herself blinking at the grey metal of an airplane cabin door, nearly elbow to elbow with a uniformed flight attendant, nearly frozen in time pulling something out of the in‐plane microwave. She could only barely perceive the tray creeping outward slowly, and it would be a while yet before the attendant noticed her presence.
+Akari found herself blinking at the gray metal of an airplane cabin door, nearly elbow to elbow with a uniformed flight attendant, nearly frozen in time pulling something out of the in‐plane microwave. She could only barely perceive the tray creeping outward slowly, and it would be a while yet before the attendant noticed her presence.
 
 She swallowed. She would have much preferred the bomb be in the cargo hold, where they wouldn't have had to operate around mundanes, but at least Erika's field gave them a certain kind of stealth.
 
@@ -2160,7 +2160,7 @@ It bothered Akari a bit, working with Tomi again, hearing her say a thing like t
 
 *Maybe she wants revenge too,* Akari thought.
 
-They began their circuit around the city. Within, the population—too numerous for Kaoru to pick out one‐by‐one—went about its business, which at this hour was mostly sleeping. There was, however, a magical girl reclining on a rooftop, close enough for Kaoru to pass Akari a blurred image.
+They began their circuit around the city. Within, the population—too numerous for Kaoru to pick out one by one—went about its business, which at this hour was mostly sleeping. There was, however, a magical girl reclining on a rooftop, close enough for Kaoru to pass Akari a blurred image.
 
 *Negative,* Akari thought. *I don't recognize her.*
 
@@ -2500,7 +2500,7 @@ She felt, rather than saw, Mami nod.
 
 *South Korea, March 2071.*
 
-The Leadership Council emergency session was scheduled for eight in the evening, mere hours after first news began to arrive from the MSY's governmental contacts, and while the rest of the world was starting to receive their breaking news reports. The notice was so short that there wasn't time to recall all the committee members from their posts around the world.
+The Leadership Committee emergency session was scheduled for eight in the evening, mere hours after first news began to arrive from the MSY's governmental contacts, and while the rest of the world was starting to receive their breaking news reports. The notice was so short that there wasn't time to recall all the committee members from their posts around the world.
 
 Mami knew very little: the North Korean leader was dead, there were mass arrests and tanks in the streets, active combat in peripheral areas—and a new government consolidating its hold on power.
 

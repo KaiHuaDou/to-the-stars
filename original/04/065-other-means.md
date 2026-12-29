@@ -1,6 +1,6 @@
 # Chapter 65: Other Means
 
-> 〈In the following text, 〈〉① indicates content redacted to those without security clearance. The number indicates the degree of security clearance required to access enclosed content.〉①
+> 〈*In the following text,* 〈〉① *indicates content redacted to those without security clearance. The number indicates the degree of security clearance required to access enclosed content.*〉①
 >
 > One of the first directives of the newly‐founded Governance was the redirection of resources from its now‐superfluous fighting arms towards humanity's many pressing problems—ecological, economic, social—and towards its inherited megaprojects. The military simply wasn't a priority; the EDC had eliminated all internal threats, and there were no known external ones. Governance projections consistently suggested that aside from some basic precautions, the best form of security was economic and technological growth, to prevent unrest at home and to surpass any potential alien rivals as quickly as possible.
 >
@@ -364,7 +364,7 @@ Then, tilting her head: "No, not yet. She's refusing to meet with the person the
 
 Asaka let out a breath.
 
-"Right. I imagine they'll send the grievance counselor in a bit. But thanks for speaking with me."
+"Right. I imagine they'll send the grief counselor in a bit. But thanks for speaking with me."
 
 Then she left him alone.
 
@@ -642,7 +642,7 @@ And the alien's name was 9Qta3Ba⊃Peace‐cultivating.
 
 "Peace‐cultivating" waited a very long moment before explaining:
 
-*·This ability is the foundation of our civilization|+∈·One Consensus, many Tentacles; one core preference‐specification, many branching extensions from it|+∈·Empathy‐opening cannot be refused, and is required regularly, so we can model each others' behavior—thus, our Consensus is preserved*
+*·This ability is the foundation of our civilization|+∈·One Consensus, many Tentacles; one core preference‐specification, many branching extensions from it|+∈·Empathize‐opening cannot be refused, and is required regularly, so we can model each others' behavior—thus, our Consensus is preserved*
 
 Again, a long pause. Clarisse suggested that the alien might be waiting for Ryouko's acknowledgment, unable to read her body language.
 
@@ -656,7 +656,7 @@ It took a moment for Ryouko to give it. Her magic and implants were keeping her 
 
 Ryouko, torn between asking the two questions, found herself asking both at once. The process wasn't *quite* natural—she hadn't reused the existing telepathic threads, but rather created two new ones, and Ryouko felt her head threatening to split besides—but still, it happened.
 
-*μν·Those two topics ≈ two views of the same mountain|μ·Attempts at communicating with your civilization reportedly failed, so Consensus allocated resources to Consensus/Thinker‐preserving for the suppression of your reality‐distortion technology|ν∈·Not long after the initial intervention, Akemi Homura⊃Divine‐seeking came in contact with us, Consensus/Ahimsa‐extending—her ability to communicate was limited, but she carried a written document claiming that Consensus/Thinker‐preserving was compromised, and that their violence was founded on false premises|ν∈·Divine‐seeking gave detailed instructions on where and when to wait for you, and requested technology necessary to produce you|ξ?·We were not informed of the entity "Clarisse" we see in your preference‐specification—a symbiotic individual stored on your spine*
+*μν·Those two topics ≈ two views of the same mountain|μ·Attempts at communicating with your civilization reportedly failed, so Consensus allocated resources to Consensus/Thinker‐preserving for the suppression of your reality‐distortion technology|ν∈·Not long after the initial intervention, Akemi‐Homura⊃Divine‐seeking came in contact with us, Consensus/Ahimsa‐extending—her ability to communicate was limited, but she carried a written document claiming that Consensus/Thinker‐preserving was compromised, and that their violence was founded on false premises|ν∈·Divine‐seeking gave detailed instructions on where and when to wait for you, and requested technology necessary to produce you|ξ?·We were not informed of the entity "Clarisse" we see in your preference‐specification—a symbiotic individual stored on your spine*
 
 Ryouko's head throbbed. What she was being told raised more questions than answers, even the parts that verified everything she had ever suspected about her life. *And* they still hadn't told her where they were taking her.
 
@@ -704,7 +704,7 @@ And no wonder, Ryouko realized, recalling Peace‐cultivating's preference‐spe
 
 A pale horror crept into her gut, a dawning realization of just what a cosmic joke *that* would be. How could they not have realized? That kind of mistake simply wasn't possible, not for *two decades*—Human behavior and tactics in the war should have made the truth obvious within *days*.
 
-*∈·The Tentacles applying force verified to us that you did, and later presented evidence of combat bodies like yours repeatedly returning to battle with the same unique reality‐distortions|∈·Akemi Homura⊃Divine‐seeking claimed you did not, and that the truth was being hidden from us by reality‐distortion, but provided limited evidence*
+*∈·The Tentacles applying force verified to us that you did, and later presented evidence of combat bodies like yours repeatedly returning to battle with the same unique reality‐distortions|∈·Akemi‐Homura⊃Divine‐seeking claimed you did not, and that the truth was being hidden from us by reality‐warping, but provided limited evidence*
 
 Peace‐cultivating raised an arm‐tentacle at the wall, which turned black, bathing the world into an eerie darkness, the medical bay seeming to drop out of view, replaced by a breathtaking immersion of stars, a holographic feat humans saved only for movie theatres.
 
@@ -732,8 +732,6 @@ Appendix: "Understanding Thinker‐Human Translations"
 >
 > Consider the following text, which is adapted from a Thinker telepathic multithreaded stream using SAH humanization:4
 >
->
->
 > > *μ·The Thinkers' ancestral phenotype, the Baseline, originally used its wide swathes of chromatophore‐bearing skin for camouflage, but slowly came to repurpose them for communication|ν·The history of Thinker communication is normally divided into five eras: pre‐linguistics, display‐and‐gesture languages, written scripts, electronic transmissions, and telepathic channels*
 >
 > This represents a two‐thread communication along a single telepathic channel, where the first thread's message begins with the header "μ·" and where the second thread's message begins with the header "ν·". These headers indicate that there are two separate topics being discussed simultaneously.
@@ -743,8 +741,6 @@ Appendix: "Understanding Thinker‐Human Translations"
 > The italic styling is merely standard for representing any type of telepathic communication.
 >
 > Now, consider this expanded snippet of the same material, again adapted via SAH humanization:
->
->
 >
 > > *μ·The Thinkers' ancestral phenotype, the Baseline, originally used its wide swathes of chromatophore‐bearing skin for camouflage, but slowly came to repurpose them for communication|ν·The history of Thinker communication is traditionally divided into five eras: pre‐linguistics, display‐and‐touch languages, written scripts, electronic transmissions, and telepathic channels*
 > >
@@ -756,15 +752,11 @@ Appendix: "Understanding Thinker‐Human Translations"
 >
 > For this next snippet, in which we have skipped ahead a bit in the source material, watch for a new symbol in the headers:
 >
->
->
 > > *·The development of written scripts, necessary for primitive information transmission and storage, required compromises on parallelization similar to those involved in pure display communication|+∈·Early scripts often simply adapted local ideographic displays, but by the age of machines, most proto‐Tentacles had standardized to logographic scripts, some descendants of which are still in use today|+∈·One common script, used where parallelization was strongly preferred, involved a linear sequence of four‐part circular glyphs, each quarter of the circle containing logograms which continued from the same quarter of the previous glyph, rather than from the rest of the current glyph*
 >
 > Here, the header symbol "∈" indicates messages on different threads that provide parallel, but different information about the same subject.5 Greek letters are not used in the headers, meaning there is only one topic under discussion.6 However, this does *not* mean the messages are sequential.
 >
 > Continuing:
->
->
 >
 > > *·The dawn of electronic communication prompted heavy experimentation with metadata, multithreading, and script‐interpretation‐tools in a bid to increase parallelization||+·Elaborate electronic communication schemes proliferated ≈ villosin spawning* 7
 > >
@@ -780,9 +772,9 @@ Appendix: "Understanding Thinker‐Human Translations"
 >
 > Before moving on from the current source and delving into more brachygraphy, we will present one of its last passages, without further comment, except to note the interesting assumptions of Thinker culture.
 >
->
->
 > > *μ·The development of neural implants and, in time, neural telepathy allowed for the final, perfected form of Thinker communication, tailored directly to cognition|μ+·Free from the limitations of electromagnetic transmissions like no previous mode of communication was, and completely natural to use, the telepathic channel rapidly displaced its predecessors across the entire population|ν·The currents Thinkers rode through communications development are idiosyncratic, the byproducts of evolution both biological and cultural, but the destination arrived at is one that all sapient species are likely to eventually choose*
+>
+> ---
 >
 > 1 Metadata not pertaining to the meaning of the message body, such as user signatures and initial cryptographic handshakes, are usually omitted for compactness. When included, they are of course longer than a single symbol.
 >

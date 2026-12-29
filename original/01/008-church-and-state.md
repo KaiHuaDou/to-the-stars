@@ -42,7 +42,7 @@
 >
 > Each Representative can be merged with others—either directly or via advisory AI—to form a super‐Representative with greater generality, which can in turn be merged with others, all the way up to the level of the Directorate. All but the lowest‐level Representatives are composed of many others, and all but the highest form part of several distinct super‐Representatives.
 >
-> Representatives, assembled into Committees, form the core of nearly all decision‐making. These committees may be permanent, such as the Central Economic Committee, or ad‐hoc, and the assignment of decisions and composition of Committees is handled by special supervisory Committees, under the advisement of specialist advisory AIs. These assignments are made by calculating the marginal utility of a decision inflicted upon the constituents of every given Representative, and the exact process is too involved to discuss here.
+> Representatives, assembled into Committees, form the core of nearly all decision‐making. These committees may be permanent, such as the Central Economic Committee, or ad hoc, and the assignment of decisions and composition of Committees is handled by special supervisory Committees, under the advisement of specialist advisory AIs. These assignments are made by calculating the marginal utility of a decision inflicted upon the constituents of every given Representative, and the exact process is too involved to discuss here.
 >
 > At the apex of decision‐making is the Directorate, which is sovereign, and has power limited only by a few Core Rights. The creation—or for Humans, appointment—and retirement of Representatives is handled by the Directorate, advised by MAR, the Machine for Allocation of Representation.
 >
@@ -92,15 +92,19 @@
 >
 > "That night, I stayed in late, pouring over the datasets with Laplace, [the lab AI,] all those countless AI memory dumps and activity traces, trying to find a pattern: something, anything, so that at least we could understand what made them tick."
 >
-> "Maybe it was the ten or something cups of coffee; I don't know. It was like out of a fairy tale, you know? The very day after Pretoria, no one else in the lab, just me and Laplace talking, and a giant beaker of coffee, and all at once, *I saw it.* Laplace thought I was going crazy, I was ranting so much. *It was so simple!*"*¹*
+> "Maybe it was the ten or something cups of coffee; I don't know. It was like out of a fairy tale, you know? The very day after Pretoria, no one else in the lab, just me and Laplace talking, and a giant beaker of coffee, and all at once, *I saw it.* Laplace thought I was going crazy, I was ranting so much. *It was so simple!*"1
 >
 > "Except it wasn't, of course. It was another year of hard work, slogging through it, trying to explain it properly, make sure we saw all the angles…"
 >
-> "And I feel I must say here that it is an absolute travesty that the ACM does not recognize sentient machines as possible award recipients.*²* Laplace deserves that award as much as I do. It was the one that dug through and analyzed everything, and talked me through what I needed to know, did all the hard grunt work, churning away through the night for years and years. I mean, come on, it's the *Turing Award!*"
+> "And I feel I must say here that it is an absolute travesty that the ACM does not recognize sentient machines as possible award recipients.2 Laplace deserves that award as much as I do. It was the one that dug through and analyzed everything, and talked me through what I needed to know, did all the hard grunt work, churning away through the night for years and years. I mean, come on, it's the *Turing Award!*"
 >
->  1. *The MSY has confirmed that the timing of this insight corresponds strongly with a wish made on the same day. The contractee has requested that she remain anonymous.*
+> ---
 >
->  2. *The ACM removed this restriction in 2148.*
+> 1 *The MSY has confirmed that the timing of this insight corresponds strongly with a wish made on the same day. The contractee has requested that she remain anonymous.*
+>
+> 2 *The ACM removed this restriction in 2148.*
+>
+> ---
 >
 > — Interview with Vladimir Volokhov, Turing Award Recipient, 2146.
 
@@ -112,7 +116,7 @@ No, this was the *staff* entrance. Top‐level staff, at that.
 
 It was deliberately nondescript, a single pair of polymer‐glass doors set directly into the sheer face of the building, ringed by a line of white to enhance visibility. It came accompanied by a small landing balcony shielded by a transparent awning from the elements, including the current rain. The masonry of the numerous balconies served as counterpoint to the otherwise unrelieved glass and permasteel. It was a common architectural design these days, and suited the numerous faux‐masonry skyways and transparent transport tunnels that crisscrossed the airspace.
 
-Kyouko stepped forward, the doors sliding open without ceremony. She was aware, of course, that she had just undergone an almost absurd number of security scans, but she had nothing to fear. This was Union territory.
+Kyouko stepped forward, the doors sliding open without ceremony. She was aware, of course, that she had just undergone an almost absurd number of security scans, but she had nothing to fear. This was MSY territory.
 
 There was none of the human security or receptionists that would have characterized an earlier age. Instead, the door led into a large concentric walkway that partially ringed the outer edge of the building, with a large hallway directly in front of it.
 
@@ -134,7 +138,7 @@ Kyouko waved to those who greeted her, or whom she knew. Many of them she honest
 
 The end of the hallway flared out suddenly into a large rotunda at least forty meters in diameter. To her right and left, two other hallways traveled outward at right angles from her. Around her, drawn on the walls and ceiling, the earth was drawn inside‐out, with bright holographic shooting star logos for every MSY Governmental Affairs office. Given that it only showed Earth offices, Kyouko had always thought it rather stiffed the Colonial branches.
 
-Kyouko greeted several Union administrators chatting on the benches around her, two mages and a rare normal male. They nodded back.
+Kyouko greeted several MSY administrators chatting on the benches around her, two mages and a rare normal male. They nodded back.
 
 In this time of dire need, administrators were uniformly girls raising families of their own, girls with powers that were difficult to use in combat, or those who were considered much more valuable in the rear than in the front. In this last category fell most of the oldest girls, who were prized for their experience. Outwardly, it didn't seem fair to the newer contractees, but it was necessary.
 
@@ -226,7 +230,7 @@ Around the room hung giant paintings of pastoral scenes, full of grass and rice 
 
 Yuma climbed onto her giant chair, dwarfed by the chair, the desk, and the wide picture window behind her, which currently overlooked a Mitakihara City gray and gloomy with rain. Her head barely reached over the desk surface, and it was intuitively obvious that her legs must be dangling.
 
-![Yuma greets Kyouko (by SilverXP @SLVR79)](https://img.booru.org/tothestars//images/1/bd79be2b3170d9ea6d7a56d967eb165403469711.jpg)
+![Yuma in Gendo Pose (by SilverXP @SLVR79)](https://img.booru.org/tothestars//images/1/bd79be2b3170d9ea6d7a56d967eb165403469711.jpg)
 
 "So what percentage of your consciousness is here today, Yuma‐chan?" Kyouko asked.
 
@@ -620,7 +624,7 @@ There was a reason so many of the demon hunting teams ended up cohabitating and 
 
 Finally, Kyouko reached the door labeled "Patricia von Rohr". It slid open at her approach.
 
-![Yuma greets Kyouko (by SilverXP @SLVR79)](https://img.booru.org/tothestars//images/1/277f2131bdc0dead833ae8cc627639d5e19a4baa.jpg)
+![Kyouko across Patricia & Asaka (by SilverXP @SLVR79)](https://img.booru.org/tothestars//images/1/277f2131bdc0dead833ae8cc627639d5e19a4baa.jpg)
 
 She stepped inside, telling the door to slide closed behind her.
 
@@ -904,9 +908,7 @@ Kyouko paused.
 
 She smiled her most winning smile, and received a wave of applause.
 
----
-
-![Yuma greets Kyouko (by SilverXP @SLVR79)](https://img.booru.org/tothestars//images/1/2073c3ac60533bb429d48a7ebd50f9e826436a66.jpg)
+![Kyouko in front of stained glass and nondescript Godoka statue (by SilverXP @SLVR79)](https://img.booru.org/tothestars//images/1/2073c3ac60533bb429d48a7ebd50f9e826436a66.jpg)
 
 ---
 

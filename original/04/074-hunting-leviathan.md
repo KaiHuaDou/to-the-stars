@@ -80,9 +80,9 @@ Simona managed to look stoic through it all, at least whenever Asami looked, but
 
 But it was here that they reached more interesting topics. Certainly, it had to be assumed that a subgoal of the TCF conspiracy was *not* to have their methods revealed, by killing the witnesses if necessary. Leaving aside the unlikely possibility that it was all a red herring, it seemed they had put their necks on the line to attack Simona's team.
 
-Quite literally, it seemed, given that at least some of the drones had soul gems on board—though they hadn't been able to determine if it was *all* of them. Moreover, post‐combat analysis suggested the strong possibility that the drones were not capable of telepathy. Patricia's ability to block electronic communication had seriously damaged their ability to coordinate, a weakness that could be exploited in the future.
+Quite literally, it seemed, given that at least some of the drones had soul gems on board—though they hadn't been able to determine if it was *all* of them. Moreover, post‐combat analysis suggested the strong possibility that the drones were significantly weaker magically than the average magical girl, which perhaps explained why they had attacked in such numbers.
 
-Did telepathy require organics? Or were the drones simply too underpowered somehow?
+It was also possible that they were not even capable of telepathy: Patricia's ability to block electronic communication seemed to have seriously damaged their ability to coordinate, a weakness that could be exploited in the future.
 
 They couldn't even rule out the possibility of contracted AIs, though it seemed unlikely. The Incubators had claimed before that the TCF made Human AIs too sane to be worth contracting, a statement that no one really understood—were adolescent girls the most *insane*, then? That didn't seem right, but the Incubators now responded to all questions on the topic with a general policy of no comment, to avoid leaking anything by what they chose to omit.
 
@@ -284,7 +284,7 @@ The companion‐penguins hustled into their special berth on the bow of the ship
 
 Clarisse found that funnier than Ryouko did. Unfortunately the birds were not cognitively capable of empathize‐opening, so such misunderstandings could not be easily dispelled.
 
-Ryouko stepped on board the boat, nodding a greeting at Survival‐Optimizer, who loomed impassively at its stern. He had taken it upon himself to act as a monitoring representative for /Ahimsa‐Extending, here to ensure that fish kills were within agreed‐upon bounds and no excessively brutal practices were used. To him and /Ahimsa‐Extending, this whole affair was distasteful, and worth paying to mitigate.
+Ryouko stepped on board the boat, nodding a greeting at Survival‐Optimizer, who loomed impassively at its stern. He had taken it upon himself to act as a monitoring representative for /Ahimsa‐extending, here to ensure that fish kills were within agreed‐upon bounds and no excessively brutal practices were used. To him and /Ahimsa‐extending, this whole affair was distasteful, and worth paying to mitigate.
 
 There was one last passenger they were waiting for, who might or might not show, and who Ryouko was particularly interested to see.
 

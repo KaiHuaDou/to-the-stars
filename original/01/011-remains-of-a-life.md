@@ -2,7 +2,7 @@
 
 > The *Spinal Node Tactical Advisor,* more commonly called the *Tactical Computer* or *TacComp,* is a generation three self‐assembling neural‐interfacing implant, designed to act as the primary processing node, personal assistant, and combat advisor for military personnel, both in the field and otherwise. In battle, it participates in the control of combat weapons, armor, vehicles, and drones, assists the maintenance of battlefield awareness, provides combat advice and observations, coordinates internal targeting enhancements, and relays commands. Outside of combat, it provides mental offloading services, providing relevant information when needed or requested and aiding decision‐making. It also performs secretarial tasks, providing scheduling and message sorting, as well as a limited ability to respond to low priority messages. It is rated as a grade three semi‐sentient.
 >
-> Lodged in the middle abdomen on the ventral spinal column—displacing parts of the interior thoracic and lumbar vertebrae—the Advisor is the primary receiving and transmission node for the recipient's communication relays, neural implant arrays, and electronic interface devices, and is seated at the center of a vast web of optical fibers extending up, down, and outside the spinal canal. It is the most expensive enhancement found in the average infantryman, absorbing a full third of the resources allocated for his or her enhancement.
+> Lodged in the middle abdomen on the ventral spinal column—displacing parts of the interior thoracic and lumbar vertebrae—the Advisor is the primary receiving and transmission node for the recipient's communication relays, neural implant arrays, and electronic interface devices, and is seated at the center of a vast web of optical fibers extending up, down, and outside the spinal canal. It is the most expensive enhancement found in the average infantryman, absorbing a full third of the resources allocated for their enhancement.
 >
 > Unlike much of the other military and civilian enhancements, this piece of valuable equipment neither malfunctions nor is redundant within the magical girl population, and installation is ubiquitous, so much so that possession of such a device is now part of the culture. As part of a deal with the MSY, Governance and the MSY share oversight over development, while the MSY possesses the right to inspect final designs, and control of installation into its members. This is used primarily to enforce the loyalty of the Advisor to their owners, rather than to either the MSY or Governance, as stipulated by the Ethics Committee.
 >
@@ -16,7 +16,7 @@
 >
 > Safety Package
 >
-> The *Civilian Emergency Safety Package* is a lower‐functionality, dormant version of the Advisor, implanted in all citizens, except certain religious objectors, as part of the Standard Package. Considerable spare capacity is maintained in both processing and bandwidth, to facilitate rapid conversation to the full version whenever the necessary resources are provided.
+> The *Civilian Emergency Safety Package* is a lower‐functionality, dormant version of the Advisor, implanted in all citizens, except certain religious objectors, as part of the Standard Package. Considerable spare capacity is maintained in both processing and bandwidth, to facilitate rapid conversion to the full version whenever the necessary resources are provided.
 >
 > Version Two
 >
@@ -40,7 +40,7 @@
 
 Despite Asaka's intimation that it might take a long time, setting up her tactical computer was surprisingly quick and painless. It was mostly a matter of choosing personalization settings. Ryouko was not big on the idea of a talking voice in her head, so she set it to communicate with her as "seamlessly as possible", whatever that meant, though she also told it to respond via sound when directly addressed. It also noted that there were a variety of situations where an unobtrusive approach was impossible, and where the use of visual menus might be too distracting. In combat, for example—though it promised things were being worked on for future models.
 
-She left the voice in its default mechanical setting. She had an absurd range of options, ranging from "Russian‐accented female" to "Samsara‐accented gender‐ambiguous", but in the end had decided there was no reason to really favor one over the other, and that the mechanical‐sounding default voice was rather distinctive. Plus, now that she was sharing her head with another voice, the subtle failures of the Human‐sounding voices to show *human* emotion were off‐putting. Better the artificial‐sounding voice.
+She left the voice in its default mechanical setting. She had an absurd range of options, ranging from "Russian‐accented female" to "Samsara‐accented gender‐ambiguous", but in the end had decided there was no reason to really favor one over the other, and that the mechanical‐sounding default voice was rather distinctive. Plus, now that she was sharing her head with another voice, the subtle refusal of the Human‐sounding voices to show *human* emotion was off‐putting. Better the artificial‐sounding voice.
 
 Out of curiosity, she asked what percentage of people chose to stick with the default. The answer was ninety‐two percent.
 
@@ -204,7 +204,7 @@ Ryouko waited several seconds for her mother to explain why it would be a proble
 
 "Yes, we know, Dad," Ryouko's mother said patronizingly, managing not to sound bored.
 
-Alcohol consumption by minors still wasn't approved in the majority of households because of societal expectations, but it was perfectly meaningless either way. While it was legal for them to *drink* it, it wasn't legal for them to ever turn off their intoxication controls, which meant the alcohol was catalyzed into water and carbon dioxide almost the moment it hit the bloodstream, the energy absorbed for whatever purposes might be necessary.
+Alcohol consumption by minors still wasn't approved in the majority of households because of societal expectations, but it was perfectly meaningless either way. While it was legal for them to *drink* it, it wasn't legal for them to ever turn off their intoxication controls, which meant the alcohol was catalyzed into water, energy, and carbon dioxide almost the moment it hit the bloodstream, and certainly by the time it hit the neural circulation toxicity filters.
 
 Their drinks arrived, and Ryouko found herself looking down into a glass of flavored sake. Apple, to be precise.
 
@@ -286,7 +286,7 @@ There was laughter on the line. Interestingly, laughter was a purely physical re
 
 ---
 
-Ryouko stood in the firing posture she had been shown, aiming a SW‒155 pistol at a distant targeting circle.
+Ryouko stood in the firing posture she had been shown, aiming an SW‒155 pistol at a distant targeting circle.
 
 "So, uh, are you going to guide me or anything?" she asked.
 

@@ -54,7 +54,7 @@ Simona looked distinctly unhappy with her situation.
 
 "Unacceptable," Azrael said, leaning forward with an aura of menace that seemed out of sync with her stature. "You're holding back. We're going to be asking questions all day if you keep leaving out so much."
 
-"Do you know how betrayed I feel?" Ryouko said, gritting her teeth slightly. "I trusted you. I thought you were my friend. My friends and I took you, because we wanted to take care of the lonely‐looking exchange student. I thought we were being *nice*."
+"Do you know how betrayed I feel?" Ryouko said, gritting her teeth slightly. "I trusted you. I thought you were my friend. My friends and I took you in, because we wanted to take care of the lonely‐looking exchange student. I thought we were being *nice*."
 
 Simona looked shocked for a moment, then torn, biting her lips.
 
@@ -72,7 +72,7 @@ Her voice trailed off there, as she was clearly struggling to continue the thoug
 
 Simona closed her eyes and clenched her lips, visibly hurting, and Ryouko couldn't help feeling a twinge of sympathy. She had been her friend, after all.
 
-"I can't tell you everything, and I don't know everything, alright? I was a lab experiment, an early war project when things were desperate. I was raised as a normal child, but it turned out we were a test, in more ways than one. An experiment to see if magical girl contracting could be manipulated; more than that, a test of an alternate TCF implant set."
+"I can't tell you everything, and I don't know everything, alright? I was a lab experiment, a project begun when things were desperate during the Samsara campaign. I was raised as a normal child, but it turned out we were a test, in more ways than one. An experiment to see if magical girl contracting could be manipulated; more than that, a test of an alternate TCF implant set."
 
 She shook her head, lost in her own narration for a moment.
 
@@ -164,7 +164,7 @@ She didn't know how to feel about any of this. A wish? For her?
 
 It was touching, if true, but Ryouko could feel Asami's eyes on her side, and knew this was one more enormous complication.
 
-*She's not kidding about the deal, by the way,* Clarisse thought. *We just got brand new, MSY‐internal self‐destructing classified orders, to keep whatever we learn here strictly secret. I didn't even know we had things like that.*
+*She's not kidding about the deal, by the way,* Clarisse thought. *We just got brand‐new, MSY‐internal self‐destructing classified orders, to keep whatever we learn here strictly secret. I didn't even know we had things like that.*
 
 *So that at least is true,* Ryouko thought.
 

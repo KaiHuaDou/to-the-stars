@@ -6,5 +6,5 @@
   "trailingComma": "all",
   "arrowParens": "always",
   "endOfLine": "lf",
-  "ignorePatterns": ["original/**", "scripts/source.md"]
+  "ignorePatterns": ["original/**"]
 }
