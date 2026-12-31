@@ -169,7 +169,7 @@ Cold War
 [Meguca Empire](https://forums.sufficientvelocity.com/threads/meguca-micro-empire-quest-pmmm.8632/)
 
 - - Complete.\* \[Ch. ??]
-  - Run by: inverted\_helix
+  - Run by: inverted_helix
   - Set at the establishment of the proto-MSY, as Mami attempts to create a Magical Girl organization.
   - \*The quest was declared over by the author, but the stopping point is semi-arbitrary.
 

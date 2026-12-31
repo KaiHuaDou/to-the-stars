@@ -142,6 +142,7 @@ const lintConfig = {
   MD034: false, // 正文裸链接
   MD036: false, // 斜体段落为 wiki 排版
   MD045: false, // 图片无 alt
+  MD050: false, // 上游强强调使用下划线
   MD059: false, // 上游非描述性链接文本
 }
 

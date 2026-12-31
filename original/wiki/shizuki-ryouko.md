@@ -73,8 +73,8 @@ As part of her induction into the magical military, Ryouko was implanted with th
 
 ## Distinctions
 
-- The ***Chitose Yuma Medal** for Combat Leadership Exceeding Expectations of Age and Training Level*, for leadership during the raid by Cephalopod fighters on the starship *HSS Pierre-Simon Laplace*
-- The ***Akemi Homura Medal** for Successful Resolution of a Seemingly Hopeless Situation*, for neutralizing the threat of the cloaked alien reinforcements and teleporting her unit to safety during the Second Wormhole Stabilizer Raid
+- The *__Chitose Yuma Medal__ for Combat Leadership Exceeding Expectations of Age and Training Level*, for leadership during the raid by Cephalopod fighters on the starship *HSS Pierre-Simon Laplace*
+- The *__Akemi Homura Medal__ for Successful Resolution of a Seemingly Hopeless Situation*, for neutralizing the threat of the cloaked alien reinforcements and teleporting her unit to safety during the Second Wormhole Stabilizer Raid
 
 ## Gallery
 
