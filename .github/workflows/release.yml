@@ -40,7 +40,7 @@ jobs:
           pnpm build-all
           ls -l dist/epub
 
-      # 5 个 epub 打包为单个 artifacts，GitHub 会自动压缩为一个 zip
+      # 11 个 epub 打包为单个 artifacts，GitHub 会自动压缩为一个 zip
       - name: Upload epub artifacts
         uses: actions/upload-artifact@v4
         with:

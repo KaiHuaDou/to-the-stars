@@ -57,7 +57,7 @@
 | `pnpm dev`              | 启动本地开发服务器                                     |
 | `pnpm preview`          | 预览构建后的站点                                       |
 | `pnpm build`            | 构建文档站，输出到 `dist/docs`                         |
-| `pnpm build-book`       | 生成 5 个 epub 到 `dist/epub`，并打包 `dist/books.zip` |
+| `pnpm build-book`       | 生成 11 个 epub 到 `dist/epub`，并打包 `dist/books.zip` |
 | `pnpm build-all`        | 构建文档站与 epub，并打包 `dist/books.zip`             |
 | `pnpm deploy`           | 用 `gh-pages` 手动发布文档站                           |
 | `pnpm fmt`、`pnpm lint` | 格式化、lint                                           |
@@ -66,8 +66,8 @@
 
 工作流在 `.github/workflows/release.yml`，push 到 main 或手动触发：
 
-1. `build`：执行 `pnpm build-all`，把 `dist/epub` 下的 5 个 epub 作为单个 artifacts 上传（GitHub 自动压缩为一个 zip），同时上传 Pages artifacts
-2. `release`：下载这 5 个 epub 打包为 `books.zip`，递增 patch 版本并打 tag，推送 tag 后创建 Release
+1. `build`：执行 `pnpm build-all`，把 `dist/epub` 下的 11 个 epub（中文 5 本、英文 4 本、中英 wiki 各 1 本）作为单个 artifacts 上传（GitHub 自动压缩为一个 zip），同时上传 Pages artifacts
+2. `release`：下载这 11 个 epub 打包为 `books.zip`，递增 patch 版本并打 tag，推送 tag 后创建 Release
 3. `deploy`：把 `dist/docs` 部署到 GitHub Pages
 
 `release` 与 `deploy` 目前用 `if: ${{ false }}` 关闭，恢复时改为 `${{ true }}`。

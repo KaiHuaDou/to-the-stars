@@ -1,4 +1,6 @@
 import { AO3_ORIGIN, cleanChapterNotes } from './ao3.ts'
+import { readFileSync, readdirSync } from 'node:fs'
+import path from 'node:path'
 
 /** To the Stars（AO3 777002）专属解析与落盘布局 */
 
@@ -19,20 +21,18 @@ export const lintConfig = {
 
 /** 章节标题转为 ### 标题；卷首章前插入 ## Volume 标题 */
 export function shapeConvertedText(text: string): string {
-  return (
-    text
-      .replace(/^Chapter \d+: .*$/gm, (line: string) => {
-        const mt = /^(?<chap>Chapter \d+: .+?)(?: \(Volume (?<vol>[IVX]+): (?<name>[^)]+)\))?$/.exec(line)
-        if (!mt) {
-          return line
-        }
-        const head = mt.groups?.vol ? `## Volume ${mt.groups.vol}: ${mt.groups.name}\n\n` : ''
-        return `${head}### ${mt.groups?.chap}`
-      })
-      // 清理行尾空白（含 NBSP）并压缩空行
-      .replace(/[^\S\n]+$/gm, '')
-      .replace(/\n{3,}/g, '\n\n')
-  )
+  return text
+    .replace(/^Chapter \d+: .*$/gm, (line: string) => {
+      const mt = /^(?<chap>Chapter \d+: .+?)(?: \(Volume (?<vol>[IVX]+): (?<name>[^)]+)\))?$/.exec(line)
+      if (!mt) {
+        return line
+      }
+      const head = mt.groups?.vol ? `## Volume ${mt.groups.vol}: ${mt.groups.name}\n\n` : ''
+      return `${head}### ${mt.groups?.chap}`
+    })
+    // 清理行尾空白（含 NBSP）并压缩空行
+    .replace(/[^\S\n]+$/gm, '')
+    .replace(/\n{3,}/g, '\n\n')
 }
 
 interface ParsedChapter {
@@ -111,6 +111,73 @@ function slugify(title: string): string {
     .replaceAll(/^-+|-+$/g, '')
 }
 
+interface VolumeAssets {
+  byAlt: Map<string, string>
+  names: string[]
+}
+
+const assetsCache = new Map<string, VolumeAssets>()
+
+// 英文原文与中文资源文件名的拼写差异
+const IMAGE_SLUG_ALIASES: Record<string, string> = {
+  'kyouko-mami-and-homura-look-out-over-desolate-darmland': 'kyouko-mami-and-homura-over-desolate-farmland',
+}
+
+function loadVolumeAssets(dir: string): VolumeAssets | undefined {
+  const cached = assetsCache.get(dir)
+  if (cached !== undefined) {
+    return cached
+  }
+  const chapterDir = path.resolve(`books/${dir}`)
+  let names: string[] = []
+  try {
+    names = readdirSync(path.join(chapterDir, 'assets'))
+  } catch {
+    return undefined
+  }
+  const byAlt = new Map<string, string>()
+  for (const file of readdirSync(chapterDir).filter((it) => it.endsWith('.md'))) {
+    const text = readFileSync(path.join(chapterDir, file), 'utf8')
+    for (const mt of text.matchAll(/!\[(?<alt>[^\]]*)\]\(\.\/assets\/(?<name>[^)]+)\)/g)) {
+      const alt = mt.groups?.alt
+      const name = mt.groups?.name
+      if (alt !== undefined && name !== undefined) {
+        byAlt.set(alt, name)
+      }
+    }
+  }
+  const assets = { byAlt, names }
+  assetsCache.set(dir, assets)
+  return assets
+}
+
+function findAssetByAlt(alt: string, assets: VolumeAssets): string | undefined {
+  const direct = assets.byAlt.get(alt)
+  if (direct !== undefined) {
+    return direct
+  }
+  const cleaned = alt
+    .replace(/\s*\(by [^)]*\)/i, '')
+    .replace(/\s+https?:\/\/\S+/g, '')
+    .toLowerCase()
+    .replaceAll(/[^a-z0-9]+/g, '-')
+    .replaceAll(/^-+|-+$/g, '')
+  const target = IMAGE_SLUG_ALIASES[cleaned] ?? cleaned
+  return assets.names.find((name) => path.parse(name).name === target)
+}
+
+/** 英文原文插图改用中文本地 assets，离线可读且与中文版一致 */
+export function localizeImages(content: string, dir: string): string {
+  const assets = loadVolumeAssets(dir)
+  if (assets === undefined) {
+    return content
+  }
+  return content.replace(/!\[(?<alt>[^\]]*)\]\(https:\/\/img\.booru\.org\/[^)]+\)/g, (match, alt: string) => {
+    const name = findAssetByAlt(alt, assets)
+    return name === undefined ? match : `![${alt}](../../books/${dir}/assets/${name})`
+  })
+}
+
 /** 按卷/章标记切分文本；首个卷标记前归 intro。入参可为原始转换文本或已标题化文本 */
 export function parseChapters(content: string): ParsedSource {
   const intro: string[] = []
@@ -163,13 +230,16 @@ export function buildFileTree(parsed: ParsedSource, existingPaths: Iterable<stri
     const dir = String(romanToInt(vol.roman)).padStart(2, '0')
     expected.set(
       `${dir}/readme.md`,
-      `# Volume ${vol.roman}: ${vol.title}${vol.epigraph ? `\n\n${vol.epigraph}` : ''}\n`,
+      `# Volume ${vol.roman}: ${vol.title}${vol.epigraph ? `\n\n${localizeImages(vol.epigraph, dir)}` : ''}\n`,
     )
     for (const chapter of vol.chapters) {
       const prefix = `${String(chapter.no).padStart(3, '0')}-`
       const prev = existing.find((rel) => rel.startsWith(`${dir}/${prefix}`))
       const name = prev ? prev.slice(dir.length + 1) : `${prefix}${slugify(chapter.title)}.md`
-      expected.set(`${dir}/${name}`, `# Chapter ${chapter.no}: ${chapter.title}\n\n${chapter.body}\n`)
+      expected.set(
+        `${dir}/${name}`,
+        `# Chapter ${chapter.no}: ${chapter.title}\n\n${localizeImages(chapter.body, dir)}\n`,
+      )
     }
   }
   return expected
